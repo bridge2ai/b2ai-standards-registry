@@ -75166,3 +75166,136 @@ data_standardortools_collection:
   - B2AI_STANDARD:1379
   requires_registration: false
   url: https://strokengine.ca/en/assessments/modified-rankin-scale-mrs/
+- id: B2AI_STANDARD:1381
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - diagnosticinstrument
+  - standards_process_maturity_final
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:31
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Movement Disorder Society-sponsored revision of the Unified Parkinson's
+    Disease Rating Scale
+  has_application:
+  - id: B2AI_APP:581
+    category: B2AI:Application
+    name: Wearable sensor and random forest estimation of MDS-UPDRS Part III
+    description: Sotirakis and colleagues recorded 2 minutes of walking and 30 seconds
+      of postural sway with six inertial measurement unit sensors from 74 people with
+      Parkinson's disease, who were seen seven times at 3-month intervals. Seven machine
+      learning approaches, combining linear regression or random forests with automatic
+      feature selection or factorisation, were trained to estimate the MDS-UPDRS Part
+      III score. The random forest model gave the most accurate estimates. Its estimates
+      detected significant motor progression within 15 months, which the clinician-rated
+      MDS-UPDRS Part III did not capture.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41531-023-00581-2
+      ref_title: Identification of motor progression in Parkinson's disease using
+        wearable sensors and machine learning
+      ref_authors:
+      - Sotirakis C
+      - Su Z
+      - Brzezicki MA
+      - Conway N
+      - Tarassenko L
+      - FitzGerald JJ
+      - Antoniades CA
+      ref_publication_year: 2023
+      ref_journal: npj Parkinson's Disease
+  - id: B2AI_APP:582
+    category: B2AI:Application
+    name: Computer vision rating of bradykinesia from MDS-UPDRS Part III videos
+    description: Morinan and colleagues used a dataset of MDS-UPDRS Part III motor
+      assessments collected at four independent clinical sites and one research site
+      on two continents. They built computer vision models that infer the clinician
+      severity rating of whole-body bradykinesia. The estimates agreed well with clinician
+      ratings (reported as an interclass correlation of 0.74), and agreement was consistent
+      across the four clinical sites. The authors state that the approach can be deployed
+      with consumer-grade smartphones or tablets.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41531-023-00454-8
+      ref_title: Computer vision quantification of whole-body Parkinsonian bradykinesia
+        using a large multi-site population
+      ref_authors:
+      - Morinan G
+      - Dushin Y
+      - Sarapata G
+      - Rupprechter S
+      - Peng Y
+      - Girges C
+      - Salazar M
+      - Milabo C
+      - Sibley K
+      - Foltynie T
+      - Cociasu I
+      - Ricciardi L
+      - Baig F
+      - Morgante F
+      - Leyland LA
+      - Weil RS
+      - Gilron R
+      - O'Keeffe J
+      ref_publication_year: 2023
+      ref_journal: npj Parkinson's Disease
+  is_open: false
+  name: MDS-UPDRS
+  publication:
+    ref_url: https://doi.org/10.1002/mds.22340
+    ref_title: 'Movement Disorder Society-sponsored revision of the Unified Parkinson''s
+      Disease Rating Scale (MDS-UPDRS): Scale presentation and clinimetric testing
+      results'
+    ref_authors:
+    - Goetz CG
+    - Tilley BC
+    - Shaftman SR
+    - Stebbins GT
+    - Fahn S
+    - Martinez-Martin P
+    - Poewe W
+    - Sampaio C
+    - Stern MB
+    - Dodel R
+    - Dubois B
+    - Holloway R
+    - Jankovic J
+    - Kulisevsky J
+    - Lang AE
+    - Lees A
+    - Leurgans S
+    - LeWitt PA
+    - Nyenhuis D
+    - Olanow CW
+    - Rascol O
+    - Schrag A
+    - Teresi JA
+    - van Hilten JJ
+    - LaPelle N
+    ref_publication_year: 2008
+    ref_journal: Movement Disorders
+  purpose_detail: 'The MDS-UPDRS is the International Parkinson and Movement Disorder
+    Society (MDS) revision of the Unified Parkinson''s Disease Rating Scale, published
+    in 2008 after clinimetric testing. It has four parts: Part I, non-motor experiences
+    of daily living; Part II, motor experiences of daily living; Part III, the clinician-rated
+    motor examination; and Part IV, motor complications. Items are scored from 0 (normal)
+    to 4 (severe). The scale is the standard severity measure in Parkinson''s disease
+    trials and cohorts, and Part III is a frequent target for sensor and video analysis.
+    The MDS holds the copyright and requires a permission request for each use of
+    the scale. It also offers training and a certificate program. More than 25 official
+    translations exist. The last scoring change was made on 2019-08-13 to item 3.17
+    (rest tremor), and the Simplified Chinese translation was updated on 2026-04-20.'
+  related_to:
+  - B2AI_STANDARD:1376
+  - B2AI_STANDARD:1377
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:223
+  url: https://www.movementdisorders.org/MDS/MDS-Rating-Scales/MDS-Unified-Parkinsons-Disease-Rating-Scale-MDS-UPDRS.htm
