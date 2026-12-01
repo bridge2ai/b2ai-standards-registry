@@ -17108,6 +17108,7 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:714
   - B2AI_STANDARD:733
+  - B2AI_STANDARD:721
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:76
@@ -40374,6 +40375,8 @@ data_standardortools_collection:
   url: https://github.com/OHNLP/clinical-problem-standardization
 - id: B2AI_STANDARD:721
   category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_pilot
   concerns_data_topic:
   - B2AI_TOPIC:4
   - B2AI_TOPIC:9
@@ -40387,11 +40390,26 @@ data_standardortools_collection:
   - B2AI_ORG:76
   is_open: true
   name: ARES
-  purpose_detail: A Research Exploration System designed to improved the transparency
-    of observational data research. ARES is an opinionated framework that delineates
-    three levels of observational data assessment.
+  purpose_detail: ARES (A Research Exploration System) is an OHDSI web application
+    for exploring the characterization and data quality of patient-level observational
+    data converted to the OMOP Common Data Model. It organizes assessment at three
+    levels, a network of data sources contributing to a research agenda, an individual
+    data source, and a specific release of a source identified by its source, vocabulary,
+    CDM, and ETL versions. Its reports and visualizations are built from ACHILLES
+    characterization results and DataQualityDashboard check results, indexed with
+    the companion AresIndexer R package, so users can compare sources and track changes
+    in data quality across releases. ARES was developed by Frank DeFalco within the
+    OHDSI community and is distributed as a static web application. It is released
+    under the Apache 2.0 license and is under active development, with all releases
+    still tagged beta (latest v0.6-beta, August 2025).
+  related_to:
+  - B2AI_STANDARD:243
+  - B2AI_STANDARD:733
+  - B2AI_STANDARD:1306
   requires_registration: false
-  url: https://github.com/OHDSI/Ares
+  responsible_organization:
+  - B2AI_ORG:76
+  url: https://ohdsi.github.io/Ares/
   publication:
     ref_url: ''
 - id: B2AI_STANDARD:722
