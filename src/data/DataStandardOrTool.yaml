@@ -76224,3 +76224,80 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:233
   url: https://compumedicsneuroscan.com/
+- id: B2AI_STANDARD:1395
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - fileformat
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:41
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Open Ephys GUI, an open source plugin-based electrophysiology acquisition
+    application, and its Binary, Open Ephys and NWB recording formats
+  formal_specification: https://github.com/open-ephys/plugin-GUI
+  has_application:
+  - id: B2AI_APP:596
+    category: B2AI:Application
+    name: Real-time convolutional network detection of hippocampal sharp-wave ripples
+      in the Open Ephys GUI
+    description: This study trained one-dimensional convolutional neural networks
+      on high-density hippocampal local field potentials to detect sharp-wave ripples
+      in mice and rats. To test real-time use, the authors built an Open Ephys GUI
+      plugin that runs a TensorFlow model inside the acquisition pipeline and used
+      it for online detection and closed-loop optogenetic intervention in eight sessions
+      from five mice, comparing its performance with a Butterworth filter detector.
+      The plugin is distributed as CNNRippleDetectorOEPlugin.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.7554/eLife.77772
+      ref_title: Deep learning-based feature extraction for prediction and interpretation
+        of sharp-wave ripples in the rodent hippocampus
+      ref_authors:
+      - Navas-Olive A
+      - Amaducci R
+      - Jurado-Parras MT
+      - Sebastian ER
+      - de la Prida LM
+      ref_publication_year: 2022
+      ref_journal: eLife
+  is_open: true
+  name: Open Ephys GUI
+  publication:
+    ref_url: https://doi.org/10.1088/1741-2552/aa5eea
+    ref_title: 'Open Ephys: an open-source, plugin-based platform for multichannel
+      electrophysiology'
+    ref_authors:
+    - Siegle JH
+    - López AC
+    - Patel YA
+    - Abramov K
+    - Ohayon S
+    - Voigts J
+    ref_publication_year: 2017
+    ref_journal: Journal of Neural Engineering
+  purpose_detail: 'The Open Ephys GUI is open source software for acquiring, processing,
+    visualizing and recording multichannel electrophysiology data. It is built from
+    plugins: source plugins for hardware such as the Open Ephys acquisition board,
+    Intan, Neuropixels and ONIX, filter and detector plugins for real-time processing
+    and closed-loop experiments, and record engines that define the file formats.
+    By default it records in the Open Ephys Binary format, which stores continuous
+    data as flat interleaved sample arrays with JSON metadata and NumPy event files;
+    the legacy Open Ephys format and NWB 2 are available as installable plugins. The
+    GUI is maintained by Open Ephys and released under GPL-3.0; version 1.1.0 was
+    released in July 2026. Open Ephys recordings can be read with the open-ephys-python-tools
+    package, Neo and SpikeInterface.'
+  related_to:
+  - B2AI_STANDARD:231
+  - B2AI_STANDARD:1397
+  - B2AI_STANDARD:1399
+  - B2AI_STANDARD:1400
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:234
+  url: https://open-ephys.org/gui
