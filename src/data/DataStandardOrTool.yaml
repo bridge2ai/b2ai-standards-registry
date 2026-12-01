@@ -81235,3 +81235,78 @@ data_standardortools_collection:
   - B2AI_STANDARD:193
   requires_registration: false
   url: https://nipy.org/nibabel/
+- id: B2AI_STANDARD:1455
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:65
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Command-line converter from DICOM to NIfTI with BIDS JSON sidecar files
+  formal_specification: https://github.com/rordenlab/dcm2niix
+  has_application:
+  - id: B2AI_APP:652
+    category: B2AI:Application
+    name: Deep learning classification of brain MRI scan types for automated dataset
+      sorting
+    description: DeepDicomSort is a convolutional neural network that recognizes eight
+      brain MRI scan types, such as pre- and post-contrast T1-weighted, T2-weighted,
+      FLAIR, diffusion and perfusion images, from image appearance rather than DICOM
+      metadata. All DICOM input was first converted to NIfTI with dcm2niix as the
+      opening preprocessing step of the pipeline. Trained on 11065 scans of 719 brain
+      tumor patients, the network reached 98.7% accuracy on a held-out tumor test
+      set and 98.5% on 7227 scans of 1318 subjects from the Alzheimer's Disease Neuroimaging
+      Initiative. The sorted output can be written as a BIDS-compliant dataset.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1007/s12021-020-09475-7
+      ref_title: 'DeepDicomSort: An Automatic Sorting Algorithm for Brain Magnetic
+        Resonance Imaging Data'
+      ref_authors:
+      - van der Voort SR
+      - Smits M
+      - Klein S
+      - Alzheimer's Disease Neuroimaging Initiative
+      ref_publication_year: 2020
+      ref_journal: Neuroinformatics
+  has_relevant_organization:
+  - B2AI_ORG:264
+  is_open: true
+  name: dcm2niix
+  publication:
+    ref_url: https://doi.org/10.1016/j.jneumeth.2016.03.001
+    ref_title: 'The first step for neuroimaging data analysis: DICOM to NIfTI conversion'
+    ref_authors:
+    - Li X
+    - Morgan PS
+    - Ashburner J
+    - Smith J
+    - Rorden C
+    ref_publication_year: 2016
+    ref_journal: Journal of Neuroscience Methods
+  purpose_detail: dcm2niix is an open source command-line program that converts DICOM
+    images, and some proprietary formats such as Philips PAR/REC, into NIfTI files.
+    It handles vendor differences among GE, Siemens, Philips, Canon and other scanners,
+    including mosaic and enhanced DICOM, slice timing, diffusion gradient tables and
+    phase-encoding direction. Alongside each image it writes a JSON sidecar of acquisition
+    metadata that follows the Brain Imaging Data Structure (BIDS). dcm2niix is developed
+    by Chris Rorden at the University of South Carolina. It is released under a BSD-style
+    license, with bundled third-party components under their own permissive licenses.
+    It is updated frequently; version v1.0.20261029 was released in October 2026.
+    It is the default converter inside HeuDiConv, the MRIcroGL viewer and many BIDS
+    conversion tools, and it is commonly the first step that turns scanner output
+    into model-ready NIfTI data.
+  related_to:
+  - B2AI_STANDARD:98
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1458
+  - B2AI_STANDARD:883
+  requires_registration: false
+  url: https://github.com/rordenlab/dcm2niix
