@@ -28945,6 +28945,7 @@ data_standardortools_collection:
     integration, and cell type discovery algorithms.'
   related_to:
   - B2AI_STANDARD:501
+  - B2AI_STANDARD:539
   requires_registration: false
   url: https://cell-ontology.github.io/
 - id: B2AI_STANDARD:417
@@ -36852,14 +36853,55 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Provisional Cell Ontology
   formal_specification: https://github.com/obophenotype/provisional_cell_ontology
+  has_relevant_organization:
+  - B2AI_ORG:29
   is_open: true
   name: PCL
-  purpose_detail: Cell types that are provisionally defined by experimental techniques
-    such as single cell or single nucleus transcriptomics.
+  purpose_detail: The Provisional Cell Ontology (PCL) is an OBO Foundry ontology of
+    cell types that are defined provisionally by experimental techniques such as single-cell
+    or single-nucleus transcriptomics, rather than by a coherent set of classical
+    properties. All PCL terms are subclasses of conventionally defined Cell Ontology
+    (CL) classes, and terms may migrate into CL as more data supports conventional
+    definitions. Cell type terms link to their source taxonomy and dataset and may
+    carry marker gene sets computed with the NS-Forest random-forest algorithm. Its
+    components include the Brain Data Standards Ontology (from the BRAIN Initiative
+    Cell Census Network motor cortex mini-atlas of human, mouse, and marmoset) and
+    the Whole Human Brain and Whole Mouse Brain ontologies. PCL is maintained by David
+    Osumi-Sutherland and collaborators with the Ontology Development Kit and released
+    under CC BY 4.0 (latest release v2026-11-16 at curation). The Human Reference
+    Atlas uses PCL alongside CL for brain cell types.
+  related_to:
+  - B2AI_STANDARD:416
+  - B2AI_STANDARD:563
   requires_registration: false
   url: https://github.com/obophenotype/provisional_cell_ontology
   publication:
-    ref_url: ''
+    ref_url: https://doi.org/10.1038/s41597-022-01886-2
+    ref_title: Brain Data Standards - A method for building data-driven cell-type
+      ontologies
+    ref_authors:
+    - Tan SZK
+    - Kir H
+    - Aevermann BD
+    - Gillespie T
+    - Harris N
+    - Hawrylycz MJ
+    - Jorstad NL
+    - Lein ES
+    - Matentzoglu N
+    - Miller JA
+    - Mollenkopf TS
+    - Mungall CJ
+    - Ray PL
+    - Sanchez REA
+    - Staats B
+    - Vermillion J
+    - Yadav A
+    - Zhang Y
+    - Scheuermann RH
+    - Osumi-Sutherland D
+    ref_publication_year: 2023
+    ref_journal: Scientific Data
 - id: B2AI_STANDARD:540
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -38476,6 +38518,7 @@ data_standardortools_collection:
   - B2AI_STANDARD:1312
   - B2AI_STANDARD:501
   - B2AI_STANDARD:533
+  - B2AI_STANDARD:539
   requires_registration: false
   url: https://obophenotype.github.io/uberon/
 - id: B2AI_STANDARD:564
