@@ -74938,3 +74938,123 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:222
   url: https://naccdata.org/data-collection/forms-documentation/uds-4
+- id: B2AI_STANDARD:1379
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - diagnosticinstrument
+  - standards_process_maturity_final
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: National Institutes of Health Stroke Scale, a clinician-rated scale
+    of neurological deficit severity in acute stroke
+  has_application:
+  - id: B2AI_APP:577
+    category: B2AI:Application
+    name: Machine learning prediction of large vessel occlusion from NIHSS item scores
+    description: Huo and colleagues used the components of the NIHSS recorded at emergency
+      department stroke alerts as inputs to machine learning algorithms that predict
+      large vessel occlusion (LVO), comparing them against the aggregate NIHSS score
+      with a threshold of 6. In a retrospective cohort of 1,133 patients, 67 of whom
+      had LVO, a Gaussian process model reached an AUC of 0.874, compared with 0.819
+      for the aggregate NIHSS score. A proposed dual-stage Gaussian process model
+      achieved an overall sensitivity of 0.903 and specificity of 0.626.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.jstrokecerebrovasdis.2021.106030
+      ref_title: 'Large Vessel Occlusion Prediction in the Emergency Department with
+        National Institutes of Health Stroke Scale Components: A Machine Learning
+        Approach'
+      ref_authors:
+      - Huo D
+      - Leppert M
+      - Pollard R
+      - Poisson SN
+      - Fang X
+      - Rubinstein D
+      - Malenky I
+      - Eklund K
+      - Nyberg E
+      ref_publication_year: 2021
+      ref_journal: Journal of Stroke and Cerebrovascular Diseases
+  - id: B2AI_APP:578
+    category: B2AI:Application
+    name: Vision transformer classification of NIHSS-defined stroke severity from
+      multimodal MRI
+    description: Tuxunjiang and colleagues grouped 1,227 patients with acute ischemic
+      stroke into mild (NIHSS below 5) and moderate-to-severe (NIHSS 5 or above) classes
+      and used these NIHSS-defined labels to train models on multimodal MRI. They
+      compared clinical, radiomics and Vision Transformer deep learning models with
+      different fusion strategies. The best model, which used diffusion-weighted imaging
+      as the primary sequence with cross-fusion of other sequences, achieved an AUC
+      of 0.914 and accuracy of 0.830 in the test cohort.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.acra.2025.05.031
+      ref_title: Prediction of NIHSS Scores and Acute Ischemic Stroke Severity Using
+        a Cross-attention Vision Transformer Model with Multimodal MRI
+      ref_authors:
+      - Tuxunjiang P
+      - Huang C
+      - Zhou Z
+      - Zhao W
+      - Han B
+      - Tan W
+      - Wang J
+      - Kukun H
+      - Zhao W
+      - Xu R
+      - Aihemaiti A
+      - Subi Y
+      - Zou J
+      - Xie C
+      - Chang Y
+      - Wang Y
+      ref_publication_year: 2025
+      ref_journal: Academic Radiology
+  has_relevant_organization:
+  - B2AI_ORG:220
+  is_open: true
+  name: NIHSS
+  publication:
+    ref_url: https://doi.org/10.1161/01.str.20.7.864
+    ref_title: 'Measurements of acute cerebral infarction: a clinical examination
+      scale.'
+    ref_authors:
+    - Brott T
+    - Adams HP
+    - Olinger CP
+    - Marler JR
+    - Barsan WG
+    - Biller J
+    - Spilker J
+    - Holleran R
+    - Eberle R
+    - Hertzberg V
+    ref_publication_year: 1989
+    ref_journal: Stroke
+  purpose_detail: The National Institutes of Health Stroke Scale (NIHSS) is a standardized
+    clinician-administered examination that quantifies the severity of neurological
+    deficits after stroke. Developed through research supported by NINDS and first
+    published by Brott and colleagues in 1989, it scores performance in 11 categories,
+    including level of consciousness, gaze, visual fields, facial palsy, limb motor
+    function, ataxia, sensation, language, dysarthria and extinction or inattention,
+    with a total score from 0 (no deficit) to 42. It is used for acute stroke triage
+    and treatment decisions, as an eligibility criterion and outcome in stroke trials,
+    and in quality registries. NINDS distributes the scale as a free PDF without registration,
+    and rater training and certification are offered by organizations such as the
+    American Heart Association. The NIHSS is a Core instrument (ischemic stroke) in
+    the NINDS Stroke CDEs. In machine learning, NIHSS scores and item scores serve
+    as model inputs and as labels for stroke severity.
+  related_to:
+  - B2AI_STANDARD:867
+  - B2AI_STANDARD:1377
+  - B2AI_STANDARD:1380
+  requires_registration: false
+  url: https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale
