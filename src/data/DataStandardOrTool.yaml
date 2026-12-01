@@ -79221,3 +79221,75 @@ data_standardortools_collection:
   url: https://trackvis.org/docs/?subsect=fileformat
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1431
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - datamodel
+  - standards_process_maturity_development
+  - implementation_maturity_pilot
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:74
+  - B2AI_TOPIC:54
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Machine-readable JSON specification for neuroimaging statistical models
+    on BIDS datasets
+  formal_specification: https://github.com/bids-standard/stats-models
+  has_application:
+  - id: B2AI_APP:633
+    category: B2AI:Application
+    name: Modeling machine learning-extracted stimulus features in naturalistic fMRI
+      (Neuroscout)
+    description: Neuroscout is a platform for analysing naturalistic fMRI datasets,
+      such as movie and narrative studies, using stimulus annotations extracted automatically
+      with machine learning models through the pliers feature extraction framework,
+      including deep learning models. Analyses built on these predictors are specified
+      as BIDS Stats Models and executed by FitLins, a pipeline for estimating multi-level
+      general linear models defined by the specification. The authors note that, because
+      of the flexibility of the BIDS Stats Model specification, Neuroscout workflows
+      can be applied to any BIDS-compliant dataset. Meta-analytic case studies across
+      many datasets, for example an association between face presentation and right
+      fusiform face area activity across 17 datasets, were used to validate the automatic
+      feature extraction approach.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.7554/elife.79277
+      ref_title: Neuroscout, a unified platform for generalizable and reproducible
+        fMRI research
+      ref_authors:
+      - de la Vega A
+      - Rocca R
+      - Blair RW
+      - Markiewicz CJ
+      - Mentch J
+      - Kent JD
+      - Herholz P
+      - Ghosh SS
+      - Poldrack RA
+      - Yarkoni T
+      ref_publication_year: 2022
+      ref_journal: eLife
+  is_open: true
+  name: BIDS Stats Models
+  purpose_detail: 'BIDS Stats Models is a specification for describing statistical
+    models of neuroimaging data, mainly multi-level general linear models for functional
+    MRI, in a machine-readable JSON document. A model is a graph of nodes, one per
+    analysis level such as run, session, subject or dataset; each node defines its
+    variables, transformations, design matrix, hemodynamic response options and contrasts,
+    and edges describe how outputs pass between nodes. The specification is prescriptive:
+    a model together with a preprocessed BIDS dataset is meant to be enough to run
+    the analysis with little extra configuration. It is maintained by the BIDS community
+    in the stats-models repository under CC BY 4.0, with a Pydantic schema package
+    (bsmschema) for validation and a model zoo of examples; version 0.1.1 was released
+    in May 2025. FitLins executes BIDS Stats Models, and the Neuroscout platform uses
+    them for its analyses.'
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1432
+  requires_registration: false
+  url: https://bids-standard.github.io/stats-models/
+  publication:
+    ref_url: ''
