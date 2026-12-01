@@ -79116,3 +79116,40 @@ data_standardortools_collection:
   url: https://neurojson.org/
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1428
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  - standards_process_maturity_development
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:61
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Draft format for chunked, multiresolution NIfTI data in Zarr, compatible
+    with OME-NGFF
+  formal_specification: https://github.com/neuroscales/nifti-zarr
+  is_open: true
+  name: NIfTI-Zarr
+  purpose_detail: NIfTI-Zarr is a draft specification for storing neuroimaging volumes
+    in the Zarr format, so that data can be read in chunks and at several resolutions
+    from cloud storage and viewed remotely. It follows a minimal subset of the OME-NGFF
+    (OME-Zarr) multiscale image layout, so that OME-NGFF viewers can display the data
+    in scaled voxel space, and it also stores the raw binary NIfTI header; when the
+    NIfTI and OME-NGFF metadata conflict, the NIfTI header takes priority. This keeps
+    NIfTI orientation and intensity information that OME-NGFF cannot yet represent.
+    The specification is edited by Yael Balbastre (University College London) in the
+    neuroscales GitHub organization and includes conversion tables between NIfTI and
+    OME-NGFF metadata; the current version is 1.0.rc1, a release candidate. It addresses
+    neuroimaging datasets too large for single-file, single-resolution NIfTI.
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:394
+  - B2AI_STANDARD:1427
+  requires_registration: false
+  url: https://github.com/neuroscales/nifti-zarr
+  publication:
+    ref_url: ''
