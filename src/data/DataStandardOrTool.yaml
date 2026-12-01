@@ -79578,3 +79578,105 @@ data_standardortools_collection:
     - Fox PT
     ref_publication_year: 2000
     ref_journal: Human Brain Mapping
+- id: B2AI_STANDARD:1436
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:71
+  - B2AI_TOPIC:19
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:41
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Allen Mouse Brain Common Coordinate Framework version 3, a 3D reference
+    space and annotated atlas of the mouse brain
+  formal_specification: https://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/annotation/
+  is_open: true
+  name: Allen CCFv3
+  purpose_detail: The Allen Mouse Brain Common Coordinate Framework version 3 (CCFv3)
+    is a three-dimensional reference space and annotated atlas of the adult mouse
+    brain made by the Allen Institute for Brain Science. Its template is an average
+    brain at 10 micrometer voxel resolution built from serial two-photon tomography
+    images of 1,675 young adult C57BL/6J mice, and the brain was parcellated directly
+    in 3D, labeling every voxel with one of 43 isocortical areas and their layers,
+    314 subcortical gray matter structures, 81 fiber tracts, or 8 ventricular structures
+    from the Allen structure ontology. Template and annotation volumes are offered
+    at 10, 25, 50, and 100 micrometers through the AllenSDK Python package and the
+    Allen download server, which holds annotation releases from 2015 to 2022. The
+    CCF is openly accessible for research use under the Allen Institute Terms of Use.
+    Many community tools register experimental images to it.
+  related_to:
+  - B2AI_STANDARD:1437
+  - B2AI_STANDARD:1438
+  - B2AI_STANDARD:1444
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:254
+  url: https://community.brain-map.org/t/allen-mouse-ccf-accessing-and-using-related-data-and-tools/359
+  publication:
+    ref_url: https://doi.org/10.1016/j.cell.2020.04.007
+    ref_title: 'The Allen Mouse Brain Common Coordinate Framework: A 3D Reference
+      Atlas'
+    ref_authors:
+    - Wang Q
+    - Ding SL
+    - Li Y
+    - Royall J
+    - Feng D
+    - Lesnar P
+    - Graddis N
+    - Naeemi M
+    - Facer B
+    - Ho A
+    - Dolbeare T
+    - Blanchard B
+    - Dee N
+    - Wakeman W
+    - Hirokawa KE
+    - Szafer A
+    - Sunkin SM
+    - Oh SW
+    - Bernard A
+    - Phillips JW
+    - Hawrylycz M
+    - Koch C
+    - Zeng H
+    - Harris JA
+    - Ng L
+    ref_publication_year: 2020
+    ref_journal: Cell
+  has_application:
+  - id: B2AI_APP:636
+    category: B2AI:Application
+    name: DeepSlice neural network registration of mouse brain histology to the Allen
+      CCFv3
+    description: DeepSlice is a convolutional neural network, based on the Xception
+      architecture with nine linear outputs, that regresses the CCF anchoring vectors
+      used by the QuickNII tool to place a coronal mouse brain section in the Allen
+      CCFv3. It was trained on histological sections downloaded with their alignment
+      metadata from the Allen Gene Expression (131,000) and Connectivity (443,000)
+      Atlases, supplemented with 0.9 million synthetic coronal sections cut from the
+      Allen Nissl and serial two-photon volumes. DeepSlice retained registration accuracy
+      while improving speed more than 1,000-fold, and it is available as a Python
+      package and an online tool that feeds the QUINT quantification workflow.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41467-023-41645-4
+      ref_title: 'DeepSlice: rapid fully automatic registration of mouse brain imaging
+        to a volumetric atlas'
+      ref_authors:
+      - Carey H
+      - Pegios M
+      - Martin L
+      - Saleeba C
+      - Turner AJ
+      - Everett NA
+      - Bjerke IE
+      - Puchades MA
+      - Bjaalie JG
+      - McMullan S
+      ref_publication_year: 2023
+      ref_journal: Nature Communications
