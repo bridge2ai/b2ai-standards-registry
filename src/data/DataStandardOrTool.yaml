@@ -15376,6 +15376,8 @@ data_standardortools_collection:
     Includes NCI Thesaurus and Metathesaurus.
   related_to:
   - B2AI_STANDARD:714
+  - B2AI_STANDARD:501
+  - B2AI_STANDARD:1363
   requires_registration: true
   responsible_organization:
   - B2AI_ORG:71
@@ -28941,6 +28943,8 @@ data_standardortools_collection:
     Ontology (BDSO) for cell type navigation and search, and provides standardized
     cell type annotations essential for single-cell omics machine learning, cross-dataset
     integration, and cell type discovery algorithms.'
+  related_to:
+  - B2AI_STANDARD:501
   requires_registration: false
   url: https://cell-ontology.github.io/
 - id: B2AI_STANDARD:417
@@ -32372,6 +32376,7 @@ data_standardortools_collection:
     analysis.
   related_to:
   - B2AI_STANDARD:455
+  - B2AI_STANDARD:501
   requires_registration: false
   url: http://www.disease-ontology.org
   publication:
@@ -34108,6 +34113,7 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:484
   - B2AI_STANDARD:1310
+  - B2AI_STANDARD:501
   requires_registration: false
   url: https://mondo.monarchinitiative.org/
 - id: B2AI_STANDARD:496
@@ -34941,22 +34947,57 @@ data_standardortools_collection:
   contributor_name: Harry Caufield
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: NCI Thesaurus OBO Edition
-  formal_specification: https://github.com/NCI-Thesaurus/thesaurus-obo-edition
+  formal_specification: https://github.com/ncit-obo-org/ncit-obo-edition
   has_relevant_organization:
   - B2AI_ORG:74
   - B2AI_ORG:128
+  - B2AI_ORG:71
+  - B2AI_ORG:75
   has_training_resource:
   - B2AI_STANDARD:1007
   is_open: true
   name: NCIT
-  purpose_detail: A reference terminology that includes broad coverage of the cancer
-    domain, including cancer related diseases.
+  purpose_detail: The NCI Thesaurus OBO Edition is a version of the National Cancer
+    Institute Thesaurus (NCIt) converted to follow OBO Library conventions, so that
+    NCIt can be used and imported alongside other OBO ontologies. NCIt itself is a
+    reference terminology and ontology with broad coverage of cancer and related diseases,
+    findings, anatomy, therapies, genes, and other biomedical entities, maintained
+    by NCI Enterprise Vocabulary Services. The OBO edition uses OBO-style term identifiers
+    (NCIT_ prefix under purl.obolibrary.org) and annotation properties, and its goals
+    include modules for specific subsets and bridging axioms to Uberon and the Cell
+    Ontology. It was started by OBO community developers in collaboration with NCI
+    staff under an NCI/Leidos contract and is built with the Ontology Development
+    Kit. The original NCI-Thesaurus/thesaurus-obo-edition repository is archived and
+    no longer maintained, and development continues in the ncit-obo-org/ncit-obo-edition
+    repository, whose latest release is v2026-03-19. Releases are distributed as ncit.owl
+    and ncit.obo under CC BY 4.0, and the OBO Foundry describes them as experimental.
   related_to:
   - B2AI_STANDARD:714
+  - B2AI_STANDARD:224
+  - B2AI_STANDARD:416
+  - B2AI_STANDARD:467
+  - B2AI_STANDARD:495
+  - B2AI_STANDARD:563
+  - B2AI_STANDARD:811
+  - B2AI_STANDARD:1363
   requires_registration: false
-  url: https://github.com/NCI-Thesaurus/thesaurus-obo-edition
+  url: https://github.com/ncit-obo-org/ncit-obo-edition
   publication:
-    ref_url: ''
+    ref_url: https://ceur-ws.org/Vol-2137/ws_ONCONTO_paper_4.pdf
+    ref_title: Tailoring the NCI Thesaurus for use in the OBO Library
+    ref_authors:
+    - Balhoff JP
+    - Brush M
+    - Christopherson L
+    - de Coronado S
+    - Fragoso G
+    - Haendel MA
+    - Mungall CJ
+    - Robasky K
+    - Vasilevsky N
+    - Wright LW
+    ref_publication_year: 2017
+    ref_journal: CEUR Workshop Proceedings
 - id: B2AI_STANDARD:502
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -38413,6 +38454,7 @@ data_standardortools_collection:
   - B2AI_STANDARD:455
   - B2AI_STANDARD:575
   - B2AI_STANDARD:1312
+  - B2AI_STANDARD:501
   requires_registration: false
   url: https://obophenotype.github.io/uberon/
 - id: B2AI_STANDARD:564
@@ -38457,6 +38499,7 @@ data_standardortools_collection:
     improved data quality and analytical accuracy.
   related_to:
   - B2AI_STANDARD:485
+  - B2AI_STANDARD:1363
   requires_registration: true
   url: https://www.nlm.nih.gov/research/umls/knowledge_sources/metathesaurus/index.html
   used_in_bridge2ai: true
@@ -39949,6 +39992,7 @@ data_standardortools_collection:
   - B2AI_STANDARD:1293
   - B2AI_STANDARD:1316
   - B2AI_STANDARD:1317
+  - B2AI_STANDARD:1363
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:185
@@ -46334,6 +46378,7 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:484
   - B2AI_STANDARD:810
+  - B2AI_STANDARD:501
   requires_registration: false
   url: https://github.com/INCATools/ontology-development-kit
 - id: B2AI_STANDARD:812
@@ -73090,3 +73135,112 @@ data_standardortools_collection:
     - Smith B
     ref_publication_year: 2024
     ref_journal: PLOS ONE
+- id: B2AI_STANDARD:1363
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:8
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:81
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: National Cancer Institute Thesaurus
+  formal_specification: https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/
+  has_relevant_organization:
+  - B2AI_ORG:71
+  has_training_resource:
+  - B2AI_STANDARD:1007
+  is_open: true
+  name: NCI Thesaurus
+  purpose_detail: The NCI Thesaurus (NCIt) is the National Cancer Institute's reference
+    terminology and description logic ontology for cancer research and care. It covers
+    cancers and other diseases, findings and abnormalities, anatomy, genes and gene
+    products, drugs and chemicals, and clinical and research activities, giving each
+    concept a code, preferred name, synonyms, a definition, and asserted relationships.
+    NCIt is produced by NCI Enterprise Vocabulary Services in the NCI Center for Biomedical
+    Informatics and Information Technology and is released monthly in OWL and flat-file
+    formats, with version 26.10d (October 2026) the latest listed by the EVS API as
+    of December 2026. Content is released under CC BY 4.0. NCIt is the semantic basis
+    for the caDSR common data elements, hosts the CDISC controlled terminology and
+    FDA terminology subsets, and is used for Genomic Data Commons submissions. It
+    is also distributed through UMLS and BioPortal, and a separate OBO Library edition
+    adapts it for use with OBO ontologies.
+  related_to:
+  - B2AI_STANDARD:224
+  - B2AI_STANDARD:501
+  - B2AI_STANDARD:564
+  - B2AI_STANDARD:714
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:185
+  url: https://evsexplore.semantics.cancer.gov/evsexplore/welcome?terminology=ncit
+  publication:
+    ref_url: https://doi.org/10.1016/j.jbi.2006.02.013
+    ref_title: 'NCI Thesaurus: A semantic model integrating cancer-related clinical
+      and molecular information'
+    ref_authors:
+    - Sioutos N
+    - de Coronado S
+    - Haber MW
+    - Hartel FW
+    - Shaiu WL
+    - Wright LW
+    ref_publication_year: 2007
+    ref_journal: Journal of Biomedical Informatics
+  has_application:
+  - id: B2AI_APP:560
+    category: B2AI:Application
+    name: Bio-ML benchmark for machine learning ontology matching with NCIt tasks
+    description: Bio-ML is a set of machine-learning-friendly biomedical ontology
+      matching datasets released for the OAEI Bio-ML track, with equivalence and subsumption
+      tasks, partial reference mappings for training and validation, and ranking-based
+      evaluation. Three of its five task pairs involve the NCI Thesaurus, NCIT-DOID
+      (Disease) built from Mondo mappings and SNOMED-NCIT (Pharm) and SNOMED-NCIT
+      (Neoplas) built from UMLS, using NCIt BioPortal versions 18.05d and 21.02d.
+      On NCIT-DOID equivalence matching the BERT-based BERTMap reached an F1 of 0.868
+      and Hits@1 of 0.953, and for subsumption BERTSubs reached an MRR of 0.601 against
+      0.388 for OWL2Vec* with a random forest. The NCIt used is the NCI-released OWL
+      file rather than the OBO edition.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1007/978-3-031-19433-7_33
+      ref_title: Machine Learning-Friendly Biomedical Datasets for Equivalence and
+        Subsumption Ontology Matching
+      ref_authors:
+      - He Y
+      - Chen J
+      - Dong H
+      - Jiménez-Ruiz E
+      - Hadian A
+      - Horrocks I
+      ref_publication_year: 2022
+      ref_journal: Lecture Notes in Computer Science
+  - id: B2AI_APP:561
+    category: B2AI:Application
+    name: Representation learning for aligning NCI Thesaurus anatomy with other ontologies
+    description: Kolyvakis and colleagues developed a representation learning approach
+      to ontology matching that embeds ontology terms with a phrase retrofitting strategy,
+      which writes synonymy information from the ontologies and semantic lexicons
+      onto pretrained word vectors, and uses a denoising autoencoder to detect outlier
+      alignments. It was evaluated on aligning the Adult Mouse Anatomy ontology with
+      the anatomy portion of the NCI Thesaurus (OAEI anatomy track, 3,304 NCI classes,
+      F1 of 0.94) and on aligning a fragment of the Foundational Model of Anatomy
+      with NCIt (6,488 NCI classes, F1 of 0.932) using UMLS-derived reference alignments.
+      The NCIt versions came from the Ontology Alignment Evaluation Initiative, not
+      the OBO edition.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1186/s13326-018-0187-8
+      ref_title: 'Biomedical ontology alignment: an approach based on representation
+        learning'
+      ref_authors:
+      - Kolyvakis P
+      - Kalousis A
+      - Smith B
+      - Kiritsis D
+      ref_publication_year: 2018
+      ref_journal: Journal of Biomedical Semantics
