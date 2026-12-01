@@ -79815,3 +79815,87 @@ data_standardortools_collection:
       - Lam F
       ref_publication_year: 2024
       ref_journal: Nature Methods
+- id: B2AI_STANDARD:1439
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:80
+  - B2AI_TOPIC:50
+  - B2AI_TOPIC:22
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Cognitive Atlas, a collaborative ontology of mental concepts, experimental
+    tasks, and their relations
+  formal_specification: https://www.cognitiveatlas.org/api
+  is_open: true
+  name: Cognitive Atlas
+  purpose_detail: The Cognitive Atlas is a collaborative knowledge base and ontology
+    of cognitive science that defines mental concepts, the experimental tasks used
+    to manipulate and measure them, and assertions relating them, for example that
+    one concept is a kind of another. It is led by Russell Poldrack at Stanford University,
+    was supported by NIMH grant R01MH082795, and is now supported by NSF grant OAC-1649658.
+    In December 2026 the site listed 918 concepts, 859 tasks, 242 phenotypes, and
+    44 collections, including disorder terms from the Disease Ontology and matrices
+    for the NIMH Research Domain Criteria. Anyone can browse the content and query
+    the REST API without an account, while editing requires a contributor account,
+    and the knowledge base can record disagreement about definitions and assertions
+    as well as agreement. Cognitive Atlas identifiers are used to annotate task fMRI
+    data, for example in the BIDS CogAtlasID field and in NeuroVault image metadata.
+    Its content is released under the Creative Commons Attribution-ShareAlike 3.0
+    United States license.
+  related_to:
+  - B2AI_STANDARD:1440
+  - B2AI_STANDARD:1415
+  - B2AI_STANDARD:1414
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1421
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:186
+  url: https://www.cognitiveatlas.org/
+  publication:
+    ref_url: https://doi.org/10.3389/fninf.2011.00017
+    ref_title: 'The Cognitive Atlas: Toward a Knowledge Foundation for Cognitive Neuroscience'
+    ref_authors:
+    - Poldrack RA
+    - Kittur A
+    - Kalar D
+    - Miller E
+    - Seppa C
+    - Gil Y
+    - Parker DS
+    - Sabb FW
+    - Bilder RM
+    ref_publication_year: 2011
+    ref_journal: Frontiers in Neuroinformatics
+  has_application:
+  - id: B2AI_APP:638
+    category: B2AI:Application
+    name: Decoding Cognitive Atlas concepts from NeuroVault fMRI maps with neural
+      networks
+    description: Menuet and colleagues labeled the fMRI statistical maps in NeuroVault
+      with Cognitive Atlas concepts found in each image's user-provided metadata,
+      then enriched the labels with imputation rules or learned similarities. They
+      projected the maps onto a dictionary of brain components and trained neural
+      networks on dictionaries (NNoD) on tens of thousands of images to predict the
+      cognitive labels. The model decoded more than 50 classes of mental processes
+      on a large held-out test set, and on 37 concepts matched in the Individual Brain
+      Charting collection it was compared against GCLDA and NeuroSynth decoders after
+      training on 96 concepts from the other collections.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41598-022-10710-1
+      ref_title: Comprehensive decoding mental processes from Web repositories of
+        functional brain images
+      ref_authors:
+      - Menuet R
+      - Meudec R
+      - Dockès J
+      - Varoquaux G
+      - Thirion B
+      ref_publication_year: 2022
+      ref_journal: Scientific Reports
