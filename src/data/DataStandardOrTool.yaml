@@ -28477,6 +28477,7 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:512
   - B2AI_STANDARD:543
+  - B2AI_STANDARD:432
   requires_registration: false
   url: http://basic-formal-ontology.org/
 - id: B2AI_STANDARD:409
@@ -29841,14 +29842,43 @@ data_standardortools_collection:
   formal_specification: https://github.com/ClinicalTrialOntology/CTO/
   has_relevant_organization:
   - B2AI_ORG:33
+  - B2AI_ORG:178
   is_open: true
   name: CTO
-  purpose_detail: A structured resource integrating basic terms and concepts in the
-    context of clinical trials.
+  purpose_detail: The Core Ontology of Clinical Trials (CTO) is an OBO Foundry ontology
+    that represents clinical trials with a small set of core terms. Its terms were
+    chosen mainly from the WHO/ICMJE and ClinicalTrials.gov trial registration data
+    elements, and its design follows the PICO (population, intervention, comparison,
+    outcome) framework. CTO uses Basic Formal Ontology as its top-level ontology,
+    imports existing terms from the Ontology of Precision Medicine and Investigation
+    (OPMI) and other OBO ontologies, and defines its own clinical trial-specific terms.
+    It was developed by Fraunhofer SCAI, the University of Michigan, NCBI PubChem,
+    and collaborators. Its first use cases linked drugs in PubChemRDF to the clinical
+    trials that investigate them and supported CTO-based literature search in the
+    SCAIView text mining engine. CTO is released under the CC BY 4.0 license. The
+    repository has no tagged releases and was last updated in May 2024.
+  related_to:
+  - B2AI_STANDARD:408
+  - B2AI_STANDARD:524
   requires_registration: false
   url: https://github.com/ClinicalTrialOntology/CTO/
   publication:
-    ref_url: ''
+    ref_url: https://ceur-ws.org/Vol-2807/paperH.pdf
+    ref_title: 'CTO: a Community-Based Clinical Trial Ontology and its Applications
+      in PubChemRDF and SCAIView'
+    ref_authors:
+    - Lin AY
+    - Gebel S
+    - Li QL
+    - Madan S
+    - Darms J
+    - Bolton E
+    - Smith B
+    - Hofmann-Apitius M
+    - He YO
+    - Kodamullil AT
+    ref_publication_year: 2020
+    ref_journal: CEUR Workshop Proceedings
 - id: B2AI_STANDARD:433
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -35962,6 +35992,8 @@ data_standardortools_collection:
   name: OPMI
   purpose_detail: Entities and relations associated with precision medicine and related
     investigations at different conditions.
+  related_to:
+  - B2AI_STANDARD:432
   requires_registration: false
   url: https://github.com/OPMI/opmi
   publication:
