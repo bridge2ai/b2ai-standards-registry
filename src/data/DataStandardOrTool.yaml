@@ -73986,3 +73986,137 @@ data_standardortools_collection:
     - Makeig S
     ref_publication_year: 2021
     ref_journal: NeuroImage
+- id: B2AI_STANDARD:1368
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - guidelines
+  - implementation_maturity_production
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Standardized Computer-based Organized Reporting of EEG, a consensus
+    terminology and structured report format for clinical EEG
+  formal_specification: https://hed-schemas.readthedocs.io/en/latest/hed_score_schema.html
+  has_relevant_organization:
+  - B2AI_ORG:215
+  is_open: true
+  name: SCORE
+  purpose_detail: Standardized Computer-based Organized Reporting of EEG (SCORE) is
+    a consensus set of terms, definitions, and report structure for describing clinical
+    EEG recordings. The reader records each finding by choosing predefined terms for
+    its features, such as background activity, interictal and ictal patterns, artifacts,
+    and the overall clinical interpretation, and a structured report is generated
+    from those choices. SCORE was first published in 2013 by a European expert group,
+    and the second version (2017) was produced by an International Federation of Clinical
+    Neurophysiology (IFCN) task force and endorsed by the IFCN and the International
+    League Against Epilepsy. The terms are implemented in the SCORE EEG reporting
+    software from Holberg EEG, which has free and commercial editions, and a machine-readable
+    version is maintained as the HED-SCORE library schema of Hierarchical Event Descriptors
+    under CC BY 4.0. SCORE-annotated EEG databases have been used to train clinical
+    EEG interpretation models.
+  related_to:
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:1367
+  - B2AI_STANDARD:1369
+  - B2AI_STANDARD:1370
+  - B2AI_STANDARD:1408
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:218
+  url: https://doi.org/10.1016/j.clinph.2017.07.418
+  publication:
+    ref_url: https://doi.org/10.1016/j.clinph.2017.07.418
+    ref_title: 'Standardized computer-based organized reporting of EEG: SCORE – Second
+      version'
+    ref_authors:
+    - Beniczky S
+    - Aurlien H
+    - Brøgger JC
+    - Hirsch LJ
+    - Schomer DL
+    - Trinka E
+    - Pressler RM
+    - Wennberg R
+    - Visser GH
+    - Eisermann M
+    - Diehl B
+    - Lesser RP
+    - Kaplan PW
+    - Nguyen The Tich S
+    - Lee JW
+    - Martins-da-Silva A
+    - Stefan H
+    - Neufeld M
+    - Rubboli G
+    - Fabricius M
+    - Gardella E
+    - Terney D
+    - Meritam P
+    - Eichele T
+    - Asano E
+    - Cox F
+    - van Emde Boas W
+    - Mameniskiene R
+    - Marusic P
+    - Zárubová J
+    - Schmitt FC
+    - Rosén I
+    - Fuglsang-Frederiksen A
+    - Ikeda A
+    - MacDonald DB
+    - Terada K
+    - Ugawa Y
+    - Zhou D
+    - Herman ST
+    ref_publication_year: 2017
+    ref_journal: Clinical Neurophysiology
+  has_application:
+  - id: B2AI_APP:571
+    category: B2AI:Application
+    name: SCORE-AI automated interpretation of routine clinical EEG
+    description: SCORE-AI is a convolutional neural network that separates normal
+      from abnormal routine EEG recordings and classifies abnormal ones as epileptiform-focal,
+      epileptiform-generalized, nonepileptiform-focal, or nonepileptiform-diffuse.
+      It was developed on 30,493 EEGs that 17 experts had annotated with SCORE terminology
+      in the SCORE EEG Premium software, and it was tested on a multicenter set of
+      100 EEGs read by 11 experts, a single-center SCORE EEG set of 9,785 EEGs, and
+      a benchmark set of 60 EEGs with an external reference standard. The model reached
+      areas under the ROC curve of 0.89 to 0.96 across abnormality categories, with
+      performance similar to human experts, and its accuracy for epileptiform abnormalities
+      on the benchmark set (88.3%) was significantly higher than that of three previously
+      published models.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1001/jamaneurol.2023.1645
+      ref_title: Automated Interpretation of Clinical Electroencephalograms Using
+        Artificial Intelligence
+      ref_authors:
+      - Tveit J
+      - Aurlien H
+      - Plis S
+      - Calhoun VD
+      - Tatum WO
+      - Schomer DL
+      - Arntsen V
+      - Cox F
+      - Fahoum F
+      - Gallentine WB
+      - Gardella E
+      - Hahn CD
+      - Husain AM
+      - Kessler S
+      - Kural MA
+      - Nascimento FA
+      - Tankisi H
+      - Ulvin LB
+      - Wennberg R
+      - Beniczky S
+      ref_publication_year: 2023
+      ref_journal: JAMA Neurology
