@@ -81724,3 +81724,107 @@ data_standardortools_collection:
   - B2AI_STANDARD:779
   requires_registration: false
   url: https://neurodesk.org/
+- id: B2AI_STANDARD:1460
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  - machinelearningframework
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:65
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: PyTorch library for loading, preprocessing, augmenting and patch-based
+    sampling of 3D medical images
+  formal_specification: https://github.com/TorchIO-project/torchio
+  has_application:
+  - id: B2AI_APP:657
+    category: B2AI:Application
+    name: Deep learning detection of schizophrenia from 3D structural brain MRI
+    description: This study trained 3D convolutional neural networks on whole-brain
+      T1-weighted MRI to separate patients with schizophrenia from healthy controls,
+      using 887 scans from three open datasets (BrainGluSchi, COBRE and NMorphCH)
+      obtained through SchizConnect. Transforms from TorchIO were used to augment
+      the training data. The best model distinguished patients from controls on unseen
+      scans with an area under the ROC curve of 0.987. Regional analysis pointed to
+      subcortical regions and the ventricles as the most predictive structures.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41598-023-41359-z
+      ref_title: Detecting schizophrenia with 3D structural brain MRI using deep learning
+      ref_authors:
+      - Zhang J
+      - Rao VM
+      - Tian Y
+      - Yang Y
+      - Acosta N
+      - Wan Z
+      - Lee PY
+      - Zhang C
+      - Kegeles LS
+      - Small SA
+      - Guo J
+      ref_publication_year: 2023
+      ref_journal: Scientific Reports
+  - id: B2AI_APP:658
+    category: B2AI:Application
+    name: Automatic segmentation of the choroid plexuses in multiple sclerosis
+    description: This study developed a two-step 3D U-Net that segments the choroid
+      plexuses from 3D T1-weighted MRI, trained and validated on a research cohort
+      of 141 participants (97 people with multiple sclerosis and 44 healthy controls)
+      and tested on clinical data from people with radiologically isolated syndrome.
+      Data augmentations during training were computed with TorchIO. The method reached
+      an average Dice coefficient of 0.72 and a volume correlation of 0.86 on the
+      research cohort, outperforming FreeSurfer and FastSurfer. On the clinical dataset
+      it reached a Dice of 0.67, close to the inter-rater agreement of 0.64.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.nicl.2023.103368
+      ref_title: 'Automatic segmentation of the choroid plexuses: Method and validation
+        in controls and patients with multiple sclerosis'
+      ref_authors:
+      - Yazdan-Panah A
+      - Schmidt-Mengin M
+      - Ricigliano VA
+      - Soulier T
+      - Stankoff B
+      - Colliot O
+      ref_publication_year: 2023
+      ref_journal: 'NeuroImage: Clinical'
+  is_open: true
+  name: TorchIO
+  publication:
+    ref_url: https://doi.org/10.1016/j.cmpb.2021.106236
+    ref_title: 'TorchIO: A Python library for efficient loading, preprocessing, augmentation
+      and patch-based sampling of medical images in deep learning'
+    ref_authors:
+    - Pérez-García F
+    - Sparks R
+    - Ourselin S
+    ref_publication_year: 2021
+    ref_journal: Computer Methods and Programs in Biomedicine
+  purpose_detail: TorchIO is an open source Python library for preparing 3D medical
+    images for deep learning with PyTorch. It reads volumes in formats supported by
+    SimpleITK and NiBabel, such as NIfTI, NRRD, MHA and DICOM series, and keeps the
+    spatial metadata of each image. It provides intensity and spatial preprocessing
+    transforms such as resampling, cropping, padding and normalization, and augmentation
+    transforms that simulate MRI artifacts like motion, ghosting, spikes and bias
+    fields as well as random affine and elastic deformations. Patch-based samplers
+    and aggregators support training and inference on volumes too large to fit in
+    GPU memory. TorchIO was created by Fernando Pérez-García at University College
+    London and King's College London and is released under the Apache 2.0 license.
+    Version 1.2.1 was released in June 2026. It is used in many segmentation and classification
+    studies.
+  related_to:
+  - B2AI_STANDARD:816
+  - B2AI_STANDARD:788
+  - B2AI_STANDARD:1334
+  - B2AI_STANDARD:1454
+  - B2AI_STANDARD:233
+  requires_registration: false
+  url: https://torchio.org/
