@@ -79430,3 +79430,101 @@ data_standardortools_collection:
       - Kolachalama VB
       ref_publication_year: 2020
       ref_journal: Brain
+- id: B2AI_STANDARD:1434
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:71
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: TemplateFlow, a FAIR archive and Python client for neuroimaging templates
+    and atlases
+  formal_specification: https://github.com/templateflow/templateflow
+  has_relevant_organization:
+  - B2AI_ORG:186
+  is_open: true
+  name: TemplateFlow
+  purpose_detail: TemplateFlow is a version-controlled archive of neuroimaging templates
+    and atlases with a Python client for querying and downloading them programmatically.
+    The archive is a DataLad super-dataset in which each template, such as MNI152NLin2009cAsym,
+    MNI152NLin6Asym, fsaverage, fsLR, the Waxholm Space rat template, and infant and
+    pediatric templates, is stored with its atlas labels, segmentations, masks, and
+    metadata under BIDS-like file naming. The GitHub archive held 30 template directories
+    in December 2026, covering human, macaque, rat, and mouse references. New templates
+    are submitted through the TemplateFlow Manager command line tool, which starts
+    a peer review before acceptance. The project is maintained by the NiPreps developers.
+    The python-client is released under the Apache 2.0 license, with version 25.1.1
+    published in October 2025, while individual templates carry their own licenses.
+    fMRIPrep and other NiPreps pipelines, as well as tools such as DeepPrep, fetch
+    their standard spaces through TemplateFlow.
+  related_to:
+  - B2AI_STANDARD:1433
+  - B2AI_STANDARD:1438
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1452
+  - B2AI_STANDARD:1450
+  requires_registration: false
+  url: https://www.templateflow.org/
+  publication:
+    ref_url: https://doi.org/10.1038/s41592-022-01681-2
+    ref_title: 'TemplateFlow: FAIR-sharing of multi-scale, multi-species brain models'
+    ref_authors:
+    - Ciric R
+    - Thompson WH
+    - Lorenz R
+    - Goncalves M
+    - MacNicol EE
+    - Markiewicz CJ
+    - Halchenko YO
+    - Ghosh SS
+    - Gorgolewski KJ
+    - Poldrack RA
+    - Esteban O
+    ref_publication_year: 2022
+    ref_journal: Nature Methods
+  has_application:
+  - id: B2AI_APP:635
+    category: B2AI:Application
+    name: DeepPrep deep learning neuroimaging preprocessing with TemplateFlow standard
+      spaces
+    description: DeepPrep is a preprocessing pipeline for structural and functional
+      MRI that replaces slow steps with deep learning modules, including FastSurferCNN
+      segmentation, FastCSR cortical surface reconstruction, SUGAR surface registration,
+      and SynthMorph volumetric registration, under a Nextflow workflow manager. Its
+      SynthMorph registration scripts retrieve the target standard template, for example
+      MNI152NLin6Asym or MNI152NLin2009cAsym, through the TemplateFlow Python API,
+      and outputs can be produced in any volumetric or surface template available
+      on TemplateFlow. Evaluated on over 55,000 scans, DeepPrep processed a UK Biobank
+      participant in 31.6 minutes on average, 10.1 times faster than fMRIPrep.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41592-025-02599-1
+      ref_title: 'DeepPrep: an accelerated, scalable and robust pipeline for neuroimaging
+        preprocessing empowered by deep learning'
+      ref_authors:
+      - Ren J
+      - An N
+      - Lin C
+      - Zhang Y
+      - Sun Z
+      - Zhang W
+      - Li S
+      - Guo N
+      - Cui W
+      - Hu Q
+      - Wang W
+      - Wu X
+      - Wang Y
+      - Jiang T
+      - Satterthwaite TD
+      - Wang D
+      - Liu H
+      ref_publication_year: 2025
+      ref_journal: Nature Methods
