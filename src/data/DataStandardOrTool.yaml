@@ -76556,3 +76556,82 @@ data_standardortools_collection:
   - B2AI_STANDARD:1400
   requires_registration: false
   url: https://neo.readthedocs.io/
+- id: B2AI_STANDARD:1400
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:41
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Unified Python framework for spike sorting, with the ProbeInterface
+    probe description library
+  formal_specification: https://github.com/SpikeInterface/spikeinterface
+  has_application:
+  - id: B2AI_APP:599
+    category: B2AI:Application
+    name: Early classification of an Alzheimer's disease rat model from hippocampal
+      electrophysiology
+    description: This study recorded hippocampal activity in 6-month-old, presymptomatic
+      TgF344-AD rats and wild-type littermates and used machine learning classifiers
+      to predict genotype. Spike sorting of the high-frequency signals was run with
+      the Tridesclous sorter through SpikeInterface, and spike train distance and
+      synchrony metrics derived from the sorted units were used as classifier features
+      alongside band power features from local field potentials. Gamma band power
+      was the most informative single signal, and stacking the spiking and local field
+      potential models reached 100% classification accuracy.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.isci.2023.107454
+      ref_title: Early classification of Alzheimer's disease phenotype based on hippocampal
+        electrophysiology in the TgF344-AD rat model
+      ref_authors:
+      - Moradi F
+      - van den Berg M
+      - Mirjebreili M
+      - Kosten L
+      - Verhoye M
+      - Amiri M
+      - Keliris GA
+      ref_publication_year: 2023
+      ref_journal: iScience
+  is_open: true
+  name: SpikeInterface
+  publication:
+    ref_url: https://doi.org/10.7554/eLife.61834
+    ref_title: SpikeInterface, a unified framework for spike sorting
+    ref_authors:
+    - Buccino AP
+    - Hurwitz CL
+    - Garcia S
+    - Magland J
+    - Siegle JH
+    - Hurwitz R
+    - Hennig MH
+    ref_publication_year: 2020
+    ref_journal: eLife
+  purpose_detail: 'SpikeInterface is an open source Python framework that gives a
+    single interface to many spike sorting programs (such as Kilosort, MountainSort,
+    and Tridesclous) and covers the steps around them: reading recordings through
+    Neo, preprocessing, running sorters locally or in containers, post-processing,
+    quality metrics, comparison of sorter outputs with each other or with ground truth,
+    and export to formats such as NWB and Phy. Its companion library ProbeInterface
+    (Garcia et al. 2022, doi:10.3389/fninf.2022.823056) describes the geometry and
+    wiring of extracellular probes and provides a JSON probe file format and a public
+    library of probe definitions. Both are developed by the SpikeInterface team and
+    released under the MIT license; SpikeInterface 0.106.0 and ProbeInterface 0.5.0
+    were released in November 2026, and development is active.'
+  related_to:
+  - B2AI_STANDARD:1399
+  - B2AI_STANDARD:231
+  - B2AI_STANDARD:1395
+  - B2AI_STANDARD:1392
+  - B2AI_STANDARD:1393
+  requires_registration: false
+  url: https://spikeinterface.readthedocs.io/
