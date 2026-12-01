@@ -79899,3 +79899,73 @@ data_standardortools_collection:
       - Thirion B
       ref_publication_year: 2022
       ref_journal: Scientific Reports
+- id: B2AI_STANDARD:1440
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  concerns_data_topic:
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:80
+  - B2AI_TOPIC:22
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Cognitive Paradigm Ontology, an ontology of stimuli, instructions,
+    and responses for neuroimaging paradigms
+  formal_specification: http://www.cogpo.org/ontologies/CogPOver1.owl
+  has_relevant_organization:
+  - B2AI_ORG:257
+  is_open: true
+  name: CogPO
+  purpose_detail: The Cognitive Paradigm Ontology (CogPO) is an ontology for describing
+    the experimental paradigms used in functional neuroimaging studies. Rather than
+    naming a paradigm, it describes each paradigm by three orthogonal components that
+    can be observed directly, the stimulus presented, the instructions given, and
+    the response returned, so that studies using differently named but equivalent
+    tasks can be compared and queried. CogPO was derived from the BrainMap database
+    taxonomy by Angela Laird at the Research Imaging Institute of the University of
+    Texas Health Science Center San Antonio and Jessica Turner at the Mind Research
+    Network with NIMH support (R01MH084812), and uses Basic Formal Ontology as its
+    upper level. Version 1.0, released in November 2010, is available as an OWL file
+    from the project site and through BioPortal and was submitted to the NIF Standard
+    Ontology. No later release is listed, so the ontology appears to be in maintenance
+    only.
+  related_to:
+  - B2AI_STANDARD:1439
+  - B2AI_STANDARD:1275
+  requires_registration: false
+  url: http://www.cogpo.org/
+  publication:
+    ref_url: https://doi.org/10.1007/s12021-011-9126-x
+    ref_title: 'The Cognitive Paradigm Ontology: Design and Application'
+    ref_authors:
+    - Turner JA
+    - Laird AR
+    ref_publication_year: 2012
+    ref_journal: Neuroinformatics
+  has_application:
+  - id: B2AI_APP:639
+    category: B2AI:Application
+    name: Ontology-informed multi-label decoding of fMRI studies annotated with CogPO
+    description: Varoquaux and colleagues built an atlas of cognitive functions from
+      30 task fMRI studies covering 196 experimental conditions, describing each condition
+      with CogPO terms for stimulus modality, explicit stimulus, and explicit response,
+      extended with a few terms such as language from the Cognitive Atlas. They trained
+      an ontology-informed decoder, two stacked layers of logistic regression models
+      whose first layer separates terms related in the ontology, to predict these
+      terms from brain activity maps. The decoder predicted cognitive terms in held-out
+      subjects and in held-out studies better than plain logistic regression, naive
+      Bayes, and NeuroSynth decoding, measured by the area under the ROC curve.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1371/journal.pcbi.1006565
+      ref_title: Atlases of cognition with large-scale human brain mapping
+      ref_authors:
+      - Varoquaux G
+      - Schwartz Y
+      - Poldrack RA
+      - Gauthier B
+      - Bzdok D
+      - Poline JB
+      - Thirion B
+      ref_publication_year: 2018
+      ref_journal: PLOS Computational Biology
