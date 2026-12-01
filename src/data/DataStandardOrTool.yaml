@@ -75818,3 +75818,88 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:227
   url: https://www.brainproducts.com/support-resources/brainvision-core-data-format-1-0/
+- id: B2AI_STANDARD:1388
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Multiscale Electrophysiology Format version 3 and its successor, Multiscale
+    Electrophysiology Data, compressed and encrypted formats for long-term electrophysiology
+    recordings
+  formal_specification: https://github.com/msel-source/meflib
+  has_application:
+  - id: B2AI_APP:591
+    category: B2AI:Application
+    name: Epilepsy Personal Assistant Device storing implanted-device iEEG in MEF3
+      for seizure detection and forecasting
+    description: The Mayo Clinic Epilepsy Personal Assistant Device (EPAD) is a tablet
+      platform linked to the investigational Medtronic Summit RC+S implanted neurostimulator.
+      Intracranial EEG and accelerometry packets from the implant are decoded, losslessly
+      compressed and stored in a cloud-synchronized repository in MEF 3.0 using the
+      meflib and mefwriter libraries. The system runs on-tablet seizure detection
+      with a random forest classifier (3,000 trees) adapted from a machine learning
+      seizure detection contest, and seizure forecasting that selects among logistic
+      regression, linear regression and support vector machine classifiers. Verification
+      and validation were done in thirteen canines and benchtop systems before a first-in-human
+      trial.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fneur.2021.704170
+      ref_title: Epilepsy Personal Assistant Device—A Mobile Platform for Brain State,
+        Dense Behavioral and Physiology Tracking and Controlling Adaptive Stimulation
+      ref_authors:
+      - Pal Attia T
+      - Crepeau D
+      - Kremen V
+      - Nasseri M
+      - Guragain H
+      - Steele SW
+      - Sladky V
+      - Nejedly P
+      - Mivalt F
+      - Herron JA
+      - Stead M
+      - Denison T
+      - Worrell GA
+      - Brinkmann BH
+      ref_publication_year: 2021
+      ref_journal: Frontiers in Neurology
+  is_open: true
+  name: MEF3
+  publication:
+    ref_url: https://doi.org/10.1097/WNP.0000000000000257
+    ref_title: Proposal for a Standard Format for Neurophysiology Data Recording and
+      Exchange
+    ref_authors:
+    - Stead M
+    - Halford JJ
+    ref_publication_year: 2016
+    ref_journal: Journal of Clinical Neurophysiology
+  purpose_detail: The Multiscale Electrophysiology Format (MEF) is a file format for
+    large, long-term electrophysiology recordings such as intracranial and video EEG,
+    developed at Mayo Clinic from 2006. Version 3 (MEF3) stores each channel in its
+    own directory, divided into time segments, and uses lossless or lossy block compression,
+    optional AES-128 encryption of subject and technical metadata, and CRC checksums
+    to detect corruption. It supports real-time reading and writing and time discontinuities.
+    The MEF3 C library (meflib) and its specification are released under the Apache
+    2.0 license; the repository has had no commits since July 2023. MEF3 directories
+    (.mefd) are one of the accepted raw formats for iEEG-BIDS. Its successor, Multiscale
+    Electrophysiology Data (MED), described by its developers as the next evolution
+    of MEF3, was released as library version 1.0 by Dark Horse Neuro under GPL-3.0,
+    with commercial licenses available.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:901
+  - B2AI_STANDARD:1403
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:228
+  url: https://github.com/msel-source/meflib
