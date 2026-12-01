@@ -77180,3 +77180,111 @@ data_standardortools_collection:
   - B2AI_STANDARD:1405
   requires_registration: false
   url: https://moabb.neurotechx.com/
+- id: B2AI_STANDARD:1407
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:46
+  - B2AI_TOPIC:47
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:39
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: National Sleep Research Resource, an NHLBI-supported repository of
+    polysomnography and related sleep study data
+  formal_specification: https://github.com/nsrr
+  has_application:
+  - id: B2AI_APP:608
+    category: B2AI:Application
+    name: U-Sleep sleep staging network trained on multi-cohort polysomnography
+    description: U-Sleep is a fully convolutional neural network for automated sleep
+      staging from any combination of EEG and EOG channels. It was trained and evaluated
+      on 19,924 polysomnography records from 15,660 participants of 16 clinical studies,
+      many of them NSRR cohorts such as MESA, MrOS, CHAT, CCSHS, and the Cleveland
+      Family Study. U-Sleep performed on par with dataset-specific state-of-the-art
+      systems and as accurately as the best human expert against consensus scores
+      from an unseen clinic. It can also output sleep stages at intervals shorter
+      than the standard 30-second epochs.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41746-021-00440-5
+      ref_title: 'U-Sleep: resilient high-frequency sleep staging'
+      ref_authors:
+      - Perslev M
+      - Darkner S
+      - Kempfner L
+      - Nikolic M
+      - Jennum PJ
+      - Igel C
+      ref_publication_year: 2021
+      ref_journal: npj Digital Medicine
+  - id: B2AI_APP:609
+    category: B2AI:Application
+    name: Explainable deep learning for obstructive sleep apnea event detection
+    description: This study trained deep learning models to detect obstructive sleep
+      apnea events and estimate the apnea-hypopnea index from signals that a portable
+      monitor could record. The models were trained on polysomnography data from the
+      NSRR repository. The best model, a one-dimensional convolutional neural network,
+      reached 84.3% accuracy. Grad-CAM was used to show which signal regions drove
+      each prediction.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fnins.2023.1155900
+      ref_title: Obstructive sleep apnea event detection using explainable deep learning
+        models for a portable monitor
+      ref_authors:
+      - Alarcón ÁS
+      - Madrid NM
+      - Seepold R
+      - Ortega JA
+      ref_publication_year: 2023
+      ref_journal: Frontiers in Neuroscience
+  has_relevant_organization:
+  - B2AI_ORG:240
+  is_open: true
+  name: NSRR
+  publication:
+    ref_url: https://doi.org/10.1093/sleep/zsae088
+    ref_title: 'The National Sleep Research Resource: making data findable, accessible,
+      interoperable, reusable and promoting sleep science'
+    ref_authors:
+    - Zhang Y
+    - Kim M
+    - Prerau M
+    - Mobley D
+    - Rueschman M
+    - Sparks K
+    - Tully M
+    - Purcell S
+    - Redline S
+    ref_publication_year: 2024
+    ref_journal: Sleep
+  purpose_detail: The National Sleep Research Resource (NSRR) is a repository for
+    sharing de-identified data from clinical studies and cohorts focused on sleep
+    and sleep disorders. It holds overnight polysomnography and home sleep apnea test
+    signals as European Data Format (EDF) files, scored annotations in a standardized
+    XML format, actigraphy, demographics, questionnaires, and harmonized covariates.
+    As of its 2024 description it held 27 datasets with data from 46,214 participants,
+    including the Sleep Heart Health Study, MESA, MrOS, and the Childhood Adenotonsillectomy
+    Trial. NSRR is supported by the National Heart, Lung, and Blood Institute and
+    run from the Division of Sleep Medicine at Brigham and Women's Hospital. Users
+    register and request access to each dataset under a unified data access and use
+    agreement, and the data are free. NSRR maintains sleep terminologies, harmonized
+    variables, and signal tools such as the Luna toolset and the Altamira EDF viewer,
+    and is depositing data into NHLBI BioData Catalyst. Its cohorts are widely used
+    to train automated sleep staging and apnea detection models.
+  related_to:
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:901
+  - B2AI_STANDARD:1371
+  - B2AI_STANDARD:1412
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:241
+  url: https://sleepdata.org/
