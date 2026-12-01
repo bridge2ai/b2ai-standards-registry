@@ -15524,6 +15524,7 @@ data_standardortools_collection:
     approaches and the various tools for complex distributed analytics.
   related_to:
   - B2AI_STANDARD:714
+  - B2AI_STANDARD:775
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:81
@@ -17109,6 +17110,8 @@ data_standardortools_collection:
   - B2AI_STANDARD:714
   - B2AI_STANDARD:733
   - B2AI_STANDARD:721
+  - B2AI_STANDARD:775
+  - B2AI_STANDARD:1364
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:76
@@ -43559,6 +43562,8 @@ data_standardortools_collection:
   url: https://imjoy.io/
 - id: B2AI_STANDARD:775
   category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
   concerns_data_topic:
   - B2AI_TOPIC:9
   - B2AI_TOPIC:60
@@ -43568,6 +43573,150 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Informatics for Integrating Biology and the Bedside platform
   formal_specification: https://github.com/i2b2
+  has_application:
+  - id: B2AI_APP:562
+    category: B2AI:Application
+    name: In-platform machine learning with the i2b2-ML module
+    description: This work extended the i2b2 platform with a Python module, built
+      on the i2b2-etl package, that trains and runs machine learning models inside
+      i2b2 without exporting patient-level data. Researchers define positive, negative,
+      and target patient sets with the i2b2 query interface, trigger model building
+      or execution through an API, and the trained models and their predictions are
+      stored back in the i2b2 database. The proof of concept was demonstrated on the
+      Kaggle Pima Indians Diabetes dataset and then on MIMIC-IV loaded into i2b2,
+      where training on 100,000 patients took 75.8 minutes and classifying 28,985
+      patients took 1.61 minutes. The current implementation supports logistic regression
+      models only.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1093/jamiaopen/ooag047
+      ref_title: 'i2b2-ML: module to facilitate machine learning in the informatics
+        for integrating biology and the bedside platform'
+      ref_authors:
+      - Klann JG
+      - Mendis MM
+      - Visweswaran S
+      - Murphy SN
+      - Estiri H
+      - Wagholikar KB
+      ref_publication_year: 2026
+      ref_journal: JAMIA Open
+  - id: B2AI_APP:563
+    category: B2AI:Application
+    name: Loyalty cohort scoring for EHR data completeness in i2b2
+    description: This study implemented a computable program for the i2b2 platform
+      that scores each patient's likelihood of having mostly complete data in a health
+      system's EHR (a "loyalty cohort"). It reused a previously published regression
+      model, mapping its 20 binary proxy variables to the ENACT i2b2 ontology so that
+      any ENACT site could run it on its own i2b2 data. Evaluated at three institutions
+      on 2017-2019 data, the score identified patients who returned during a one-year
+      follow-up with a mean AUROC of 0.77 using the original model and 0.80 after
+      recalibrating it at each site.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1093/jamia/ocad166
+      ref_title: 'A broadly applicable approach to enrich electronic-health-record
+        cohorts by identifying patients with complete data: a multisite evaluation'
+      ref_authors:
+      - Klann JG
+      - Henderson DW
+      - Morris M
+      - Estiri H
+      - Weber GM
+      - Visweswaran S
+      - Murphy SN
+      ref_publication_year: 2023
+      ref_journal: Journal of the American Medical Informatics Association
+  - id: B2AI_APP:564
+    category: B2AI:Application
+    name: NLP-derived data in the ENACT network's i2b2 repositories
+    description: The ENACT NLP Working Group, with 13 sites in a network linking 57
+      CTSA hubs, developed and validated NLP algorithms for rare disease phenotyping,
+      social determinants of health, opioid use disorder, sleep phenotyping, and delirium
+      using the OHNLP Toolkit. Performance varied across sites, with F1 scores of
+      0.53 to 0.96. Sites write the NLP-derived facts into the observation_fact table
+      of their local i2b2 repositories under an extended ENACT ontology, so the results
+      can be queried alongside structured EHR data through SHRINE. i2b2 is the data
+      layer here, not the NLP model.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1017/cts.2025.10116
+      ref_title: Development and validation of natural language processing algorithms
+        in the national ENACT network
+      ref_authors:
+      - Wang Y
+      - Hilsman J
+      - Li C
+      - Morris M
+      - Heider PM
+      - Fu S
+      - Kwak MJ
+      - Wen A
+      - Applegate JR
+      - Wang L
+      - Bernstam E
+      - Liu H
+      - Chang J
+      - Harris DR
+      - Corbeau A
+      - Henderson D
+      - Osborne J
+      - Kennedy RE
+      - Garduno-Rapp NE
+      - Rousseau JF
+      - Yan C
+      - Chen Y
+      - Patel MB
+      - Murphy TJ
+      - Malin BA
+      - Park CM
+      - Fan JW
+      - Sohn S
+      - Pagali S
+      - Peng Y
+      - Pathak A
+      - Wu Y
+      - Xia Z
+      - Loguercio S
+      - Reis SE
+      - Visweswaran S
+      ref_publication_year: 2025
+      ref_journal: Journal of Clinical and Translational Science
+  - id: B2AI_APP:565
+    category: B2AI:Application
+    name: Machine learning computed phenotypes in the i2b2-based MGB Biobank Portal
+    description: The Mass General Brigham Biobank Portal is an i2b2 implementation
+      that integrates EHR, survey, biospecimen, and genomic data for over 125,000
+      consented patients and is rebuilt weekly. Twenty disease phenotypes trained
+      with the PheCAP supervised learning workflow are computed in each weekly build,
+      using SQL scripts that define features from i2b2 ontology paths and estimate
+      each patient's probability of disease. Investigators then select phenotype cohorts
+      in the i2b2 web client at chosen levels of precision and sensitivity. The portal
+      also holds machine learning-derived measurements of muscle and fat area from
+      abdominal CT scans.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1093/jamia/ocab264
+      ref_title: 'The Mass General Brigham Biobank Portal: an i2b2-based data repository
+        linking disparate and high-dimensional patient data to support multimodal
+        analytics'
+      ref_authors:
+      - Castro VM
+      - Gainer V
+      - Wattanasin N
+      - Benoit B
+      - Cagan A
+      - Ghosh B
+      - Goryachev S
+      - Metta R
+      - Park H
+      - Wang D
+      - Mendis M
+      - Rees M
+      - Herrick C
+      - Murphy SN
+      ref_publication_year: 2022
+      ref_journal: Journal of the American Medical Informatics Association
   has_relevant_organization:
   - B2AI_ORG:42
   has_training_resource:
@@ -43575,17 +43724,36 @@ data_standardortools_collection:
   is_open: true
   name: i2b2
   publication:
-    ref_url: https://doi.org/10.1093/jamia/ocv188
-    ref_title: Data interchange using i2b2
+    ref_url: https://doi.org/10.1136/jamia.2009.000893
+    ref_title: Serving the enterprise and beyond with informatics for integrating
+      biology and the bedside (i2b2)
     ref_authors:
-    - Klann JG
-    - Abend A
-    - Raghavan VA
-    - Mandl KD
     - Murphy SN
-    ref_publication_year: 2016
+    - Weber G
+    - Mendis M
+    - Gainer V
+    - Chueh HC
+    - Churchill S
+    - Kohane I
+    ref_publication_year: 2010
     ref_journal: Journal of the American Medical Informatics Association
-  purpose_detail: A system for searching and exchanging clinical data.
+  purpose_detail: Informatics for Integrating Biology and the Bedside (i2b2) is an
+    open source software platform for building clinical research data warehouses from
+    electronic health record and research data and for finding patient cohorts in
+    them. It began in 2004 as an NIH National Center for Biomedical Computing based
+    at Partners HealthCare in Boston. Data are stored in a star schema of patient
+    observations described by hierarchical ontologies, and server components called
+    cells provide services behind a web client in which investigators build cohort
+    queries by point and click, see aggregate counts, and, with approval, export data
+    for selected patients. Data can be loaded from Epic, REDCap, OMOP, and genomic
+    sources. i2b2 is maintained by the i2b2 tranSMART Foundation and released under
+    the Mozilla Public License 2.0 with added disclaimers of warranty and liability.
+    Version 1.8.3 was released on June 30, 2026. Networks such as ENACT link i2b2
+    sites through SHRINE for federated queries.
+  related_to:
+  - B2AI_STANDARD:243
+  - B2AI_STANDARD:226
+  - B2AI_STANDARD:1364
   requires_registration: false
   url: https://www.i2b2.org/software/index.html
 - id: B2AI_STANDARD:776
@@ -73347,3 +73515,49 @@ data_standardortools_collection:
       - Kiritsis D
       ref_publication_year: 2018
       ref_journal: Journal of Biomedical Semantics
+- id: B2AI_STANDARD:1364
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Shared Health Research Information Network, a federated query tool
+    for clinical data repositories
+  is_open: true
+  name: SHRINE
+  publication:
+    ref_url: https://doi.org/10.1197/jamia.M3191
+    ref_title: 'The Shared Health Research Information Network (SHRINE): A Prototype
+      Federated Query Tool for Clinical Data Repositories'
+    ref_authors:
+    - Weber GM
+    - Murphy SN
+    - McMurry AJ
+    - MacFadden D
+    - Nigrin DJ
+    - Churchill S
+    - Kohane IS
+    ref_publication_year: 2009
+    ref_journal: Journal of the American Medical Informatics Association
+  purpose_detail: The Shared Health Research Information Network (SHRINE) is open
+    source software for running federated cohort queries across the clinical data
+    repositories of multiple institutions. Investigators build queries in a web interface
+    from an ontology of diagnosis, medication, procedure, and demographic concepts,
+    and each site returns obfuscated aggregate counts of matching patients, so that
+    no patient records leave the institutions. SHRINE was first developed in 2008
+    at Harvard and builds on the i2b2 platform, querying local i2b2 data repositories.
+    It is developed by Harvard Catalyst with NCATS Clinical and Translational Science
+    Award funding, written in Scala, and released under the BSD 3-clause license;
+    its latest version is 2.0.0. SHRINE is used at more than 60 institutions, and
+    its largest network is the NCATS-funded ACT network, now ENACT, which links i2b2
+    and OMOP repositories at CTSA hubs.
+  related_to:
+  - B2AI_STANDARD:775
+  - B2AI_STANDARD:243
+  requires_registration: false
+  url: https://open.catalyst.harvard.edu/products/shrine/
