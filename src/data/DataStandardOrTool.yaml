@@ -78962,3 +78962,41 @@ data_standardortools_collection:
     - Wilson M
     ref_publication_year: 2022
     ref_journal: Magnetic Resonance in Medicine
+- id: B2AI_STANDARD:1425
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  - standards_process_maturity_development
+  - implementation_maturity_pilot
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:65
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Community file format for diffusion MRI tractography streamlines
+  formal_specification: https://github.com/tee-ar-ex/trx-spec
+  is_open: true
+  name: TRX
+  purpose_detail: TRX is a community-developed file format for tractography streamlines
+    from diffusion MRI. A TRX file is a ZIP archive (compressed or uncompressed) or
+    a plain directory containing a JSON header, with the voxel-to-RAS transform, image
+    dimensions and streamline and vertex counts, and memory-mappable binary arrays
+    for vertex positions in world space and streamline offsets, plus optional per-vertex
+    data, per-streamline data and named groups of streamlines. It was designed to
+    replace the mix of tractography formats such as TrackVis TRK, MRtrix TCK and VTK,
+    and to handle very large tractograms efficiently. The specification is maintained
+    by the tee-ar-ex GitHub organization under a BSD-2-Clause licence; release 0.6
+    (September 2026) is the latest and the format is still being developed. Implementations
+    exist in Python (trx-python), C++, JavaScript and Rust, and the pyAFQ tractometry
+    software uses TRX to store large tractograms.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1430
+  - B2AI_STANDARD:1449
+  - B2AI_STANDARD:1454
+  requires_registration: false
+  url: https://tee-ar-ex.github.io/trx-spec/
+  publication:
+    ref_url: ''
