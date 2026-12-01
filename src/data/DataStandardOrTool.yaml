@@ -78651,3 +78651,84 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:249
   url: https://www.humanconnectome.org/
+- id: B2AI_STANDARD:1421
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:16
+  - B2AI_TOPIC:32
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:74
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Databases and tools for large-scale automated meta-analysis of the
+    functional neuroimaging literature
+  formal_specification: https://github.com/neurosynth/neurosynth
+  has_application:
+  - id: B2AI_APP:628
+    category: B2AI:Application
+    name: GC-LDA topic model for decoding brain activity trained on the Neurosynth
+      database
+    description: This study introduced Generalized Correspondence Latent Dirichlet
+      Allocation (GC-LDA), an unsupervised Bayesian topic model that jointly learns
+      text and spatial activation topics. The model was trained on the meta-analytic
+      Neurosynth database of more than 11,000 published fMRI studies. It produced
+      interpretable, spatially circumscribed topics that support open-ended decoding
+      of whole-brain activation images into cognitive terms, and its priors can be
+      seeded with arbitrary images and text for context-sensitive interpretation.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1371/journal.pcbi.1005649
+      ref_title: Decoding brain activity using a large-scale probabilistic functional-anatomical
+        atlas of human cognition
+      ref_authors:
+      - Rubin TN
+      - Koyejo O
+      - Gorgolewski KJ
+      - Jones MN
+      - Poldrack RA
+      - Yarkoni T
+      ref_publication_year: 2017
+      ref_journal: PLOS Computational Biology
+  has_relevant_organization:
+  - B2AI_ORG:251
+  - B2AI_ORG:252
+  is_open: true
+  name: Neurosynth / NeuroQuery
+  publication:
+    ref_url: https://doi.org/10.1038/nmeth.1635
+    ref_title: Large-scale automated synthesis of human functional neuroimaging data
+    ref_authors:
+    - Yarkoni T
+    - Poldrack RA
+    - Nichols TE
+    - Van Essen DC
+    - Wager TD
+    ref_publication_year: 2011
+    ref_journal: Nature Methods
+  purpose_detail: Neurosynth and NeuroQuery are platforms for large-scale automated
+    meta-analysis of human functional neuroimaging. Neurosynth extracts activation
+    coordinates and term frequencies from published fMRI articles and generates meta-analysis
+    maps for terms, coactivation and functional connectivity maps for brain locations,
+    and a decoder for uploaded maps. In December 2026 its database held 507,891 activations
+    from 14,371 studies with meta-analyses for 1,334 terms. The site was created by
+    Tal Yarkoni with NIH support, its core Python package is MIT licensed, and that
+    repository has not been updated since February 2024; the site now points users
+    to Neurosynth Compose for custom meta-analyses. NeuroQuery, from Inria and collaborators,
+    is a supervised text-to-brain-map model fitted on 13,459 full-text neuroimaging
+    publications that predicts where in the brain a free-text query is likely to be
+    reported. Its Python package (BSD-3-Clause) was archived in August 2025 and neuroquery.org
+    did not respond in December 2026. No registration is needed.
+  related_to:
+  - B2AI_STANDARD:1415
+  - B2AI_STANDARD:1439
+  - B2AI_STANDARD:1456
+  - B2AI_STANDARD:232
+  - B2AI_STANDARD:1414
+  requires_registration: false
+  url: https://neurosynth.org/
