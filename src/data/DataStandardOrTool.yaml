@@ -76468,3 +76468,91 @@ data_standardortools_collection:
   - B2AI_STANDARD:1402
   requires_registration: false
   url: https://github.com/sccn/xdf
+- id: B2AI_STANDARD:1399
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - datamodel
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:41
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Python object model and input/output library for electrophysiology
+    data
+  formal_specification: https://github.com/NeuralEnsemble/python-neo
+  has_application:
+  - id: B2AI_APP:598
+    category: B2AI:Application
+    name: Geometric deep learning of neural population dynamics from spike recordings
+    description: MARBLE is an unsupervised geometric deep learning method that decomposes
+      neural population dynamics on low-dimensional manifolds into local flow fields
+      and maps them into a shared latent space. The authors applied it to simulated
+      dynamical systems, recurrent neural networks, and single-neuron recordings from
+      primates during reaching and from rat hippocampus during navigation. For the
+      primate and rat recordings, spike trains were extracted with the Neo package
+      before conversion to firing rates and input to the model. MARBLE reached state-of-the-art
+      within- and across-animal decoding accuracy compared with other representation
+      learning approaches.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41592-024-02582-2
+      ref_title: 'MARBLE: interpretable representations of neural population dynamics
+        using geometric deep learning'
+      ref_authors:
+      - Gosztolai A
+      - Peach RL
+      - Arnaudon A
+      - Barahona M
+      - Vandergheynst P
+      ref_publication_year: 2025
+      ref_journal: Nature Methods
+  has_relevant_organization:
+  - B2AI_ORG:236
+  is_open: true
+  name: Neo
+  publication:
+    ref_url: https://doi.org/10.3389/fninf.2014.00010
+    ref_title: 'Neo: an object model for handling electrophysiology data in multiple
+      formats'
+    ref_authors:
+    - Garcia S
+    - Guarino D
+    - Jaillet F
+    - Jennings T
+    - Pröpper R
+    - Rautenberg PL
+    - Rodgers CC
+    - Sobolev A
+    - Wachtler T
+    - Yger P
+    - Davison AP
+    ref_publication_year: 2014
+    ref_journal: Frontiers in Neuroinformatics
+  purpose_detail: Neo is an open source Python package that defines a common object
+    model for electrophysiology data, such as analog signals, spike trains, events,
+    epochs, and their grouping into blocks and segments, together with a large set
+    of input/output modules that read data from many acquisition systems and file
+    formats, including Blackrock, Plexon, Neuralynx, Open Ephys, Spike2, BrainVision,
+    EDF, NIX, and NWB. Because many tools load data through Neo, its object model
+    acts as a shared in-memory representation for electrophysiology data in Python.
+    Neo is developed by the NeuralEnsemble community and is used by tools such as
+    SpikeInterface and the Elephant analysis library. It is released under the BSD
+    3-Clause license; version 0.14.6 was released in October 2026, and development
+    is active.
+  related_to:
+  - B2AI_STANDARD:231
+  - B2AI_STANDARD:1392
+  - B2AI_STANDARD:1393
+  - B2AI_STANDARD:1395
+  - B2AI_STANDARD:1396
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:1387
+  - B2AI_STANDARD:1400
+  requires_registration: false
+  url: https://neo.readthedocs.io/
