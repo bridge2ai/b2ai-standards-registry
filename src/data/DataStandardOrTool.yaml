@@ -79185,3 +79185,39 @@ data_standardortools_collection:
   url: https://nipy.org/nibabel/reference/nibabel.ecat.html
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1430
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:65
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: TrackVis track file format (.trk) for diffusion MRI tractography streamlines
+  formal_specification: https://trackvis.org/docs/?subsect=fileformat
+  is_open: true
+  name: TrackVis TRK
+  purpose_detail: The TrackVis track file (.trk) is a binary file format for diffusion
+    MRI tractography streamlines. It was defined for TrackVis, a tract visualization
+    program, and its companion Diffusion Toolkit, which generates the tracks; both
+    were written by Ruopeng Wang and Van Wedeen at the Athinoula A. Martinos Center
+    for Biomedical Imaging, Massachusetts General Hospital. A .trk file is a single
+    binary file with a 1000-byte header, holding the volume dimensions, voxel size,
+    voxel order, a voxel-to-RAS matrix and the names of optional per-point scalars
+    and per-track properties, followed by the streamline records. The format is documented
+    openly on the TrackVis website. TrackVis itself is no longer actively developed,
+    but .trk is still a common interchange format, read and written by NiBabel, DIPY
+    and many tractography tools. Its limits with very large tractograms helped motivate
+    the TRX format.
+  related_to:
+  - B2AI_STANDARD:1425
+  - B2AI_STANDARD:1449
+  - B2AI_STANDARD:1454
+  requires_registration: false
+  url: https://trackvis.org/docs/?subsect=fileformat
+  publication:
+    ref_url: ''
