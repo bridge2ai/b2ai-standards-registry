@@ -74712,3 +74712,105 @@ data_standardortools_collection:
     - Hofmann-Apitius M
     ref_publication_year: 2015
     ref_journal: Theoretical Biology and Medical Modelling
+- id: B2AI_STANDARD:1377
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - standards_process_maturity_final
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:66
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: NINDS Common Data Elements, disease-specific data standards and case
+    report forms for neuroscience clinical research
+  formal_specification: https://www.commondataelements.ninds.nih.gov/cde-catalog
+  has_application:
+  - id: B2AI_APP:575
+    category: B2AI:Application
+    name: LLM-assisted mapping of local study data elements to NINDS and other NIH
+      CDEs
+    description: CDEMapper is a tool that uses a large language model to map local
+      data elements to NIH CDEs. It combines BM25 search in Elasticsearch with GPT
+      embeddings and a GPT ranker to recommend candidate CDEs and permissible values
+      for human review. In its evaluation, a stroke data dictionary was mapped to
+      the NIH-endorsed and NINDS CDE collections, with 21 of 48 elements mappable
+      (43.75% coverage), and NACC Uniform Data Set elements were mapped to NINDS collections
+      for an Alzheimer's disease and related dementias dataset. For the stroke set,
+      the correct CDE was not ranked first, but both the BM25 baseline and the GPT-augmented
+      method found it within the top five candidates.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1093/jamia/ocaf064
+      ref_title: 'CDEMapper: enhancing National Institutes of Health common data element
+        use with large language models'
+      ref_authors:
+      - Wang Y
+      - Huang J
+      - He H
+      - Zhang V
+      - Zhou Y
+      - Hao X
+      - Ram P
+      - Qian L
+      - Xie Q
+      - Weng RL
+      - Lin F
+      - Hu Y
+      - Cui L
+      - Jiang X
+      - Xu H
+      - Hong N
+      ref_publication_year: 2025
+      ref_journal: Journal of the American Medical Informatics Association
+  has_relevant_organization:
+  - B2AI_ORG:67
+  is_open: true
+  name: NINDS CDEs
+  publication:
+    ref_url: https://doi.org/10.1177/1740774512438980
+    ref_title: National Institute of Neurological Disorders and Stroke Common Data
+      Element Project - approach and methods
+    ref_authors:
+    - Grinnon ST
+    - Miller K
+    - Marler JR
+    - Lu Y
+    - Stout A
+    - Odenkirchen J
+    - Kunitz S
+    ref_publication_year: 2012
+    ref_journal: Clinical Trials
+  purpose_detail: 'The NINDS Common Data Elements (CDE) project of the US National
+    Institute of Neurological Disorders and Stroke publishes content standards for
+    clinical research in neurology: defined data elements with permissible values,
+    case report form (CRF) modules, guidance documents and recommended instruments.
+    Sets cover general CDEs for all diseases and specific areas including ALS, cerebral
+    palsy, epilepsy, headache, Huntington''s disease, multiple sclerosis, neuromuscular
+    diseases, Parkinson''s disease, spinal cord injury, stroke and traumatic brain
+    injury, where TBI Version 3.0 is the newest release. The website offers a CRF
+    library, a CDE catalog with downloads and a Form Builder for creating study data
+    dictionaries. NINDS encourages the studies it funds to collect data compatible
+    with the CDEs. Many NINDS CDEs are also listed in the NIH CDE Repository. The
+    site is publicly browsable without registration; it states no formal licence,
+    and copyrighted instruments are included only with the copyright holder''s permission.'
+  related_to:
+  - B2AI_STANDARD:859
+  - B2AI_STANDARD:864
+  - B2AI_STANDARD:1294
+  - B2AI_STANDARD:1379
+  - B2AI_STANDARD:1380
+  - B2AI_STANDARD:1386
+  - B2AI_STANDARD:1411
+  - B2AI_STANDARD:1378
+  - B2AI_STANDARD:1381
+  - B2AI_STANDARD:1382
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:220
+  url: https://www.commondataelements.ninds.nih.gov/
