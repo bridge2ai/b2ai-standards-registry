@@ -80336,3 +80336,115 @@ data_standardortools_collection:
   - B2AI_STANDARD:1452
   requires_registration: true
   url: https://surfer.nmr.mgh.harvard.edu/
+- id: B2AI_STANDARD:1446
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: FMRIB Software Library, a collection of tools for analysis of structural,
+    functional, and diffusion brain MRI
+  formal_specification: https://fsl.fmrib.ox.ac.uk/fsl/docs/
+  has_application:
+  - id: B2AI_APP:642
+    category: B2AI:Application
+    name: Brain age prediction with lightweight deep networks on FSL-processed UK
+      Biobank images
+    description: The Simple Fully Convolutional Network (SFCN) predicts brain age
+      and sex from 3D T1-weighted MRI. It was trained and evaluated on UK Biobank
+      images as preprocessed by the UK Biobank imaging pipeline, which is built largely
+      on FSL, using brain-extracted, bias-corrected, linearly registered T1 images
+      and grey matter maps from FSLVBM voxel-based morphometry as inputs. On 14,503
+      UK Biobank subjects it reached a mean absolute error of 2.14 years for age and
+      99.5% sex classification accuracy. An ensemble of models trained on the different
+      preprocessed inputs won both parts of the 2019 Predictive Analysis Challenge
+      for brain age prediction.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.media.2020.101871
+      ref_title: Accurate brain age prediction with lightweight deep neural networks
+      ref_authors:
+      - Peng H
+      - Gong W
+      - Beckmann CF
+      - Vedaldi A
+      - Smith SM
+      ref_publication_year: 2021
+      ref_journal: Medical Image Analysis
+  - id: B2AI_APP:643
+    category: B2AI:Application
+    name: Neural network brain extraction benchmarked against FSL BET (HD-BET)
+    description: HD-BET is an artificial neural network for brain extraction (skull
+      stripping) of multisequence MRI, trained on 6,586 MRI sequences from 25 institutions
+      in the EORTC-26101 neuro-oncology trial and tested on data from 12 further institutions
+      and public datasets. Images were reoriented to standard orientation with the
+      FSL tool fslreorient2std before processing. HD-BET was compared against six
+      widely used brain extraction algorithms, including FSL BET, and outperformed
+      them with median Dice improvements of +1.16 to +2.50 points. The tool is freely
+      available for use in neuroimaging pipelines.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1002/hbm.24750
+      ref_title: Automated brain extraction of multisequence MRI using artificial
+        neural networks
+      ref_authors:
+      - Isensee F
+      - Schell M
+      - Pflueger I
+      - Brugnara G
+      - Bonekamp D
+      - Neuberger U
+      - Wick A
+      - Schlemmer HP
+      - Heiland S
+      - Wick W
+      - Bendszus M
+      - Maier-Hein KH
+      - Kickingereder P
+      ref_publication_year: 2019
+      ref_journal: Human Brain Mapping
+  has_relevant_organization:
+  - B2AI_ORG:261
+  is_open: true
+  name: FSL
+  publication:
+    ref_url: https://doi.org/10.1016/j.neuroimage.2011.09.015
+    ref_title: FSL
+    ref_authors:
+    - Jenkinson M
+    - Beckmann CF
+    - Behrens TEJ
+    - Woolrich MW
+    - Smith SM
+    ref_publication_year: 2012
+    ref_journal: NeuroImage
+  purpose_detail: FSL (the FMRIB Software Library) is a comprehensive library of command-line
+    and graphical tools for analysis of structural, functional, and diffusion MRI
+    brain imaging data. It includes BET for brain extraction, FLIRT and FNIRT for
+    linear and nonlinear registration, FAST and FIRST for tissue and subcortical segmentation,
+    FEAT and MELODIC for task and resting-state fMRI analysis, and FDT, eddy, and
+    TBSS for diffusion MRI. FSL is developed by the Wellcome Centre for Integrative
+    Neuroimaging, University of Oxford, and installs from a script without registration.
+    Most of FSL is covered by a licence that is free for non-commercial use only;
+    commercial use requires a licence from Oxford University Innovation, and some
+    components are open source. FSL 6.0.7.23 is the most recent release listed in
+    its documentation. The UK Biobank imaging pipeline is built largely on FSL, so
+    many machine learning models are trained on FSL-processed images.
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1451
+  - B2AI_STANDARD:1420
+  - B2AI_STANDARD:1457
+  - B2AI_STANDARD:1459
+  - B2AI_STANDARD:1445
+  - B2AI_STANDARD:1416
+  - B2AI_STANDARD:1452
+  requires_registration: false
+  url: https://fsl.fmrib.ox.ac.uk/fsl/
