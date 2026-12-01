@@ -75403,3 +75403,102 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:226
   url: https://www.neurostatus-uhb.com/
+- id: B2AI_STANDARD:1383
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - diagnosticinstrument
+  - standards_process_maturity_final
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  - B2AI_TOPIC:80
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Mini-Mental State Examination, a 30-point screening test of cognitive
+    status
+  has_application:
+  - id: B2AI_APP:585
+    category: B2AI:Application
+    name: Cognitive test score regression from spontaneous speech in the ADReSS-M
+      challenge
+    description: The ADReSS-M Signal Processing Grand Challenge at ICASSP 2023 asked
+      participants to build models that assess cognitive function from spontaneous
+      speech, with English data for training and Greek data for testing. One of its
+      two tasks was regression of participants' MMSE scores, ranked by root mean squared
+      error; the other was classification of Alzheimer's disease or mild cognitive
+      impairment versus normal cognition. A total of 24 research teams from 14 countries
+      took part. The overview paper describes the datasets, the baseline models and
+      the top five submissions.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1109/ojsp.2024.3378595
+      ref_title: An Overview of the ADReSS-M Signal Processing Grand Challenge on
+        Multilingual Alzheimer's Dementia Recognition Through Spontaneous Speech
+      ref_authors:
+      - Luz S
+      - Haider F
+      - Fromm D
+      - Lazarou I
+      - Kompatsiaris I
+      - MacWhinney B
+      ref_publication_year: 2024
+      ref_journal: IEEE Open Journal of Signal Processing
+  - id: B2AI_APP:586
+    category: B2AI:Application
+    name: Ranking convolutional neural network for MMSE prediction from MRI
+    description: Qiao and colleagues proposed a ranking convolutional neural network
+      (rankCNN) that predicts MMSE scores at baseline and future time points from
+      baseline MRI. A 3D convolutional network with shared weights extracts features,
+      and multiple sub-networks recast MMSE regression as a series of binary classifications
+      with a ranking layer. On 1,569 subjects from ADNI-1 and ADNI-2, the baseline
+      RMSE was 2.238 and 2.434, respectively, better than several prior methods. The
+      code is freely available on GitHub.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.cmpb.2021.106503
+      ref_title: Ranking convolutional neural network for Alzheimer's disease mini-mental
+        state examination prediction at multiple time-points
+      ref_authors:
+      - Qiao H
+      - Chen L
+      - Zhu F
+      ref_publication_year: 2022
+      ref_journal: Computer Methods and Programs in Biomedicine
+  is_open: false
+  name: MMSE
+  publication:
+    ref_url: https://doi.org/10.1016/0022-3956(75)90026-6
+    ref_title: '"Mini-mental state". A practical method for grading the cognitive
+      state of patients for the clinician'
+    ref_authors:
+    - Folstein MF
+    - Folstein SE
+    - McHugh PR
+    ref_publication_year: 1975
+    ref_journal: Journal of Psychiatric Research
+  purpose_detail: 'The Mini-Mental State Examination (MMSE) is a brief clinician-administered
+    test of cognitive status in adults, introduced by Folstein, Folstein and McHugh
+    in 1975. It groups questions and tasks into 11 categories: orientation to time
+    and place, registration, attention and calculation, recall, naming, repetition,
+    comprehension, reading, writing and drawing. The maximum score is 30, and administration
+    takes 5 to 10 minutes. It is used to screen for cognitive impairment, estimate
+    severity and follow change over time. It is one of the most common cognitive measures
+    in Alzheimer''s disease cohorts such as ADNI and in clinical trials. PAR (Psychological
+    Assessment Resources) publishes the standard MMSE form and the MMSE-2, which has
+    brief, standard and expanded versions, and sells them as paid kits. PAR asserts
+    copyright and requires permission for modified versions and translations. In machine
+    learning, MMSE scores are widely used as regression targets and diagnostic labels.'
+  related_to:
+  - B2AI_STANDARD:1119
+  - B2AI_STANDARD:1378
+  - B2AI_STANDARD:1384
+  - B2AI_STANDARD:1385
+  - B2AI_STANDARD:1413
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:225
+  url: https://www.parinc.com/products/MMSE
