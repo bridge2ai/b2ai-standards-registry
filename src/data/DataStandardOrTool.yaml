@@ -15376,6 +15376,8 @@ data_standardortools_collection:
     Includes NCI Thesaurus and Metathesaurus.
   related_to:
   - B2AI_STANDARD:714
+  - B2AI_STANDARD:501
+  - B2AI_STANDARD:1363
   requires_registration: true
   responsible_organization:
   - B2AI_ORG:71
@@ -15522,6 +15524,7 @@ data_standardortools_collection:
     approaches and the various tools for complex distributed analytics.
   related_to:
   - B2AI_STANDARD:714
+  - B2AI_STANDARD:775
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:81
@@ -17106,6 +17109,9 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:714
   - B2AI_STANDARD:733
+  - B2AI_STANDARD:721
+  - B2AI_STANDARD:775
+  - B2AI_STANDARD:1364
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:76
@@ -28477,6 +28483,9 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:512
   - B2AI_STANDARD:543
+  - B2AI_STANDARD:432
+  - B2AI_STANDARD:471
+  - B2AI_STANDARD:1362
   requires_registration: false
   url: http://basic-formal-ontology.org/
 - id: B2AI_STANDARD:409
@@ -28938,6 +28947,9 @@ data_standardortools_collection:
     Ontology (BDSO) for cell type navigation and search, and provides standardized
     cell type annotations essential for single-cell omics machine learning, cross-dataset
     integration, and cell type discovery algorithms.'
+  related_to:
+  - B2AI_STANDARD:501
+  - B2AI_STANDARD:539
   requires_registration: false
   url: https://cell-ontology.github.io/
 - id: B2AI_STANDARD:417
@@ -29824,6 +29836,9 @@ data_standardortools_collection:
     ref_journal: Sci Data
   purpose_detail: Ontologically represent and standardize various aspects of coronavirus
     infectious.
+  related_to:
+  - B2AI_STANDARD:471
+  - B2AI_STANDARD:1362
   requires_registration: false
   url: https://github.com/cido-ontology/cido
 - id: B2AI_STANDARD:432
@@ -29841,14 +29856,43 @@ data_standardortools_collection:
   formal_specification: https://github.com/ClinicalTrialOntology/CTO/
   has_relevant_organization:
   - B2AI_ORG:33
+  - B2AI_ORG:178
   is_open: true
   name: CTO
-  purpose_detail: A structured resource integrating basic terms and concepts in the
-    context of clinical trials.
+  purpose_detail: The Core Ontology of Clinical Trials (CTO) is an OBO Foundry ontology
+    that represents clinical trials with a small set of core terms. Its terms were
+    chosen mainly from the WHO/ICMJE and ClinicalTrials.gov trial registration data
+    elements, and its design follows the PICO (population, intervention, comparison,
+    outcome) framework. CTO uses Basic Formal Ontology as its top-level ontology,
+    imports existing terms from the Ontology of Precision Medicine and Investigation
+    (OPMI) and other OBO ontologies, and defines its own clinical trial-specific terms.
+    It was developed by Fraunhofer SCAI, the University of Michigan, NCBI PubChem,
+    and collaborators. Its first use cases linked drugs in PubChemRDF to the clinical
+    trials that investigate them and supported CTO-based literature search in the
+    SCAIView text mining engine. CTO is released under the CC BY 4.0 license. The
+    repository has no tagged releases and was last updated in May 2024.
+  related_to:
+  - B2AI_STANDARD:408
+  - B2AI_STANDARD:524
   requires_registration: false
   url: https://github.com/ClinicalTrialOntology/CTO/
   publication:
-    ref_url: ''
+    ref_url: https://ceur-ws.org/Vol-2807/paperH.pdf
+    ref_title: 'CTO: a Community-Based Clinical Trial Ontology and its Applications
+      in PubChemRDF and SCAIView'
+    ref_authors:
+    - Lin AY
+    - Gebel S
+    - Li QL
+    - Madan S
+    - Darms J
+    - Bolton E
+    - Smith B
+    - Hofmann-Apitius M
+    - He YO
+    - Kodamullil AT
+    ref_publication_year: 2020
+    ref_journal: CEUR Workshop Proceedings
 - id: B2AI_STANDARD:433
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -32337,6 +32381,7 @@ data_standardortools_collection:
     analysis.
   related_to:
   - B2AI_STANDARD:455
+  - B2AI_STANDARD:501
   requires_registration: false
   url: http://www.disease-ontology.org
   publication:
@@ -32435,6 +32480,7 @@ data_standardortools_collection:
   - B2AI_STANDARD:784
   - B2AI_STANDARD:1310
   - B2AI_STANDARD:1313
+  - B2AI_STANDARD:533
   requires_registration: false
   url: https://hpo.jax.org/
   publication:
@@ -32546,17 +32592,75 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Infectious Disease Ontology
   formal_specification: https://github.com/infectious-disease-ontology/infectious-disease-ontology
+  has_application:
+  - id: B2AI_APP:557
+    category: B2AI:Application
+    name: Epidemiological knowledge graph built from LLM extraction of WHO Disease
+      Outbreak News
+    description: This work used an ensemble of three open large language models (Mistral-7B-OpenOrca,
+      Zephyr-7B-Beta, and Meta-Llama-3-70B-Instruct), combined by majority voting,
+      to extract outbreak disease names, countries, dates, case counts, and deaths
+      from the World Health Organization's Disease Outbreak News reports. The extracted
+      information was loaded into an epidemiological knowledge graph, eKG. The eKG
+      schema reuses IDO classes and relations with explicit subclass alignments; for
+      example, each outbreak report is an instance of the IDO surveillance process
+      class and each outbreak is linked to an IDO infectious disease. IDO structures
+      the output of the language models rather than serving as model input.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41597-025-05276-2
+      ref_title: An epidemiological knowledge graph extracted from the World Health
+        Organization's Disease Outbreak News
+      ref_authors:
+      - Consoli S
+      - Coletti P
+      - Markov PV
+      - Orfei L
+      - Biazzo I
+      - Schuh L
+      - Stefanovitch N
+      - Bertolini L
+      - Ceresa M
+      - Stilianakis NI
+      ref_publication_year: 2025
+      ref_journal: Scientific Data
+  has_relevant_organization:
+  - B2AI_ORG:209
   is_open: true
   name: IDO
-  purpose_detail: A set of interoperable ontologies that will together provide coverage
-    of the infectious disease domain. IDO core is the upper-level ontology...
+  purpose_detail: The Infectious Disease Ontology (IDO) is a suite of interoperable
+    ontologies intended to cover the infectious disease domain. At its center is IDO
+    Core, a disease- and pathogen-neutral ontology of entities relevant to infectious
+    diseases generally. Its coverage spans biological scales from gene to population,
+    biological, clinical, and epidemiological perspectives, and the stages of the
+    chain of infection (host, reservoir, vector, pathogen). Extension ontologies cover
+    specific pathogens and diseases; they include the Virus Infectious Disease Ontology
+    (VIDO), the Coronavirus Infectious Disease Ontology (CIDO), IDO-COVID-19, and
+    earlier extensions for malaria, brucellosis, meningitis, and influenza. IDO is
+    built on Basic Formal Ontology and follows OBO Foundry principles. Work prompted
+    by COVID-19 added the class acellular structure so that viruses could be represented.
+    IDO is maintained by Lindsay Cowell at UT Southwestern with Barry Smith and colleagues
+    at the University at Buffalo, under the CC BY 3.0 license. The OBO Foundry release
+    is dated 2017-11-03. A later development version is kept in the infectious-disease-ontology-extensions
+    GitHub organization.
   related_to:
   - B2AI_STANDARD:455
   - B2AI_STANDARD:512
+  - B2AI_STANDARD:408
+  - B2AI_STANDARD:431
+  - B2AI_STANDARD:1362
   requires_registration: false
   url: https://github.com/infectious-disease-ontology/infectious-disease-ontology
   publication:
-    ref_url: ''
+    ref_url: https://doi.org/10.1186/s13326-021-00245-1
+    ref_title: The Infectious Disease Ontology in the age of COVID-19
+    ref_authors:
+    - Babcock S
+    - Beverley J
+    - Cowell LG
+    - Smith B
+    ref_publication_year: 2021
+    ref_journal: Journal of Biomedical Semantics
 - id: B2AI_STANDARD:472
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -33339,6 +33443,7 @@ data_standardortools_collection:
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
   - codesystem
+  - implementation_maturity_production
   concerns_data_topic:
   - B2AI_TOPIC:8
   - B2AI_TOPIC:53
@@ -33346,15 +33451,118 @@ data_standardortools_collection:
   contributor_name: Harry Caufield
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Medication Reference Terminology
+  formal_specification: https://evs.nci.nih.gov/ftp1/MED-RT/MED-RT%20Documentation.pdf
+  has_application:
+  - id: B2AI_APP:558
+    category: B2AI:Application
+    name: Restricted Boltzmann machine prediction of drug-disease association types
+      with MED-RT contraindications
+    description: DDIT is an online predictor that uses a conditional restricted Boltzmann
+      machine to predict three clinical phenotypic types of drug-disease association
+      (indications, side effects, and contraindications) on a multidimensional drug-disease
+      network. Contraindication edges came from MED-RT, with the authors downloading
+      the Core_MEDRT_2019.11.04_XML release from NCI EVS and extracting its "CI_with"
+      relationships, alongside indications from PREDICT and side effects from SIDER
+      (10,443 drug-contraindication, 2,816 drug-indication, and 132,150 drug-side
+      effect pairs). In 10-fold cross-validation DDIT improved AUC by more than 0.217
+      and AUPR by more than 0.072 over k-nearest neighbors, random forest, and XGBoost
+      baselines. MED-RT supplies one of the three labeled edge types the model learns
+      from.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fphar.2021.772026
+      ref_title: 'DDIT: An Online Predictor for Multiple Clinical Phenotypic Drug-Disease
+        Associations'
+      ref_authors:
+      - Lu L
+      - Qin J
+      - Chen J
+      - Wu H
+      - Zhao Q
+      - Miyano S
+      - Zhang Y
+      - Yu H
+      - Li C
+      ref_publication_year: 2022
+      ref_journal: Frontiers in Pharmacology
+  - id: B2AI_APP:559
+    category: B2AI:Application
+    name: MED-RT disease-drug pairs as a reference for evaluating EHR code embeddings
+      (KESER)
+    description: KESER (knowledge extraction via sparse embedding regression) builds
+      large-scale embeddings of codified EHR concepts from Mass General Brigham and
+      the Veterans Affairs health system using SVD of a shifted positive pointwise
+      mutual information matrix, then applies sparse regression for feature selection
+      and an integrated clinical knowledge map. To tune hyperparameters and evaluate
+      the embeddings, the authors assembled known relationship pairs, taking disease-drug
+      (PheCode-RxNorm) pairs from MED-RT and drugs.com, alongside disease-disease
+      pairs from Wikipedia and the PheCode hierarchy and drug-drug pairs from SNOMED
+      CT. About 15,000 curated pairs could be mapped to each institution's codes.
+      MED-RT serves as a source of ground-truth relations for evaluation rather than
+      as model input.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41746-021-00519-z
+      ref_title: Clinical knowledge extraction via sparse embedding regression (KESER)
+        with multi-center large scale electronic health record data
+      ref_authors:
+      - Hong C
+      - Rush E
+      - Liu M
+      - Zhou D
+      - Sun J
+      - Sonabend A
+      - Castro VM
+      - Schubert P
+      - Panickan VA
+      - Cai T
+      - Costa L
+      - He Z
+      - Link N
+      - Hauser R
+      - Gaziano JM
+      - Murphy SN
+      - Ostrouchov G
+      - Ho YL
+      - Begoli E
+      - Lu J
+      - Cho K
+      - Liao KP
+      - Cai T
+      - VA Million Veteran Program
+      ref_publication_year: 2021
+      ref_journal: npj Digital Medicine
   has_relevant_organization:
   - B2AI_ORG:74
+  - B2AI_ORG:71
+  - B2AI_ORG:31
   is_open: true
   name: MED-RT
-  purpose_detail: Formal ontological representations of medication terminology, pharmacologic
-    classifications, and asserted authoritative relationships between them. Replaces
-    NDF-RT. Provided through UMLS.
-  requires_registration: true
-  url: https://evs.nci.nih.gov/ftp1/NDF-RT/Introduction%20to%20MED-RT.pdf
+  purpose_detail: The Medication Reference Terminology (MED-RT) is a formal ontological
+    representation of medication terminology, pharmacologic classifications, and the
+    asserted authoritative relationships between them. It is developed by the U.S.
+    Veterans Health Administration as the successor to the VHA National Drug File
+    - Reference Terminology (NDF-RT). Unlike NDF-RT, MED-RT references external terminologies
+    rather than copying their content, using RxNorm for drugs and ingredients, MeSH
+    for chemical structure classes and disease concepts in indication and contraindication
+    relationships, and SNOMED CT US Edition for mapping FDA established pharmacologic
+    classes. MED-RT-owned hierarchies cover mechanisms of action, physiologic effects,
+    FDA established pharmacologic classes, pharmacokinetics, and therapeutic categories,
+    and each relationship is labeled with its asserting authority, such as FDA Structured
+    Product Labeling. Releases are monthly from NCI Enterprise Vocabulary Services
+    in XML and other formats, with version 2026.10.05 the latest listed by the EVS
+    API as of December 2026, and MED-RT is also integrated into UMLS releases and
+    the NLM RxClass API.
+  related_to:
+  - B2AI_STANDARD:544
+  - B2AI_STANDARD:553
+  - B2AI_STANDARD:564
+  - B2AI_STANDARD:1290
+  - B2AI_STANDARD:1299
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:212
+  url: https://evs.nci.nih.gov/ftp1/MED-RT/
   publication:
     ref_url: ''
 - id: B2AI_STANDARD:486
@@ -33911,6 +34119,8 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:484
   - B2AI_STANDARD:1310
+  - B2AI_STANDARD:501
+  - B2AI_STANDARD:533
   requires_registration: false
   url: https://mondo.monarchinitiative.org/
 - id: B2AI_STANDARD:496
@@ -34744,22 +34954,57 @@ data_standardortools_collection:
   contributor_name: Harry Caufield
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: NCI Thesaurus OBO Edition
-  formal_specification: https://github.com/NCI-Thesaurus/thesaurus-obo-edition
+  formal_specification: https://github.com/ncit-obo-org/ncit-obo-edition
   has_relevant_organization:
   - B2AI_ORG:74
   - B2AI_ORG:128
+  - B2AI_ORG:71
+  - B2AI_ORG:75
   has_training_resource:
   - B2AI_STANDARD:1007
   is_open: true
   name: NCIT
-  purpose_detail: A reference terminology that includes broad coverage of the cancer
-    domain, including cancer related diseases.
+  purpose_detail: The NCI Thesaurus OBO Edition is a version of the National Cancer
+    Institute Thesaurus (NCIt) converted to follow OBO Library conventions, so that
+    NCIt can be used and imported alongside other OBO ontologies. NCIt itself is a
+    reference terminology and ontology with broad coverage of cancer and related diseases,
+    findings, anatomy, therapies, genes, and other biomedical entities, maintained
+    by NCI Enterprise Vocabulary Services. The OBO edition uses OBO-style term identifiers
+    (NCIT_ prefix under purl.obolibrary.org) and annotation properties, and its goals
+    include modules for specific subsets and bridging axioms to Uberon and the Cell
+    Ontology. It was started by OBO community developers in collaboration with NCI
+    staff under an NCI/Leidos contract and is built with the Ontology Development
+    Kit. The original NCI-Thesaurus/thesaurus-obo-edition repository is archived and
+    no longer maintained, and development continues in the ncit-obo-org/ncit-obo-edition
+    repository, whose latest release is v2026-03-19. Releases are distributed as ncit.owl
+    and ncit.obo under CC BY 4.0, and the OBO Foundry describes them as experimental.
   related_to:
   - B2AI_STANDARD:714
+  - B2AI_STANDARD:224
+  - B2AI_STANDARD:416
+  - B2AI_STANDARD:467
+  - B2AI_STANDARD:495
+  - B2AI_STANDARD:563
+  - B2AI_STANDARD:811
+  - B2AI_STANDARD:1363
   requires_registration: false
-  url: https://github.com/NCI-Thesaurus/thesaurus-obo-edition
+  url: https://github.com/ncit-obo-org/ncit-obo-edition
   publication:
-    ref_url: ''
+    ref_url: https://ceur-ws.org/Vol-2137/ws_ONCONTO_paper_4.pdf
+    ref_title: Tailoring the NCI Thesaurus for use in the OBO Library
+    ref_authors:
+    - Balhoff JP
+    - Brush M
+    - Christopherson L
+    - de Coronado S
+    - Fragoso G
+    - Haendel MA
+    - Mungall CJ
+    - Robasky K
+    - Vasilevsky N
+    - Wright LW
+    ref_publication_year: 2017
+    ref_journal: CEUR Workshop Proceedings
 - id: B2AI_STANDARD:502
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -35962,6 +36207,8 @@ data_standardortools_collection:
   name: OPMI
   purpose_detail: Entities and relations associated with precision medicine and related
     investigations at different conditions.
+  related_to:
+  - B2AI_STANDARD:432
   requires_registration: false
   url: https://github.com/OPMI/opmi
   publication:
@@ -36300,6 +36547,8 @@ data_standardortools_collection:
     ref_url: ''
 - id: B2AI_STANDARD:533
   category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - implementation_maturity_production
   concerns_data_topic:
   - B2AI_TOPIC:3
   - B2AI_TOPIC:7
@@ -36318,11 +36567,27 @@ data_standardortools_collection:
   - B2AI_STANDARD:911
   is_open: true
   name: PHENIO
-  purpose_detail: An application ontology for accessing and comparing knowledge concerning
-    phenotypes across species and genetic backgrounds.
+  purpose_detail: The Phenomics Integrated Ontology (PHENIO) is an application ontology
+    maintained by the Monarch Initiative for accessing and comparing knowledge about
+    phenotypes across species and genetic backgrounds. It combines more than 20 ontologies
+    covering diseases, phenotypes, anatomical and chemical entities, and their relationships,
+    including the Unified Phenotype Ontology (uPheno), the Human Phenotype Ontology
+    and other species phenotype ontologies, the Ontology of Biological Attributes
+    (OBA), Mondo, Uberon, and the Evidence and Conclusion Ontology. PHENIO is built
+    and released with the Ontology Development Kit, includes all materialized parent-child
+    relationships computed with relation-graph, and annotates classes with Biolink
+    Model categories. It is the hierarchical "semantic layer" of the Monarch Knowledge
+    Graph, into which it is ingested as KG-Phenio, and it supplies the class hierarchy
+    over which Monarch's Semsimian tool computes cross-species phenotype semantic
+    similarity profiles. PHENIO is distributed under the BSD-3-Clause license as dated
+    GitHub releases (latest v2026-11-04 at the time of curation).
   related_to:
   - B2AI_STANDARD:575
   - B2AI_STANDARD:518
+  - B2AI_STANDARD:565
+  - B2AI_STANDARD:495
+  - B2AI_STANDARD:563
+  - B2AI_STANDARD:468
   requires_registration: false
   url: https://github.com/monarch-initiative/phenio
   publication:
@@ -36592,14 +36857,55 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Provisional Cell Ontology
   formal_specification: https://github.com/obophenotype/provisional_cell_ontology
+  has_relevant_organization:
+  - B2AI_ORG:29
   is_open: true
   name: PCL
-  purpose_detail: Cell types that are provisionally defined by experimental techniques
-    such as single cell or single nucleus transcriptomics.
+  purpose_detail: The Provisional Cell Ontology (PCL) is an OBO Foundry ontology of
+    cell types that are defined provisionally by experimental techniques such as single-cell
+    or single-nucleus transcriptomics, rather than by a coherent set of classical
+    properties. All PCL terms are subclasses of conventionally defined Cell Ontology
+    (CL) classes, and terms may migrate into CL as more data supports conventional
+    definitions. Cell type terms link to their source taxonomy and dataset and may
+    carry marker gene sets computed with the NS-Forest random-forest algorithm. Its
+    components include the Brain Data Standards Ontology (from the BRAIN Initiative
+    Cell Census Network motor cortex mini-atlas of human, mouse, and marmoset) and
+    the Whole Human Brain and Whole Mouse Brain ontologies. PCL is maintained by David
+    Osumi-Sutherland and collaborators with the Ontology Development Kit and released
+    under CC BY 4.0 (latest release v2026-11-16 at curation). The Human Reference
+    Atlas uses PCL alongside CL for brain cell types.
+  related_to:
+  - B2AI_STANDARD:416
+  - B2AI_STANDARD:563
   requires_registration: false
   url: https://github.com/obophenotype/provisional_cell_ontology
   publication:
-    ref_url: ''
+    ref_url: https://doi.org/10.1038/s41597-022-01886-2
+    ref_title: Brain Data Standards - A method for building data-driven cell-type
+      ontologies
+    ref_authors:
+    - Tan SZK
+    - Kir H
+    - Aevermann BD
+    - Gillespie T
+    - Harris N
+    - Hawrylycz MJ
+    - Jorstad NL
+    - Lein ES
+    - Matentzoglu N
+    - Miller JA
+    - Mollenkopf TS
+    - Mungall CJ
+    - Ray PL
+    - Sanchez REA
+    - Staats B
+    - Vermillion J
+    - Yadav A
+    - Zhang Y
+    - Scheuermann RH
+    - Osumi-Sutherland D
+    ref_publication_year: 2023
+    ref_journal: Scientific Data
 - id: B2AI_STANDARD:540
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -37606,6 +37912,8 @@ data_standardortools_collection:
   - B2AI_STANDARD:1307
   - B2AI_STANDARD:1308
   - B2AI_STANDARD:1309
+  - B2AI_STANDARD:485
+  - B2AI_STANDARD:1365
   requires_registration: true
   responsible_organization:
   - B2AI_ORG:180
@@ -38060,13 +38368,33 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Toxic Process Ontology
   formal_specification: https://github.com/txpo-ontology/TXPO/
+  has_relevant_organization:
+  - B2AI_ORG:213
   is_open: true
   name: TXPO
-  purpose_detail: Terms involving toxicity courses and processes.
+  purpose_detail: The TOXic Process Ontology (TXPO) is an OWL ontology that systematizes
+    terms describing toxicity courses and processes, with a first version focused
+    on drug-induced liver toxicity. Its is-a hierarchy has three layers, with general
+    upper-level terms largely from the Basic Formal Ontology, biomedical terms from
+    OBO Foundry ontologies such as GO, ChEBI, and UBERON, and toxicological terms
+    at the lowest level. TXPO was developed by Yuki Yamagata and Hiroshi Yamada at
+    the National Institutes of Biomedical Innovation, Health and Nutrition in Japan
+    for early drug risk management and underlies TOXPILOT, a prototype system for
+    visual maps of toxic courses whose site is no longer reachable. The ontology is
+    listed in the OBO Foundry and BioPortal under a Creative Commons Attribution license,
+    and its latest release is dated December 7, 2022. The TOXIN knowledge graph for
+    cosmetics risk assessment uses TXPO as its core ontology.
   requires_registration: false
-  url: https://toxpilot.nibiohn.go.jp/
+  url: https://obofoundry.org/ontology/txpo.html
   publication:
-    ref_url: ''
+    ref_url: https://doi.org/10.1038/s41598-020-71370-7
+    ref_title: Ontological approach to the knowledge systematization of a toxic process
+      and toxic course representation framework for early drug risk management
+    ref_authors:
+    - Yamagata Y
+    - Yamada H
+    ref_publication_year: 2020
+    ref_journal: Scientific Reports
 - id: B2AI_STANDARD:563
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -38213,6 +38541,9 @@ data_standardortools_collection:
   - B2AI_STANDARD:455
   - B2AI_STANDARD:575
   - B2AI_STANDARD:1312
+  - B2AI_STANDARD:501
+  - B2AI_STANDARD:533
+  - B2AI_STANDARD:539
   requires_registration: false
   url: https://obophenotype.github.io/uberon/
 - id: B2AI_STANDARD:564
@@ -38255,6 +38586,9 @@ data_standardortools_collection:
     normalization globally. Real-world applications span clinical practice, research,
     public health, and precision medicine leveraging UMLS semantic normalization for
     improved data quality and analytical accuracy.
+  related_to:
+  - B2AI_STANDARD:485
+  - B2AI_STANDARD:1363
   requires_registration: true
   url: https://www.nlm.nih.gov/research/umls/knowledge_sources/metathesaurus/index.html
   used_in_bridge2ai: true
@@ -38381,6 +38715,7 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:575
   - B2AI_STANDARD:518
+  - B2AI_STANDARD:533
   requires_registration: false
   url: https://github.com/obophenotype/upheno
   has_application:
@@ -39747,6 +40082,7 @@ data_standardortools_collection:
   - B2AI_STANDARD:1293
   - B2AI_STANDARD:1316
   - B2AI_STANDARD:1317
+  - B2AI_STANDARD:1363
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:185
@@ -40043,6 +40379,8 @@ data_standardortools_collection:
   url: https://github.com/OHNLP/clinical-problem-standardization
 - id: B2AI_STANDARD:721
   category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_pilot
   concerns_data_topic:
   - B2AI_TOPIC:4
   - B2AI_TOPIC:9
@@ -40056,11 +40394,26 @@ data_standardortools_collection:
   - B2AI_ORG:76
   is_open: true
   name: ARES
-  purpose_detail: A Research Exploration System designed to improved the transparency
-    of observational data research. ARES is an opinionated framework that delineates
-    three levels of observational data assessment.
+  purpose_detail: ARES (A Research Exploration System) is an OHDSI web application
+    for exploring the characterization and data quality of patient-level observational
+    data converted to the OMOP Common Data Model. It organizes assessment at three
+    levels, a network of data sources contributing to a research agenda, an individual
+    data source, and a specific release of a source identified by its source, vocabulary,
+    CDM, and ETL versions. Its reports and visualizations are built from ACHILLES
+    characterization results and DataQualityDashboard check results, indexed with
+    the companion AresIndexer R package, so users can compare sources and track changes
+    in data quality across releases. ARES was developed by Frank DeFalco within the
+    OHDSI community and is distributed as a static web application. It is released
+    under the Apache 2.0 license and is under active development, with all releases
+    still tagged beta (latest v0.6-beta, August 2025).
+  related_to:
+  - B2AI_STANDARD:243
+  - B2AI_STANDARD:733
+  - B2AI_STANDARD:1306
   requires_registration: false
-  url: https://github.com/OHDSI/Ares
+  responsible_organization:
+  - B2AI_ORG:76
+  url: https://ohdsi.github.io/Ares/
   publication:
     ref_url: ''
 - id: B2AI_STANDARD:722
@@ -43210,6 +43563,8 @@ data_standardortools_collection:
   url: https://imjoy.io/
 - id: B2AI_STANDARD:775
   category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
   concerns_data_topic:
   - B2AI_TOPIC:9
   - B2AI_TOPIC:60
@@ -43219,6 +43574,150 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Informatics for Integrating Biology and the Bedside platform
   formal_specification: https://github.com/i2b2
+  has_application:
+  - id: B2AI_APP:562
+    category: B2AI:Application
+    name: In-platform machine learning with the i2b2-ML module
+    description: This work extended the i2b2 platform with a Python module, built
+      on the i2b2-etl package, that trains and runs machine learning models inside
+      i2b2 without exporting patient-level data. Researchers define positive, negative,
+      and target patient sets with the i2b2 query interface, trigger model building
+      or execution through an API, and the trained models and their predictions are
+      stored back in the i2b2 database. The proof of concept was demonstrated on the
+      Kaggle Pima Indians Diabetes dataset and then on MIMIC-IV loaded into i2b2,
+      where training on 100,000 patients took 75.8 minutes and classifying 28,985
+      patients took 1.61 minutes. The current implementation supports logistic regression
+      models only.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1093/jamiaopen/ooag047
+      ref_title: 'i2b2-ML: module to facilitate machine learning in the informatics
+        for integrating biology and the bedside platform'
+      ref_authors:
+      - Klann JG
+      - Mendis MM
+      - Visweswaran S
+      - Murphy SN
+      - Estiri H
+      - Wagholikar KB
+      ref_publication_year: 2026
+      ref_journal: JAMIA Open
+  - id: B2AI_APP:563
+    category: B2AI:Application
+    name: Loyalty cohort scoring for EHR data completeness in i2b2
+    description: This study implemented a computable program for the i2b2 platform
+      that scores each patient's likelihood of having mostly complete data in a health
+      system's EHR (a "loyalty cohort"). It reused a previously published regression
+      model, mapping its 20 binary proxy variables to the ENACT i2b2 ontology so that
+      any ENACT site could run it on its own i2b2 data. Evaluated at three institutions
+      on 2017-2019 data, the score identified patients who returned during a one-year
+      follow-up with a mean AUROC of 0.77 using the original model and 0.80 after
+      recalibrating it at each site.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1093/jamia/ocad166
+      ref_title: 'A broadly applicable approach to enrich electronic-health-record
+        cohorts by identifying patients with complete data: a multisite evaluation'
+      ref_authors:
+      - Klann JG
+      - Henderson DW
+      - Morris M
+      - Estiri H
+      - Weber GM
+      - Visweswaran S
+      - Murphy SN
+      ref_publication_year: 2023
+      ref_journal: Journal of the American Medical Informatics Association
+  - id: B2AI_APP:564
+    category: B2AI:Application
+    name: NLP-derived data in the ENACT network's i2b2 repositories
+    description: The ENACT NLP Working Group, with 13 sites in a network linking 57
+      CTSA hubs, developed and validated NLP algorithms for rare disease phenotyping,
+      social determinants of health, opioid use disorder, sleep phenotyping, and delirium
+      using the OHNLP Toolkit. Performance varied across sites, with F1 scores of
+      0.53 to 0.96. Sites write the NLP-derived facts into the observation_fact table
+      of their local i2b2 repositories under an extended ENACT ontology, so the results
+      can be queried alongside structured EHR data through SHRINE. i2b2 is the data
+      layer here, not the NLP model.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1017/cts.2025.10116
+      ref_title: Development and validation of natural language processing algorithms
+        in the national ENACT network
+      ref_authors:
+      - Wang Y
+      - Hilsman J
+      - Li C
+      - Morris M
+      - Heider PM
+      - Fu S
+      - Kwak MJ
+      - Wen A
+      - Applegate JR
+      - Wang L
+      - Bernstam E
+      - Liu H
+      - Chang J
+      - Harris DR
+      - Corbeau A
+      - Henderson D
+      - Osborne J
+      - Kennedy RE
+      - Garduno-Rapp NE
+      - Rousseau JF
+      - Yan C
+      - Chen Y
+      - Patel MB
+      - Murphy TJ
+      - Malin BA
+      - Park CM
+      - Fan JW
+      - Sohn S
+      - Pagali S
+      - Peng Y
+      - Pathak A
+      - Wu Y
+      - Xia Z
+      - Loguercio S
+      - Reis SE
+      - Visweswaran S
+      ref_publication_year: 2025
+      ref_journal: Journal of Clinical and Translational Science
+  - id: B2AI_APP:565
+    category: B2AI:Application
+    name: Machine learning computed phenotypes in the i2b2-based MGB Biobank Portal
+    description: The Mass General Brigham Biobank Portal is an i2b2 implementation
+      that integrates EHR, survey, biospecimen, and genomic data for over 125,000
+      consented patients and is rebuilt weekly. Twenty disease phenotypes trained
+      with the PheCAP supervised learning workflow are computed in each weekly build,
+      using SQL scripts that define features from i2b2 ontology paths and estimate
+      each patient's probability of disease. Investigators then select phenotype cohorts
+      in the i2b2 web client at chosen levels of precision and sensitivity. The portal
+      also holds machine learning-derived measurements of muscle and fat area from
+      abdominal CT scans.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1093/jamia/ocab264
+      ref_title: 'The Mass General Brigham Biobank Portal: an i2b2-based data repository
+        linking disparate and high-dimensional patient data to support multimodal
+        analytics'
+      ref_authors:
+      - Castro VM
+      - Gainer V
+      - Wattanasin N
+      - Benoit B
+      - Cagan A
+      - Ghosh B
+      - Goryachev S
+      - Metta R
+      - Park H
+      - Wang D
+      - Mendis M
+      - Rees M
+      - Herrick C
+      - Murphy SN
+      ref_publication_year: 2022
+      ref_journal: Journal of the American Medical Informatics Association
   has_relevant_organization:
   - B2AI_ORG:42
   has_training_resource:
@@ -43226,17 +43725,36 @@ data_standardortools_collection:
   is_open: true
   name: i2b2
   publication:
-    ref_url: https://doi.org/10.1093/jamia/ocv188
-    ref_title: Data interchange using i2b2
+    ref_url: https://doi.org/10.1136/jamia.2009.000893
+    ref_title: Serving the enterprise and beyond with informatics for integrating
+      biology and the bedside (i2b2)
     ref_authors:
-    - Klann JG
-    - Abend A
-    - Raghavan VA
-    - Mandl KD
     - Murphy SN
-    ref_publication_year: 2016
+    - Weber G
+    - Mendis M
+    - Gainer V
+    - Chueh HC
+    - Churchill S
+    - Kohane I
+    ref_publication_year: 2010
     ref_journal: Journal of the American Medical Informatics Association
-  purpose_detail: A system for searching and exchanging clinical data.
+  purpose_detail: Informatics for Integrating Biology and the Bedside (i2b2) is an
+    open source software platform for building clinical research data warehouses from
+    electronic health record and research data and for finding patient cohorts in
+    them. It began in 2004 as an NIH National Center for Biomedical Computing based
+    at Partners HealthCare in Boston. Data are stored in a star schema of patient
+    observations described by hierarchical ontologies, and server components called
+    cells provide services behind a web client in which investigators build cohort
+    queries by point and click, see aggregate counts, and, with approval, export data
+    for selected patients. Data can be loaded from Epic, REDCap, OMOP, and genomic
+    sources. i2b2 is maintained by the i2b2 tranSMART Foundation and released under
+    the Mozilla Public License 2.0 with added disclaimers of warranty and liability.
+    Version 1.8.3 was released on June 30, 2026. Networks such as ENACT link i2b2
+    sites through SHRINE for federated queries.
+  related_to:
+  - B2AI_STANDARD:243
+  - B2AI_STANDARD:226
+  - B2AI_STANDARD:1364
   requires_registration: false
   url: https://www.i2b2.org/software/index.html
 - id: B2AI_STANDARD:776
@@ -46132,6 +46650,7 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:484
   - B2AI_STANDARD:810
+  - B2AI_STANDARD:501
   requires_registration: false
   url: https://github.com/INCATools/ontology-development-kit
 - id: B2AI_STANDARD:812
@@ -46819,6 +47338,8 @@ data_standardortools_collection:
   used_in_bridge2ai: true
 - id: B2AI_STANDARD:823
   category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - deprecated
   concerns_data_topic:
   - B2AI_TOPIC:9
   - B2AI_TOPIC:32
@@ -46826,8 +47347,111 @@ data_standardortools_collection:
   contributor_github_name: caufieldjh
   contributor_name: Harry Caufield
   contributor_orcid: ORCID:0000-0001-5705-7831
-  description: SemEHR
+  description: SemEHR, a semantic search and information extraction system for clinical
+    notes
   formal_specification: https://github.com/CogStack/CogStack-SemEHR
+  has_application:
+  - id: B2AI_APP:566
+    category: B2AI:Application
+    name: Weakly supervised rare disease identification from clinical notes
+    description: This study built a two-step pipeline to identify rare diseases in
+      clinical notes without expert-annotated training data. SemEHR first extracted
+      candidate mentions linked to UMLS concepts, and a phenotype confirmation model
+      trained with weak supervision from customised rules and BERT-based contextual
+      representations then filtered out false positives before UMLS concepts were
+      matched to Orphanet Rare Disease Ontology (ORDO) diseases. On MIMIC-III discharge
+      summaries, MIMIC-III radiology reports, and NHS Tayside brain imaging reports,
+      precision of Text-to-UMLS linking improved by 30% to 50% absolute over SemEHR
+      alone, with almost no loss of recall. Applied to all 59,652 MIMIC-III discharge
+      summaries, the pipeline found rare disease cases mostly not captured by ICD
+      codes.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1186/s12911-023-02181-9
+      ref_title: Ontology-driven and weakly supervised rare disease identification
+        from clinical notes
+      ref_authors:
+      - Dong H
+      - Suárez-Paniagua V
+      - Zhang H
+      - Wang M
+      - Casey A
+      - Davidson E
+      - Chen J
+      - Alex B
+      - Whiteley W
+      - Wu H
+      ref_publication_year: 2023
+      ref_journal: BMC Medical Informatics and Decision Making
+  - id: B2AI_APP:567
+    category: B2AI:Application
+    name: Hybrid SemEHR and large language model rare disease phenotyping
+    description: This study combined SemEHR with large language models to identify
+      rare diseases in MIMIC-IV discharge summaries. SemEHR extracted rare disease
+      mentions using a vocabulary built from ORDO and UMLS, and LLMs including LLaMA3,
+      Phi3-mini, OpenBioLLM, and BioMistral then judged each mention in context with
+      zero-shot, few-shot, and knowledge-augmented prompts to remove false positives.
+      On a gold standard of 362 mentions in 200 discharge summaries, SemEHR alone
+      reached an F1 of 0.49 (recall 0.85), while adding Phi3-mini with zero-shot prompting
+      raised F1 to 0.69. The best method was then applied to over 331,000 discharge
+      summaries from 145,915 patients.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1186/s12911-024-02698-7
+      ref_title: A hybrid framework with large language models for rare disease phenotyping
+      ref_authors:
+      - Wu J
+      - Dong H
+      - Li Z
+      - Wang H
+      - Li R
+      - Patra A
+      - Dai C
+      - Ali W
+      - Scordis P
+      - Wu H
+      ref_publication_year: 2024
+      ref_journal: BMC Medical Informatics and Decision Making
+  - id: B2AI_APP:568
+    category: B2AI:Application
+    name: Comparison of NLP tools for stroke phenotypes in brain radiology reports
+    description: This study compared four off-the-shelf rule-based and neural NLP
+      tools, EdIE-R, ALARM+, ESPRESSO, and SemEHR, for identifying ischaemic stroke,
+      small vessel disease, and atrophy in brain radiology reports from NHS Fife and
+      the Generation Scotland cohort. SemEHR had the lowest F1 for ischaemic stroke
+      (at least 66%), with low precision (at least 50%) but high recall (at least
+      96%), and scored at least 81% for small vessel disease. The authors conclude
+      that such tools cannot be used out of the box and may need retraining or modification
+      for a target task. SemEHR is one of the systems benchmarked here, not a component
+      of a new model.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fdgth.2023.1184919
+      ref_title: 'Understanding the performance and reliability of NLP tools: a comparison
+        of four NLP tools predicting stroke phenotypes in radiology reports'
+      ref_authors:
+      - Casey A
+      - Davidson E
+      - Grover C
+      - Tobin R
+      - Grivas A
+      - Zhang H
+      - Schrempf P
+      - O’Neil AQ
+      - Lee L
+      - Walsh M
+      - Pellie F
+      - Ferguson K
+      - Cvoro V
+      - Wu H
+      - Whalley H
+      - Mair G
+      - Whiteley W
+      - Alex B
+      ref_publication_year: 2023
+      ref_journal: Frontiers in Digital Health
+  has_relevant_organization:
+  - B2AI_ORG:214
   is_open: true
   name: SemEHR
   publication:
@@ -46853,7 +47477,23 @@ data_standardortools_collection:
     - Dobson RJ
     ref_publication_year: 2018
     ref_journal: Journal of the American Medical Informatics Association
-  purpose_detail: An open source semantic search and analytics tool for EHRs.
+  purpose_detail: SemEHR is an open source semantic search and information extraction
+    system for unstructured clinical notes in electronic health records. It combines
+    the Bio-YODIE natural language processing pipeline, which identifies contextualised
+    mentions of biomedical concepts and links them to the Unified Medical Language
+    System, with the CogStack search infrastructure built on Elasticsearch. Annotations
+    are assembled at patient level into longitudinal semantic views and structured
+    profiles that can be searched through ontology-based interfaces, and the system
+    supports study-specific refinement of its NLP output. SemEHR was started in 2016
+    at King's College London and deployed at South London and Maudsley, King's College
+    Hospital, and on MIMIC-III, including for rare disease recruitment to the 100,000
+    Genomes Project. It is released under the Apache 2.0 license. The GitHub repository
+    is now archived and no longer maintained; its last commits date from January 2023
+    and its only tagged release is core.0.1 from 2019. CogStack's actively developed
+    NLP tool is now MedCAT.
+  related_to:
+  - B2AI_STANDARD:1365
+  - B2AI_STANDARD:1366
   requires_registration: false
   url: https://github.com/CogStack/CogStack-SemEHR
 - id: B2AI_STANDARD:824
@@ -69571,6 +70211,7 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:499
   - B2AI_STANDARD:1300
+  - B2AI_STANDARD:485
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:31
@@ -72836,3 +73477,395 @@ data_standardortools_collection:
   url: https://hapifhir.io/
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1362
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  concerns_data_topic:
+  - B2AI_TOPIC:7
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:69
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Virus Infectious Disease Ontology, an extension of the Infectious Disease
+    Ontology for viral diseases
+  formal_specification: https://github.com/infectious-disease-ontology-extensions/VIDO
+  has_relevant_organization:
+  - B2AI_ORG:209
+  is_open: true
+  name: VIDO
+  purpose_detail: The Virus Infectious Disease Ontology (VIDO) is an extension of
+    the Infectious Disease Ontology (IDO) Core that serves as a reference ontology
+    for viruses and viral infectious diseases. It covers the epidemiology, classification,
+    pathogenesis, and treatment terms used by virologists, including viruses, prions,
+    satellites, and viroids. VIDO follows OBO Foundry guidelines and uses Basic Formal
+    Ontology as its starting point. It sits between IDO Core and ontologies for specific
+    viral diseases, such as the Coronavirus Infectious Disease Ontology (CIDO), which
+    build on it. VIDO was developed during the COVID-19 pandemic by John Beverley,
+    Shane Babcock, Lindsay Cowell, Yongqun He, Barry Smith, and colleagues, largely
+    at the University at Buffalo's National Center for Ontological Research. It is
+    released under the CC BY 4.0 license and is built with the ROBOT ontology tool.
+    Version 1.1.2 was released in April 2025.
+  related_to:
+  - B2AI_STANDARD:471
+  - B2AI_STANDARD:431
+  - B2AI_STANDARD:408
+  requires_registration: false
+  url: https://github.com/infectious-disease-ontology-extensions/VIDO
+  publication:
+    ref_url: https://doi.org/10.1371/journal.pone.0285093
+    ref_title: 'Coordinating virus research: The Virus Infectious Disease Ontology'
+    ref_authors:
+    - Beverley J
+    - Babcock S
+    - Carvalho G
+    - Cowell LG
+    - Duesing S
+    - He Y
+    - Hurley R
+    - Merrell E
+    - Scheuermann RH
+    - Smith B
+    ref_publication_year: 2024
+    ref_journal: PLOS ONE
+- id: B2AI_STANDARD:1363
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:8
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:81
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: National Cancer Institute Thesaurus
+  formal_specification: https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/
+  has_relevant_organization:
+  - B2AI_ORG:71
+  has_training_resource:
+  - B2AI_STANDARD:1007
+  is_open: true
+  name: NCI Thesaurus
+  purpose_detail: The NCI Thesaurus (NCIt) is the National Cancer Institute's reference
+    terminology and description logic ontology for cancer research and care. It covers
+    cancers and other diseases, findings and abnormalities, anatomy, genes and gene
+    products, drugs and chemicals, and clinical and research activities, giving each
+    concept a code, preferred name, synonyms, a definition, and asserted relationships.
+    NCIt is produced by NCI Enterprise Vocabulary Services in the NCI Center for Biomedical
+    Informatics and Information Technology and is released monthly in OWL and flat-file
+    formats, with version 26.10d (October 2026) the latest listed by the EVS API as
+    of December 2026. Content is released under CC BY 4.0. NCIt is the semantic basis
+    for the caDSR common data elements, hosts the CDISC controlled terminology and
+    FDA terminology subsets, and is used for Genomic Data Commons submissions. It
+    is also distributed through UMLS and BioPortal, and a separate OBO Library edition
+    adapts it for use with OBO ontologies.
+  related_to:
+  - B2AI_STANDARD:224
+  - B2AI_STANDARD:501
+  - B2AI_STANDARD:564
+  - B2AI_STANDARD:714
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:185
+  url: https://evsexplore.semantics.cancer.gov/evsexplore/welcome?terminology=ncit
+  publication:
+    ref_url: https://doi.org/10.1016/j.jbi.2006.02.013
+    ref_title: 'NCI Thesaurus: A semantic model integrating cancer-related clinical
+      and molecular information'
+    ref_authors:
+    - Sioutos N
+    - de Coronado S
+    - Haber MW
+    - Hartel FW
+    - Shaiu WL
+    - Wright LW
+    ref_publication_year: 2007
+    ref_journal: Journal of Biomedical Informatics
+  has_application:
+  - id: B2AI_APP:560
+    category: B2AI:Application
+    name: Bio-ML benchmark for machine learning ontology matching with NCIt tasks
+    description: Bio-ML is a set of machine-learning-friendly biomedical ontology
+      matching datasets released for the OAEI Bio-ML track, with equivalence and subsumption
+      tasks, partial reference mappings for training and validation, and ranking-based
+      evaluation. Three of its five task pairs involve the NCI Thesaurus, NCIT-DOID
+      (Disease) built from Mondo mappings and SNOMED-NCIT (Pharm) and SNOMED-NCIT
+      (Neoplas) built from UMLS, using NCIt BioPortal versions 18.05d and 21.02d.
+      On NCIT-DOID equivalence matching the BERT-based BERTMap reached an F1 of 0.868
+      and Hits@1 of 0.953, and for subsumption BERTSubs reached an MRR of 0.601 against
+      0.388 for OWL2Vec* with a random forest. The NCIt used is the NCI-released OWL
+      file rather than the OBO edition.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1007/978-3-031-19433-7_33
+      ref_title: Machine Learning-Friendly Biomedical Datasets for Equivalence and
+        Subsumption Ontology Matching
+      ref_authors:
+      - He Y
+      - Chen J
+      - Dong H
+      - Jiménez-Ruiz E
+      - Hadian A
+      - Horrocks I
+      ref_publication_year: 2022
+      ref_journal: Lecture Notes in Computer Science
+  - id: B2AI_APP:561
+    category: B2AI:Application
+    name: Representation learning for aligning NCI Thesaurus anatomy with other ontologies
+    description: Kolyvakis and colleagues developed a representation learning approach
+      to ontology matching that embeds ontology terms with a phrase retrofitting strategy,
+      which writes synonymy information from the ontologies and semantic lexicons
+      onto pretrained word vectors, and uses a denoising autoencoder to detect outlier
+      alignments. It was evaluated on aligning the Adult Mouse Anatomy ontology with
+      the anatomy portion of the NCI Thesaurus (OAEI anatomy track, 3,304 NCI classes,
+      F1 of 0.94) and on aligning a fragment of the Foundational Model of Anatomy
+      with NCIt (6,488 NCI classes, F1 of 0.932) using UMLS-derived reference alignments.
+      The NCIt versions came from the Ontology Alignment Evaluation Initiative, not
+      the OBO edition.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1186/s13326-018-0187-8
+      ref_title: 'Biomedical ontology alignment: an approach based on representation
+        learning'
+      ref_authors:
+      - Kolyvakis P
+      - Kalousis A
+      - Smith B
+      - Kiritsis D
+      ref_publication_year: 2018
+      ref_journal: Journal of Biomedical Semantics
+- id: B2AI_STANDARD:1364
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Shared Health Research Information Network, a federated query tool
+    for clinical data repositories
+  is_open: true
+  name: SHRINE
+  publication:
+    ref_url: https://doi.org/10.1197/jamia.M3191
+    ref_title: 'The Shared Health Research Information Network (SHRINE): A Prototype
+      Federated Query Tool for Clinical Data Repositories'
+    ref_authors:
+    - Weber GM
+    - Murphy SN
+    - McMurry AJ
+    - MacFadden D
+    - Nigrin DJ
+    - Churchill S
+    - Kohane IS
+    ref_publication_year: 2009
+    ref_journal: Journal of the American Medical Informatics Association
+  purpose_detail: The Shared Health Research Information Network (SHRINE) is open
+    source software for running federated cohort queries across the clinical data
+    repositories of multiple institutions. Investigators build queries in a web interface
+    from an ontology of diagnosis, medication, procedure, and demographic concepts,
+    and each site returns obfuscated aggregate counts of matching patients, so that
+    no patient records leave the institutions. SHRINE was first developed in 2008
+    at Harvard and builds on the i2b2 platform, querying local i2b2 data repositories.
+    It is developed by Harvard Catalyst with NCATS Clinical and Translational Science
+    Award funding, written in Scala, and released under the BSD 3-clause license;
+    its latest version is 2.0.0. SHRINE is used at more than 60 institutions, and
+    its largest network is the NCATS-funded ACT network, now ENACT, which links i2b2
+    and OMOP repositories at CTSA hubs.
+  related_to:
+  - B2AI_STANDARD:775
+  - B2AI_STANDARD:243
+  requires_registration: false
+  url: https://open.catalyst.harvard.edu/products/shrine/
+- id: B2AI_STANDARD:1365
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:32
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Medical Concept Annotation Toolkit, a self-supervised clinical named
+    entity recognition and linking library
+  formal_specification: https://github.com/CogStack/cogstack-nlp
+  has_application:
+  - id: B2AI_APP:569
+    category: B2AI:Application
+    name: Predicting unplanned intensive care admission after elective neurosurgery
+      from clinical notes
+    description: This study used a refined CogStack-MedCAT model to extract clinical
+      concepts from the free-text EHR notes of elective neurosurgery patients at University
+      College London Hospitals, covering 57,433 documents. Concept mentions were used
+      as features for machine learning classifiers that separated intensive care from
+      ward admissions. The random forest model reached a recall of 0.87 for intensive
+      care admissions and reduced the share of unplanned admissions missed by human
+      experts from 36% to 4%. Interpretability analysis showed that the model relied
+      on clinically relevant concepts.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41746-025-01952-0
+      ref_title: AI assisted prediction of unplanned intensive care admissions using
+        natural language processing in elective neurosurgery
+      ref_authors:
+      - Ive J
+      - Olukoya O
+      - Funnell JP
+      - Booker J
+      - Lam SHM
+      - Reddy U
+      - Noor K
+      - Dobson RJ
+      - Luoma AMV
+      - Marcus HJ
+      ref_publication_year: 2025
+      ref_journal: npj Digital Medicine
+  has_relevant_organization:
+  - B2AI_ORG:214
+  is_open: true
+  name: MedCAT
+  publication:
+    ref_url: https://doi.org/10.1016/j.artmed.2021.102083
+    ref_title: 'Multi-domain clinical natural language processing with MedCAT: The
+      Medical Concept Annotation Toolkit'
+    ref_authors:
+    - Kraljevic Z
+    - Searle T
+    - Shek A
+    - Roguski L
+    - Noor K
+    - Bean D
+    - Mascio A
+    - Zhu L
+    - Folarin AA
+    - Roberts A
+    - Bendayan R
+    - Richardson MP
+    - Stewart R
+    - Shah AD
+    - Wong WK
+    - Ibrahim Z
+    - Teo JT
+    - Dobson RJ
+    ref_publication_year: 2021
+    ref_journal: Artificial Intelligence in Medicine
+  purpose_detail: The Medical Concept Annotation Toolkit (MedCAT) is an open source
+    Python library for named entity recognition and linking in clinical text. It uses
+    a self-supervised machine learning method to extract mentions of concepts from
+    electronic health record notes and link them to a concept vocabulary such as SNOMED
+    CT, UMLS, or the Human Phenotype Ontology, with additional models for meta-annotations
+    such as negation and temporality. The companion MedCAT Trainer is a web tool for
+    clinicians to review annotations and fine-tune models. MedCAT is developed by
+    the CogStack project at King's College London and partner NHS trusts and is released
+    under the Apache 2.0 license. Its original repository is archived; development
+    continues in the cogstack-nlp repository, where MedCAT version 2.10.1 was released
+    in October 2026. Models built on licensed vocabularies require the corresponding
+    licenses.
+  related_to:
+  - B2AI_STANDARD:553
+  - B2AI_STANDARD:823
+  - B2AI_STANDARD:1366
+  requires_registration: false
+  url: https://github.com/CogStack/cogstack-nlp
+- id: B2AI_STANDARD:1366
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:32
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: CogStack, an information retrieval and extraction platform for clinical
+    text in electronic health records
+  formal_specification: https://github.com/CogStack/CogStack-NiFi
+  has_application:
+  - id: B2AI_APP:570
+    category: B2AI:Application
+    name: Foresight generative transformer built on CogStack-retrieved patient records
+    description: Foresight is a generative pretrained transformer that forecasts future
+      biomedical concepts and disorders from patient timelines built out of free-text
+      EHR records. Its pipeline uses CogStack for data retrieval and the first step
+      of preprocessing, MedCAT to extract SNOMED CT concepts from the text, and a
+      transformer to model the resulting timelines. It was trained and tested on data
+      from 811,336 patients at King's College Hospital, South London and Maudsley,
+      and MIMIC-III. For forecasting the next new disorder, precision@10 was 0.68
+      at King's College Hospital, 0.76 at South London and Maudsley, and 0.88 on MIMIC-III.
+      CogStack supplies the data layer rather than the model.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/S2589-7500(24)00025-6
+      ref_title: 'Foresight—a generative pretrained transformer for modelling of patient
+        timelines using electronic health records: a retrospective modelling study'
+      ref_authors:
+      - Kraljevic Z
+      - Bean D
+      - Shek A
+      - Bendayan R
+      - Hemingway H
+      - Yeung JA
+      - Deng A
+      - Balston A
+      - Ross J
+      - Idowu E
+      - Teo JT
+      - Dobson RJB
+      ref_publication_year: 2024
+      ref_journal: The Lancet Digital Health
+  has_relevant_organization:
+  - B2AI_ORG:214
+  is_open: true
+  name: CogStack
+  publication:
+    ref_url: https://doi.org/10.1186/s12911-018-0623-9
+    ref_title: CogStack - experiences of deploying integrated information retrieval
+      and extraction services in a large National Health Service Foundation Trust
+      hospital
+    ref_authors:
+    - Jackson R
+    - Kartoglu I
+    - Stringer C
+    - Gorrell G
+    - Roberts A
+    - Song X
+    - Wu H
+    - Agrawal A
+    - Lui K
+    - Groza T
+    - Lewsley D
+    - Northwood D
+    - Folarin A
+    - Stewart R
+    - Dobson R
+    ref_publication_year: 2018
+    ref_journal: BMC Medical Informatics and Decision Making
+  purpose_detail: CogStack is a platform for retrieving, processing, and searching
+    structured and unstructured data in hospital electronic health records, developed
+    at King's College London with King's College Hospital and the South London and
+    Maudsley NHS Foundation Trust. It extracts text from clinical documents, applies
+    natural language processing, and indexes the results in Elasticsearch so that
+    clinicians and researchers can search patient records and build cohorts within
+    the hospital's own environment. The original CogStack-Pipeline, a batch processing
+    system, is archived; the current CogStack-NiFi stack uses Apache NiFi to orchestrate
+    text extraction, MedCAT annotation, and other services, with version 2.0.6 released
+    in November 2026 under the Elastic License 2.0. CogStack has been deployed at
+    several NHS trusts, including University College London Hospitals, and supports
+    research, clinical decision support, and trial recruitment.
+  related_to:
+  - B2AI_STANDARD:823
+  - B2AI_STANDARD:1365
+  requires_registration: false
+  url: https://cogstack.org/
