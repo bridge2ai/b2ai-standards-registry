@@ -76054,3 +76054,40 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:229
   url: https://www.biosemi.com/faq/file_format.htm
+- id: B2AI_STANDARD:1391
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: FIF (FIFF), the native file format of Neuromag, Elekta and MEGIN magnetoencephalography
+    systems
+  formal_specification: https://github.com/mne-tools/fiff-constants
+  is_open: false
+  name: FIF
+  publication:
+    ref_url: ''
+  purpose_detail: FIF (also FIFF) is the native binary file format of the Neuromag,
+    Elekta and MEGIN magnetoencephalography systems, and also of the Tristan Technologies
+    BabyMEG. A FIF file holds raw MEG and EEG recordings together with sensor information
+    and the digitized head points, and the same format is used for derived objects
+    such as forward solutions, covariance matrices and inverse operators. MNE-Python
+    and MNE-C use FIF as their native format, and BIDS accepts .fif files as raw MEG
+    data. No complete public specification from the vendor has been located; the mne-tools
+    fiff-constants repository records the tag and constant definitions in use, and
+    open readers exist in MNE, FieldTrip and Brainstorm.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1401
+  - B2AI_STANDARD:1403
+  - B2AI_STANDARD:1404
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:230
+  url: https://mne.tools/stable/generated/mne.io.read_raw_fif.html
