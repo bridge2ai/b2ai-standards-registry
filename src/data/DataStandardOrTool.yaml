@@ -79000,3 +79000,81 @@ data_standardortools_collection:
   url: https://tee-ar-ex.github.io/trx-spec/
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1426
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:22
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: ISMRM Raw Data format, a vendor-neutral HDF5-based format for raw MRI
+    k-space data, and its successor MRD
+  formal_specification: https://github.com/ismrmrd/ismrmrd
+  has_application:
+  - id: B2AI_APP:632
+    category: B2AI:Application
+    name: Deep learning reconstruction of accelerated MR cholangiopancreatography
+    description: This study trained supervised and self-supervised deep learning reconstructions
+      for MR cholangiopancreatography on retrospectively sixfold undersampled 3 T
+      data, in a study of 35 healthy volunteers scanned at 3 T and 0.55 T, and then
+      tested the models on prospectively accelerated scans and at 0.55 T. Raw scanner
+      data were converted to the ISMRMRD format with the ISMRMRD Python toolbox before
+      processing. Deep learning reconstructions gave higher PSNR and SSIM than parallel
+      imaging and compressed sensing and reduced average acquisition time from 599
+      s to 255 s at 3 T and from 542 s to 180 s at 0.55 T while preserving image quality.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1002/nbm.70002
+      ref_title: Deep Learning-Based Accelerated MR Cholangiopancreatography Without
+        Fully-Sampled Data
+      ref_authors:
+      - Kim J
+      - Nickel MD
+      - Knoll F
+      ref_publication_year: 2025
+      ref_journal: NMR in Biomedicine
+  is_open: true
+  name: ISMRMRD
+  purpose_detail: The ISMRM Raw Data format (ISMRMRD) is a vendor-neutral format for
+    raw magnetic resonance imaging data, proposed by a working group of the International
+    Society for Magnetic Resonance in Medicine. Data are usually stored in HDF5 files
+    that hold an XML header describing the experiment, encoding and acquisition system,
+    followed by k-space readouts, each with its own acquisition header, and optionally
+    reconstructed images and waveforms such as physiological signals. Vendor-to-ISMRMRD
+    converters and open source reconstruction frameworks such as Gadgetron read and
+    write it. ISMRMRD version 1.15.0 was released in January 2026 under a permissive
+    MIT-style licence. Its successor, MRD (version 2.2.1, March 2026, MIT licence),
+    redefines the data model with the Yardl schema language. Public raw k-space datasets
+    for training deep learning reconstruction methods, such as fastMRI Prostate, provide
+    their metadata in ISMRMRD form.
+  related_to:
+  - B2AI_STANDARD:98
+  - B2AI_STANDARD:339
+  requires_registration: false
+  url: https://ismrmrd.readthedocs.io/
+  publication:
+    ref_url: https://doi.org/10.1002/mrm.26089
+    ref_title: 'ISMRM Raw data format: A proposed standard for MRI raw datasets'
+    ref_authors:
+    - Inati SJ
+    - Naegele JD
+    - Zwart NR
+    - Roopchansingh V
+    - Lizak MJ
+    - Hansen DC
+    - Liu C
+    - Atkinson D
+    - Kellman P
+    - Kozerke S
+    - Xue H
+    - Campbell-Washburn AE
+    - Sørensen TS
+    - Hansen MS
+    ref_publication_year: 2017
+    ref_journal: Magnetic Resonance in Medicine
