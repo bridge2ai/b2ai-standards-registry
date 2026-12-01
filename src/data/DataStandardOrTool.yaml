@@ -80812,3 +80812,85 @@ data_standardortools_collection:
   - B2AI_STANDARD:1416
   requires_registration: false
   url: https://github.com/ANTsX/ANTs
+- id: B2AI_STANDARD:1451
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:59
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Python framework that provides uniform interfaces to neuroimaging software
+    and builds them into reproducible processing workflows
+  formal_specification: https://github.com/nipy/nipype
+  has_application:
+  - id: B2AI_APP:649
+    category: B2AI:Application
+    name: Automatic MRI quality classification with a Nipype-based workflow (MRIQC)
+    description: MRIQC extracts image quality metrics from T1-weighted MRI and uses
+      them to train a classifier that predicts whether a scan should be excluded.
+      The tool is implemented as a Nipype workflow that integrates sub-workflows relying
+      on FSL, ANTs, and AFNI. A random forest classifier was trained on 1,102 scans
+      from 17 ABIDE sites labelled by experts and reached an accuracy of 76% plus
+      or minus 13% on unseen sites in leave-one-site-out cross-validation. The same
+      accuracy, 76%, was obtained on a held-out dataset of 265 scans from 2 further
+      sites.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1371/journal.pone.0184661
+      ref_title: 'MRIQC: Advancing the automatic prediction of image quality in MRI
+        from unseen sites'
+      ref_authors:
+      - Esteban O
+      - Birman D
+      - Schaer M
+      - Koyejo OO
+      - Poldrack RA
+      - Gorgolewski KJ
+      ref_publication_year: 2017
+      ref_journal: PLOS ONE
+  is_open: true
+  name: Nipype
+  publication:
+    ref_url: https://doi.org/10.3389/fninf.2011.00013
+    ref_title: 'Nipype: A Flexible, Lightweight and Extensible Neuroimaging Data Processing
+      Framework in Python'
+    ref_authors:
+    - Gorgolewski K
+    - Burns CD
+    - Madison C
+    - Clark D
+    - Halchenko YO
+    - Waskom ML
+    - Ghosh SS
+    ref_publication_year: 2011
+    ref_journal: Frontiers in Neuroinformatics
+  purpose_detail: 'Nipype (Neuroimaging in Python: Pipelines and Interfaces) is an
+    open source Python framework for building neuroimaging data processing workflows.
+    It wraps programs from packages such as FSL, SPM, AFNI, FreeSurfer, ANTs, MRtrix3,
+    and Camino in uniform Python interfaces, so that steps from different packages
+    can be combined in one directed graph. Workflows record provenance, cache intermediate
+    results so reruns skip completed steps, and run serially, in parallel, or on cluster
+    schedulers through execution plugins. Nipype is developed by the NiPy community
+    and is released under the Apache 2.0 license; the latest release is 1.11.0, from
+    March 2026. Widely used pipelines such as fMRIPrep, MRIQC, and Clinica are built
+    on Nipype, including pipelines that produce the preprocessed images and features
+    used to train machine learning models.'
+  related_to:
+  - B2AI_STANDARD:1445
+  - B2AI_STANDARD:1446
+  - B2AI_STANDARD:1447
+  - B2AI_STANDARD:1448
+  - B2AI_STANDARD:1449
+  - B2AI_STANDARD:1450
+  - B2AI_STANDARD:1452
+  - B2AI_STANDARD:1453
+  - B2AI_STANDARD:1457
+  - B2AI_STANDARD:33
+  requires_registration: false
+  url: https://nipype.readthedocs.io/
