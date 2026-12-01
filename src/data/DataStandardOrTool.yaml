@@ -76729,3 +76729,81 @@ data_standardortools_collection:
   - B2AI_STANDARD:1394
   requires_registration: false
   url: https://mne.tools/
+- id: B2AI_STANDARD:1402
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Interactive MATLAB toolbox for EEG and other electrophysiological signal
+    processing
+  formal_specification: https://github.com/sccn/eeglab
+  has_application:
+  - id: B2AI_APP:601
+    category: B2AI:Application
+    name: ICLabel neural network classifier of EEG independent components
+    description: ICLabel is an artificial neural network classifier that assigns EEG
+      independent components (ICs) to seven categories, including brain, muscle, eye,
+      heart, line noise, and channel noise. Its training dataset contains features
+      for over 200,000 ICs from more than 6,000 EEG recordings, with crowdsourced
+      labels for over 6,000 ICs, and scalp topography features were computed with
+      EEGLAB functions. The classifier is distributed as an EEGLAB plug-in. It performed
+      better than or comparably to the best previously available IC classifier while
+      computing labels ten times faster.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.neuroimage.2019.05.026
+      ref_title: 'ICLabel: An automated electroencephalographic independent component
+        classifier, dataset, and website'
+      ref_authors:
+      - Pion-Tonachini L
+      - Kreutz-Delgado K
+      - Makeig S
+      ref_publication_year: 2019
+      ref_journal: NeuroImage
+  has_relevant_organization:
+  - B2AI_ORG:154
+  has_training_resource:
+  - B2AI_STANDARD:1079
+  is_open: true
+  name: EEGLAB
+  publication:
+    ref_url: https://doi.org/10.1016/j.jneumeth.2003.10.009
+    ref_title: 'EEGLAB: an open source toolbox for analysis of single-trial EEG dynamics
+      including independent component analysis'
+    ref_authors:
+    - Delorme A
+    - Makeig S
+    ref_publication_year: 2004
+    ref_journal: Journal of Neuroscience Methods
+  purpose_detail: EEGLAB is an interactive MATLAB toolbox for processing continuous
+    and event-related EEG, MEG, and other electrophysiological data. It provides a
+    graphical interface and scripting functions for importing data from many formats,
+    filtering, artifact rejection, independent component analysis (ICA), time-frequency
+    analysis, source localization, and group-level study designs, and it supports
+    a large library of plug-ins such as ICLabel and the Hierarchical Event Descriptors
+    (HED) tools. Its native .set/.fdt file pair is accepted as a raw data format by
+    the EEG and iEEG extensions of BIDS. EEGLAB is developed at the Swartz Center
+    for Computational Neuroscience (SCCN), University of California San Diego. The
+    core code is released under the BSD 2-Clause license, while plug-ins may use other
+    licenses. Version 2026.0.0 is the latest tagged release, and development is active.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:1367
+  - B2AI_STANDARD:1397
+  - B2AI_STANDARD:1398
+  - B2AI_STANDARD:1401
+  - B2AI_STANDARD:1403
+  - B2AI_STANDARD:1387
+  - B2AI_STANDARD:1394
+  - B2AI_STANDARD:1409
+  requires_registration: false
+  url: https://sccn.ucsd.edu/eeglab/
