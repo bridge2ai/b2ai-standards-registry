@@ -80722,3 +80722,93 @@ data_standardortools_collection:
   - B2AI_STANDARD:1451
   requires_registration: false
   url: https://www.mrtrix.org/
+- id: B2AI_STANDARD:1450
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Advanced Normalization Tools, a software library for medical image
+    registration, segmentation, and template building
+  formal_specification: https://github.com/ANTsX/ANTs
+  has_application:
+  - id: B2AI_APP:648
+    category: B2AI:Application
+    name: Deep learning cortical thickness pipeline trained on ANTs outputs (ANTsXNet)
+    description: The ANTsX ecosystem paper describes ANTsXNet, the deep learning libraries
+      ANTsPyNet and ANTsRNet built on Keras and TensorFlow, and a deep learning analog
+      of the ANTs cortical thickness pipeline. The established ANTs pipeline was used
+      to generate the training data for the deep learning variants, including brain
+      extraction and Deep Atropos tissue segmentation. In evaluations of age prediction
+      from regional cortical thickness, the ANTsXNet pipeline outperformed the classical
+      ANTs pipeline in all datasets except IXI, including the multi-site SRPB dataset
+      of over 1,600 participants. Longitudinal performance was evaluated on more than
+      2,500 ADNI-1 images.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41598-021-87564-6
+      ref_title: The ANTsX ecosystem for quantitative biological and medical imaging
+      ref_authors:
+      - Tustison NJ
+      - Cook PA
+      - Holbrook AJ
+      - Johnson HJ
+      - Muschelli J
+      - Devenyi GA
+      - Duda JT
+      - Das SR
+      - Cullen NC
+      - Gillen DL
+      - Yassa MA
+      - Stone JR
+      - Gee JC
+      - Avants BB
+      ref_publication_year: 2021
+      ref_journal: Scientific Reports
+  has_relevant_organization:
+  - B2AI_ORG:200
+  is_open: true
+  name: ANTs
+  publication:
+    ref_url: https://doi.org/10.1016/j.neuroimage.2010.09.025
+    ref_title: A reproducible evaluation of ANTs similarity metric performance in
+      brain image registration
+    ref_authors:
+    - Avants BB
+    - Tustison NJ
+    - Song G
+    - Cook PA
+    - Klein A
+    - Gee JC
+    ref_publication_year: 2011
+    ref_journal: NeuroImage
+  purpose_detail: ANTs (Advanced Normalization Tools) is a C++ software library and
+    set of command-line programs, built on the Insight Toolkit (ITK), for image registration,
+    segmentation, and template construction, mainly applied to brain MRI. It implements
+    Symmetric Normalization (SyN) diffeomorphic registration, which performed among
+    the best methods in independent brain registration evaluations, along with N4
+    bias field correction, Atropos segmentation, joint label fusion, multivariate
+    template building, and a cortical thickness pipeline. ANTs originated at the University
+    of Pennsylvania and is maintained by the ANTsX developers, who also provide the
+    ANTsPy and ANTsR interfaces and the ANTsXNet deep learning libraries. It is released
+    under the Apache 2.0 license; the latest release is v2.6.5, from January 2026.
+    ANTs registration and preprocessing steps are common in machine learning pipelines,
+    and ANTs outputs have served as training data for deep learning models.
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1434
+  - B2AI_STANDARD:1433
+  - B2AI_STANDARD:1451
+  - B2AI_STANDARD:1452
+  - B2AI_STANDARD:1457
+  - B2AI_STANDARD:1459
+  - B2AI_STANDARD:1416
+  requires_registration: false
+  url: https://github.com/ANTsX/ANTs
