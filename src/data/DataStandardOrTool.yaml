@@ -75779,3 +75779,42 @@ data_standardortools_collection:
   - B2AI_STANDARD:1377
   requires_registration: false
   url: https://healthmeasures.net/neuro-qol/
+- id: B2AI_STANDARD:1387
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: BrainVision Core Data Format, a three-file EEG recording format from
+    Brain Products
+  formal_specification: https://www.brainproducts.com/download/specification-of-brainvision-core-data-format-1-0/
+  is_open: true
+  name: BrainVision
+  publication:
+    ref_url: ''
+  purpose_detail: 'The BrainVision Core Data Format (BVCDF) is the native recording
+    format of the BrainVision Recorder software from Brain Products GmbH. Each EEG
+    recording is stored as three files sharing one base name: a text header (.vhdr)
+    with recording parameters and channel metadata, a text marker file (.vmrk) listing
+    the events collected during recording, and a binary data file (.eeg) holding the
+    EEG and any auxiliary signals. The current version is BVCDF 1.0. Brain Products
+    publishes the specification free of charge under a BVCDF License Agreement and
+    reserves all rights to the format, so only the company can change it. BIDS adopted
+    the format, with the company''s permission, as one of the accepted raw data formats
+    for EEG-BIDS and iEEG-BIDS. Readers and writers exist in EEGLAB, FieldTrip, MNE-Python,
+    Brainstorm, SPM and the pybv library.'
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:1399
+  - B2AI_STANDARD:1401
+  - B2AI_STANDARD:1402
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:227
+  url: https://www.brainproducts.com/support-resources/brainvision-core-data-format-1-0/
