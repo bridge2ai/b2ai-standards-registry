@@ -81554,3 +81554,72 @@ data_standardortools_collection:
   - B2AI_STANDARD:788
   requires_registration: false
   url: https://www.clinica.run/
+- id: B2AI_STANDARD:1458
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Heuristic-based DICOM converter that organizes neuroimaging data into
+    BIDS and other layouts
+  formal_specification: https://github.com/nipy/heudiconv
+  is_open: true
+  name: HeuDiConv
+  publication:
+    ref_url: https://doi.org/10.21105/joss.05839
+    ref_title: HeuDiConv — flexible DICOM conversion into structured directory layouts
+    ref_authors:
+    - Halchenko YO
+    - Goncalves M
+    - Ghosh S
+    - Velasco P
+    - Visconti di Oleggio Castello M
+    - Salo T
+    - Wodder JT
+    - Hanke M
+    - Sadil P
+    - Gorgolewski KJ
+    - Ioanas HI
+    - Rorden C
+    - Hendrickson TJ
+    - Dayan M
+    - Houlihan SD
+    - Kent J
+    - Strauss T
+    - Lee J
+    - To I
+    - Markiewicz CJ
+    - Lukas D
+    - Butler ER
+    - Thompson T
+    - Termenon M
+    - Smith DV
+    - Macdonald A
+    - Kennedy DN
+    ref_publication_year: 2024
+    ref_journal: Journal of Open Source Software
+  purpose_detail: HeuDiConv (Heuristic DICOM Converter) is an open source Python tool
+    that converts collections of DICOM files into NIfTI images arranged in a structured
+    directory layout, most often the Brain Imaging Data Structure (BIDS). It groups
+    DICOM series and reads their metadata with pydicom, applies a user-written heuristic
+    file that maps series to output names, and calls dcm2niix for the image conversion.
+    It can also anonymize identifiers, track provenance and store results in DataLad
+    datasets. Ready-made heuristics include ReproIn, a scanner-side naming convention
+    that lets data be converted to BIDS without a custom heuristic. HeuDiConv is developed
+    by an open community of contributors, led by Yaroslav Halchenko and connected
+    to the ReproNim project, and is released under the Apache 2.0 license. Version
+    1.6.0 was released in November 2026.
+  related_to:
+  - B2AI_STANDARD:98
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1455
+  - B2AI_STANDARD:883
+  requires_registration: false
+  url: https://heudiconv.readthedocs.io/
