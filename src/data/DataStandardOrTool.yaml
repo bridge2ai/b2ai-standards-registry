@@ -74570,3 +74570,93 @@ data_standardortools_collection:
     - Kodamullil AT
     ref_publication_year: 2023
     ref_journal: Bioinformatics Advances
+- id: B2AI_STANDARD:1375
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:7
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:49
+  - B2AI_TOPIC:53
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Epilepsy and Seizure Ontology, an epilepsy domain ontology for clinical
+    research and decision support
+  is_open: true
+  name: EpSO
+  purpose_detail: The Epilepsy and Seizure Ontology (EpSO) is an OWL ontology developed
+    at Case Western Reserve University for epilepsy informatics. It models seizure
+    types, epilepsy syndromes, etiology, EEG and other electrophysiology findings,
+    medications, neuropathology, and anatomical location, with mappings to the ILAE
+    seizure classification. EpSO was first built for the Multi-modality Epilepsy Data
+    Capture and Integration System (MEDCIS), which used it for structured data entry
+    and cohort queries across epilepsy centers, and for natural language processing
+    of discharge summaries. Version 3.0, distributed through BioPortal, extended it
+    with terms for preclinical models, genetics, and drug efficacy in Dravet syndrome.
+    The Biomedical and Health Informatics group at Case Western maintains the ontology
+    and has used it to guide large language model extraction from the epilepsy literature.
+  related_to:
+  - B2AI_STANDARD:1370
+  - B2AI_STANDARD:1374
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:219
+  url: https://bmhinformatics.case.edu/EpilepsyOntology
+  publication:
+    ref_url: https://doi.org/10.1136/amiajnl-2013-001696
+    ref_title: 'Epilepsy and seizure ontology: towards an epilepsy informatics infrastructure
+      for clinical research and patient care'
+    ref_authors:
+    - Sahoo SS
+    - Lhatoo SD
+    - Gupta DK
+    - Cui L
+    - Zhao M
+    - Jayapandian C
+    - Bozorgi A
+    - Zhang GQ
+    ref_publication_year: 2014
+    ref_journal: Journal of the American Medical Informatics Association
+  has_application:
+  - id: B2AI_APP:574
+    category: B2AI:Application
+    name: Ontology-augmented in-context learning with an LLM for Dravet syndrome drug
+      efficacy extraction
+    description: This study used the Dravet syndrome extension of EpSO (version 3.0)
+      to augment prompts for the Gemini 1.0 Pro large language model in a phased in-context
+      learning approach to extracting antiseizure medication efficacy from the literature.
+      Against a benchmark describing the efficacy of 17 antiseizure medications in
+      preclinical models and Dravet syndrome patients, the ontology-augmented prompt
+      reproduced the benchmark with 100% accuracy using only two in-context examples.
+      The approach was then applied to 4,935 full-text Dravet syndrome articles and
+      extended to seven newer drugs to find gaps in current knowledge.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.ijmedinf.2025.105942
+      ref_title: 'Ontology accelerates few-shot learning capability of large language
+        model: A study in extraction of drug efficacy in a rare pediatric epilepsy'
+      ref_authors:
+      - Golnari P
+      - Prantzalos K
+      - Hood V
+      - Meskis MA
+      - Isom LL
+      - Wilcox K
+      - Parent JM
+      - Lal D
+      - Lhatoo SD
+      - Goodkin HP
+      - Wirrell EC
+      - Knupp KG
+      - Patel M
+      - Loeb JA
+      - Sullivan JE
+      - Harte-Hargrove L
+      - Fureman BE
+      - Buchhalter J
+      - Sahoo SS
+      ref_publication_year: 2025
+      ref_journal: International Journal of Medical Informatics
