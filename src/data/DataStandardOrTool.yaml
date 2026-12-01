@@ -80894,3 +80894,216 @@ data_standardortools_collection:
   - B2AI_STANDARD:33
   requires_registration: false
   url: https://nipype.readthedocs.io/
+- id: B2AI_STANDARD:1452
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:59
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Robust, standardized preprocessing pipeline for functional MRI that
+    runs on BIDS datasets
+  formal_specification: https://github.com/nipreps/fmriprep
+  has_application:
+  - id: B2AI_APP:650
+    category: B2AI:Application
+    name: Resting-state connectivity classification of obsessive-compulsive disorder
+      in the ENIGMA-OCD consortium
+    description: The ENIGMA-OCD consortium pooled resting-state fMRI from 1024 patients
+      with obsessive-compulsive disorder and 1028 healthy controls across 28 independent
+      samples. All images were preprocessed with HALFpipe, a harmonized pipeline built
+      on fMRIPrep, so that functional connectivity was computed in the same way at
+      every site. Machine learning classifiers trained on whole-brain connectivity
+      separated patients from controls only modestly, with AUC between 0.567 and 0.673,
+      and better for medicated (0.702) than unmedicated (0.608) patients. The authors
+      concluded that resting-state connectivity is not yet an accurate individual-level
+      biomarker for the disorder.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41380-023-02077-0
+      ref_title: 'The functional connectome in obsessive-compulsive disorder: resting-state
+        mega-analysis and machine learning classification for the ENIGMA-OCD consortium'
+      ref_authors:
+      - Bruin WB
+      - Abe Y
+      - Alonso P
+      - Anticevic A
+      - Backhausen LL
+      - Balachander S
+      - Bargallo N
+      - Batistuzzo MC
+      - Benedetti F
+      - Bertolin Triquell S
+      - Brem S
+      - Calesella F
+      - Couto B
+      - Denys DAJP
+      - Echevarria MAN
+      - Eng GK
+      - Ferreira S
+      - Feusner JD
+      - Grazioplene RG
+      - Gruner P
+      - Guo JY
+      - Hagen K
+      - Hansen B
+      - Hirano Y
+      - Hoexter MQ
+      - Jahanshad N
+      - Jaspers-Fayer F
+      - Kasprzak S
+      - Kim M
+      - Koch K
+      - Bin Kwak Y
+      - Kwon JS
+      - Lazaro L
+      - Li CSR
+      - Lochner C
+      - Marsh R
+      - Martínez-Zalacaín I
+      - Menchon JM
+      - Moreira PS
+      - Morgado P
+      - Nakagawa A
+      - Nakao T
+      - Narayanaswamy JC
+      - Nurmi EL
+      - Zorrilla JCP
+      - Piacentini J
+      - Picó-Pérez M
+      - Piras F
+      - Piras F
+      - Pittenger C
+      - Reddy JYC
+      - Rodriguez-Manrique D
+      - Sakai Y
+      - Shimizu E
+      - Shivakumar V
+      - Simpson BH
+      - Soriano-Mas C
+      - Sousa N
+      - Spalletta G
+      - Stern ER
+      - Evelyn Stewart S
+      - Szeszko PR
+      - Tang J
+      - Thomopoulos SI
+      - Thorsen AL
+      - Yoshida T
+      - Tomiyama H
+      - Vai B
+      - Veer IM
+      - Venkatasubramanian G
+      - Vetter NC
+      - Vriend C
+      - Walitza S
+      - Waller L
+      - Wang Z
+      - Watanabe A
+      - Wolff N
+      - Yun JY
+      - Zhao Q
+      - van Leeuwen WA
+      - van Marle HJF
+      - van de Mortel LA
+      - van der Straten A
+      - van der Werf YD
+      - ENIGMA-OCD Working Group
+      - Arai H
+      - Bollettini I
+      - Escalona RC
+      - Coelho A
+      - Colombo F
+      - Darwich L
+      - Fontaine M
+      - Ikuta T
+      - Ipser JC
+      - Juaneda-Seguí A
+      - Kitagawa H
+      - Kvale G
+      - Machado-Sousa M
+      - Morer A
+      - Nakamae T
+      - Narumoto J
+      - O’Neill J
+      - Okawa S
+      - Real E
+      - Roessner V
+      - Sato JR
+      - Segalàs C
+      - Shavitt RG
+      - Veltman DJ
+      - Yamada K
+      - van Leeuwen WA
+      - van Marle HJF
+      - van de Mortel LA
+      - van der Straten A
+      - van der Werf YD
+      - van den Heuvel OA
+      - van Wingen GA
+      - Thompson PM
+      - Stein DJ
+      - van den Heuvel OA
+      - van Wingen GA
+      ref_publication_year: 2023
+      ref_journal: Molecular Psychiatry
+  has_relevant_organization:
+  - B2AI_ORG:186
+  is_open: true
+  name: fMRIPrep
+  publication:
+    ref_url: https://doi.org/10.1038/s41592-018-0235-4
+    ref_title: 'fMRIPrep: a robust preprocessing pipeline for functional MRI'
+    ref_authors:
+    - Esteban O
+    - Markiewicz CJ
+    - Blair RW
+    - Moodie CA
+    - Isik AI
+    - Erramuzpe A
+    - Kent JD
+    - Goncalves M
+    - DuPre E
+    - Snyder M
+    - Oya H
+    - Ghosh SS
+    - Wright J
+    - Durnez J
+    - Poldrack RA
+    - Gorgolewski KJ
+    ref_publication_year: 2018
+    ref_journal: Nature Methods
+  purpose_detail: 'fMRIPrep is an open source pipeline that preprocesses blood-oxygen-level-dependent
+    functional MRI together with the matching anatomical scans. It takes a dataset
+    organized in the Brain Imaging Data Structure (BIDS) and runs a fixed sequence
+    of steps assembled from established tools (ANTs, FreeSurfer, FSL and AFNI) through
+    Nipype: brain extraction, tissue segmentation, spatial normalization to standard
+    templates from TemplateFlow, head-motion and susceptibility distortion correction,
+    and coregistration. It writes BIDS-Derivatives outputs, confound time series and
+    a visual report for each participant. fMRIPrep began in the Poldrack lab at Stanford
+    University and is now maintained by the NiPreps community under the Apache 2.0
+    license. It is distributed as a Docker or Apptainer container and as a Python
+    package; version 25.2.7 was released in October 2026. Many large consortia use
+    fMRIPrep to prepare data for analysis and machine learning.'
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1453
+  - B2AI_STANDARD:1451
+  - B2AI_STANDARD:1434
+  - B2AI_STANDARD:1445
+  - B2AI_STANDARD:1446
+  - B2AI_STANDARD:1448
+  - B2AI_STANDARD:1450
+  - B2AI_STANDARD:1414
+  - B2AI_STANDARD:1433
+  - B2AI_STANDARD:1456
+  - B2AI_STANDARD:1459
+  requires_registration: false
+  url: https://fmriprep.org/
