@@ -79293,3 +79293,41 @@ data_standardortools_collection:
   url: https://bids-standard.github.io/stats-models/
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1432
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:78
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Reference validator for checking dataset compliance with the BIDS specification
+  formal_specification: https://github.com/bids-standard/bids-validator
+  is_open: true
+  name: BIDS Validator
+  purpose_detail: The BIDS Validator is the reference tool for checking whether a
+    dataset complies with the Brain Imaging Data Structure (BIDS) specification. It
+    checks file and directory names, required and recommended files and metadata fields,
+    and consistency between data files and their JSON and TSV sidecars, and reports
+    errors and warnings with issue codes. Version 2.0 (November 2024) was rewritten
+    to interpret the machine-readable BIDS schema, so the rules it applies follow
+    the specification version. It runs in a web browser without sending data to a
+    server, as a command-line program on the Deno runtime (also published on PyPI
+    as bids-validator-deno), and as a JavaScript/TypeScript library. The validator
+    is maintained by the BIDS community under the MIT licence; version 3.0.2 was released
+    in September 2026. Data archives such as OpenNeuro validate submitted datasets
+    with it.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1414
+  - B2AI_STANDARD:1431
+  requires_registration: false
+  url: https://bids-validator.readthedocs.io/
+  publication:
+    ref_url: ''
