@@ -75502,3 +75502,100 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:225
   url: https://www.parinc.com/products/MMSE
+- id: B2AI_STANDARD:1384
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - diagnosticinstrument
+  - standards_process_maturity_final
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  - B2AI_TOPIC:80
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Clinical Dementia Rating, a semi-structured instrument for staging
+    dementia severity
+  has_application:
+  - id: B2AI_APP:587
+    category: B2AI:Application
+    name: Machine learning prediction of CDR-defined cognitive status from blood RNA
+    description: 'Miller and Kauwe divided 741 ADNI participants with blood microarray
+      data into three groups by their most recent CDR assessment: cognitively normal
+      (CDR 0), mild cognitive impairment (CDR 0.5) and probable Alzheimer''s disease
+      (CDR 1.0 or above). They trained machine learning classifiers to predict these
+      CDR-defined groups from blood RNA levels alone. Combining individually non-significant
+      probes, the classifiers averaged 87.87% accuracy, compared with a 55.46% baseline.
+      The best model had a precision of 0.902, a recall of 0.895 and an ROC AUC of
+      0.904.'
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3390/genes11060706
+      ref_title: Predicting Clinical Dementia Rating Using Blood RNA Levels
+      ref_authors:
+      - Miller JB
+      - Kauwe JSK
+      ref_publication_year: 2020
+      ref_journal: Genes
+  - id: B2AI_APP:588
+    category: B2AI:Application
+    name: Machine learning estimation of CDR-SB change from MMSE and FAQ scores
+    description: Sato and colleagues built machine learning models to predict annualized
+      change in CDR Sum of Boxes (CDR-SB), a common primary outcome in Alzheimer's
+      disease drug trials, from the simpler MMSE and Functional Activities Questionnaire.
+      They used baseline data from 944 ADNI and 171 J-ADNI amyloid-positive participants.
+      For mild cognitive impairment over periods of 18 months or longer, the models
+      met the required prediction error (mean absolute error below 1.0). Predictions
+      of annualized CDR-SB progression above 0.5, 1.0 or 1.5 had a Matthews correlation
+      coefficient above 0.5, and the results were largely replicated in J-ADNI.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3233/jad-231426
+      ref_title: 'Simplifying Alzheimer''s Disease Monitoring: A Novel Machine-Learning
+        Approach to Estimate the Clinical Dementia Rating Sum of Box Changes Using
+        the Mini-Mental State Examination and Functional Activities Questionnaire'
+      ref_authors:
+      - Sato K
+      - Niimi Y
+      - Ihara R
+      - Suzuki K
+      - Iwata A
+      - Iwatsubo T
+      - the Alzheimer's Disease Neuroimaging Initiative
+      - the Japanese Alzheimer's Disease Neuroimaging Initiative
+      ref_publication_year: 2024
+      ref_journal: Journal of Alzheimer's Disease
+  is_open: false
+  name: CDR
+  publication:
+    ref_url: https://doi.org/10.1212/wnl.43.11.2412-a
+    ref_title: 'The Clinical Dementia Rating (CDR): current version and scoring rules'
+    ref_authors:
+    - Morris JC
+    ref_publication_year: 1993
+    ref_journal: Neurology
+  purpose_detail: 'The Clinical Dementia Rating (CDR) is a dementia staging instrument
+    that rates cognitive and functional performance in six domains: memory, orientation,
+    judgment and problem solving, community affairs, home and hobbies, and personal
+    care. Ratings come from a semi-structured interview with the patient and a reliable
+    informant. Each domain is rated on a 5-point scale (0, 0.5, 1, 2, 3); the domain
+    ratings give a global CDR score and a Sum of Boxes (CDR-SB, 0-18) score. The current
+    version and scoring rules were published by John Morris in 1993. The CDR is part
+    of the NACC Uniform Data Set and ADNI, and the CDR-SB is a common primary outcome
+    in Alzheimer''s disease trials. The Knight Alzheimer Disease Research Center at
+    Washington University in St. Louis holds the US copyright. It requires a licence
+    for any research or clinical use, whether for-profit or non-profit, and offers
+    rater training and reliability certification.'
+  related_to:
+  - B2AI_STANDARD:1119
+  - B2AI_STANDARD:1378
+  - B2AI_STANDARD:1383
+  - B2AI_STANDARD:1385
+  - B2AI_STANDARD:1413
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:224
+  url: https://knightadrc.wustl.edu/professionals-clinicians/cdr-dementia-staging-instrument/
