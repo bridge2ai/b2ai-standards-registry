@@ -78805,3 +78805,86 @@ data_standardortools_collection:
   url: https://www.nitrc.org/projects/gifti/
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1423
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:65
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Connectivity Informatics Technology Initiative format version 2, for
+    grayordinate-based brain imaging and connectivity data
+  formal_specification: https://www.nitrc.org/projects/cifti/
+  has_application:
+  - id: B2AI_APP:630
+    category: B2AI:Application
+    name: Grayordinate-wise prediction of task activation maps from resting-state
+      fMRI (GEMReg)
+    description: GEMReg predicts individual task fMRI activation maps from resting-state
+      fMRI by treating the prediction as time series regression at each grayordinate.
+      After preprocessing and denoising, the functional data were represented in CIFTI
+      format as grayordinate time series combining cortical surface vertices and subcortical
+      voxels, and 59,412 individual models (one per grayordinate) were trained with
+      multiple univariate time series regressors. The framework selects the best feature
+      and regressor combination for each grayordinate and combines these temporal
+      features with functional connectivity features. The authors report that the
+      spatio-temporal GEMReg outperformed existing methods on standard evaluation
+      metrics.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fnins.2025.1716271
+      ref_title: 'GEMReg: a spatio-temporal grayordinate ensemble modelling framework
+        for predicting task activation maps from resting-state fMRI'
+      ref_authors:
+      - Pasumarthi S
+      - Bathula S
+      - Tiwari N
+      - Padole H
+      ref_publication_year: 2025
+      ref_journal: Frontiers in Neuroscience
+  is_open: true
+  name: CIFTI-2
+  purpose_detail: 'CIFTI-2 (Connectivity Informatics Technology Initiative, version
+    2) is a file format for brain imaging data in grayordinate space, which combines
+    cortical surface vertices and subcortical gray-matter voxels in one matrix. A
+    CIFTI-2 file is a NIfTI-2 file with an XML header extension that describes what
+    each matrix dimension indexes: brain models, parcels, scalar maps, labels or time
+    points. Common file types include dense time series (.dtseries.nii), dense scalar
+    maps (.dscalar.nii), dense connectomes (.dconn.nii) and parcellated data (.ptseries.nii,
+    .pconn.nii). The format was developed by the Human Connectome Project with other
+    groups, and the CIFTI-2 specification documents are distributed through the CIFTI
+    project forum on NITRC, where the final CIFTI-2 file formats had been posted by
+    March 2014. CIFTI-2 is the native format of HCP-style preprocessed data and is
+    read and written by Connectome Workbench (wb_command), CiftiLib, cifti-matlab,
+    NiBabel and the ciftiTools R package.'
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1420
+  - B2AI_STANDARD:1422
+  - B2AI_STANDARD:1454
+  - B2AI_STANDARD:1416
+  requires_registration: false
+  url: https://www.nitrc.org/projects/cifti/
+  publication:
+    ref_url: https://doi.org/10.1016/j.neuroimage.2013.04.127
+    ref_title: The minimal preprocessing pipelines for the Human Connectome Project
+    ref_authors:
+    - Glasser MF
+    - Sotiropoulos SN
+    - Wilson JA
+    - Coalson TS
+    - Fischl B
+    - Andersson JL
+    - Xu J
+    - Jbabdi S
+    - Webster M
+    - Polimeni JR
+    - Van Essen DC
+    - Jenkinson M
+    ref_publication_year: 2013
+    ref_journal: NeuroImage
