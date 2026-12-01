@@ -28478,6 +28478,8 @@ data_standardortools_collection:
   - B2AI_STANDARD:512
   - B2AI_STANDARD:543
   - B2AI_STANDARD:432
+  - B2AI_STANDARD:471
+  - B2AI_STANDARD:1362
   requires_registration: false
   url: http://basic-formal-ontology.org/
 - id: B2AI_STANDARD:409
@@ -29825,6 +29827,9 @@ data_standardortools_collection:
     ref_journal: Sci Data
   purpose_detail: Ontologically represent and standardize various aspects of coronavirus
     infectious.
+  related_to:
+  - B2AI_STANDARD:471
+  - B2AI_STANDARD:1362
   requires_registration: false
   url: https://github.com/cido-ontology/cido
 - id: B2AI_STANDARD:432
@@ -32576,17 +32581,75 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Infectious Disease Ontology
   formal_specification: https://github.com/infectious-disease-ontology/infectious-disease-ontology
+  has_application:
+  - id: B2AI_APP:557
+    category: B2AI:Application
+    name: Epidemiological knowledge graph built from LLM extraction of WHO Disease
+      Outbreak News
+    description: This work used an ensemble of three open large language models (Mistral-7B-OpenOrca,
+      Zephyr-7B-Beta, and Meta-Llama-3-70B-Instruct), combined by majority voting,
+      to extract outbreak disease names, countries, dates, case counts, and deaths
+      from the World Health Organization's Disease Outbreak News reports. The extracted
+      information was loaded into an epidemiological knowledge graph, eKG. The eKG
+      schema reuses IDO classes and relations with explicit subclass alignments; for
+      example, each outbreak report is an instance of the IDO surveillance process
+      class and each outbreak is linked to an IDO infectious disease. IDO structures
+      the output of the language models rather than serving as model input.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41597-025-05276-2
+      ref_title: An epidemiological knowledge graph extracted from the World Health
+        Organization's Disease Outbreak News
+      ref_authors:
+      - Consoli S
+      - Coletti P
+      - Markov PV
+      - Orfei L
+      - Biazzo I
+      - Schuh L
+      - Stefanovitch N
+      - Bertolini L
+      - Ceresa M
+      - Stilianakis NI
+      ref_publication_year: 2025
+      ref_journal: Scientific Data
+  has_relevant_organization:
+  - B2AI_ORG:209
   is_open: true
   name: IDO
-  purpose_detail: A set of interoperable ontologies that will together provide coverage
-    of the infectious disease domain. IDO core is the upper-level ontology...
+  purpose_detail: The Infectious Disease Ontology (IDO) is a suite of interoperable
+    ontologies intended to cover the infectious disease domain. At its center is IDO
+    Core, a disease- and pathogen-neutral ontology of entities relevant to infectious
+    diseases generally. Its coverage spans biological scales from gene to population,
+    biological, clinical, and epidemiological perspectives, and the stages of the
+    chain of infection (host, reservoir, vector, pathogen). Extension ontologies cover
+    specific pathogens and diseases; they include the Virus Infectious Disease Ontology
+    (VIDO), the Coronavirus Infectious Disease Ontology (CIDO), IDO-COVID-19, and
+    earlier extensions for malaria, brucellosis, meningitis, and influenza. IDO is
+    built on Basic Formal Ontology and follows OBO Foundry principles. Work prompted
+    by COVID-19 added the class acellular structure so that viruses could be represented.
+    IDO is maintained by Lindsay Cowell at UT Southwestern with Barry Smith and colleagues
+    at the University at Buffalo, under the CC BY 3.0 license. The OBO Foundry release
+    is dated 2017-11-03. A later development version is kept in the infectious-disease-ontology-extensions
+    GitHub organization.
   related_to:
   - B2AI_STANDARD:455
   - B2AI_STANDARD:512
+  - B2AI_STANDARD:408
+  - B2AI_STANDARD:431
+  - B2AI_STANDARD:1362
   requires_registration: false
   url: https://github.com/infectious-disease-ontology/infectious-disease-ontology
   publication:
-    ref_url: ''
+    ref_url: https://doi.org/10.1186/s13326-021-00245-1
+    ref_title: The Infectious Disease Ontology in the age of COVID-19
+    ref_authors:
+    - Babcock S
+    - Beverley J
+    - Cowell LG
+    - Smith B
+    ref_publication_year: 2021
+    ref_journal: Journal of Biomedical Semantics
 - id: B2AI_STANDARD:472
   category: B2AI_STANDARD:OntologyOrVocabulary
   collection:
@@ -72868,3 +72931,54 @@ data_standardortools_collection:
   url: https://hapifhir.io/
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1362
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  concerns_data_topic:
+  - B2AI_TOPIC:7
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:69
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Virus Infectious Disease Ontology, an extension of the Infectious Disease
+    Ontology for viral diseases
+  formal_specification: https://github.com/infectious-disease-ontology-extensions/VIDO
+  has_relevant_organization:
+  - B2AI_ORG:209
+  is_open: true
+  name: VIDO
+  purpose_detail: The Virus Infectious Disease Ontology (VIDO) is an extension of
+    the Infectious Disease Ontology (IDO) Core that serves as a reference ontology
+    for viruses and viral infectious diseases. It covers the epidemiology, classification,
+    pathogenesis, and treatment terms used by virologists, including viruses, prions,
+    satellites, and viroids. VIDO follows OBO Foundry guidelines and uses Basic Formal
+    Ontology as its starting point. It sits between IDO Core and ontologies for specific
+    viral diseases, such as the Coronavirus Infectious Disease Ontology (CIDO), which
+    build on it. VIDO was developed during the COVID-19 pandemic by John Beverley,
+    Shane Babcock, Lindsay Cowell, Yongqun He, Barry Smith, and colleagues, largely
+    at the University at Buffalo's National Center for Ontological Research. It is
+    released under the CC BY 4.0 license and is built with the ROBOT ontology tool.
+    Version 1.1.2 was released in April 2025.
+  related_to:
+  - B2AI_STANDARD:471
+  - B2AI_STANDARD:431
+  - B2AI_STANDARD:408
+  requires_registration: false
+  url: https://github.com/infectious-disease-ontology-extensions/VIDO
+  publication:
+    ref_url: https://doi.org/10.1371/journal.pone.0285093
+    ref_title: 'Coordinating virus research: The Virus Infectious Disease Ontology'
+    ref_authors:
+    - Beverley J
+    - Babcock S
+    - Carvalho G
+    - Cowell LG
+    - Duesing S
+    - He Y
+    - Hurley R
+    - Merrell E
+    - Scheuermann RH
+    - Smith B
+    ref_publication_year: 2024
+    ref_journal: PLOS ONE
