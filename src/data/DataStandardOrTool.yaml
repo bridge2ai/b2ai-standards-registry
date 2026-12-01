@@ -77089,3 +77089,94 @@ data_standardortools_collection:
   - B2AI_STANDARD:105
   requires_registration: false
   url: https://braindecode.org/
+- id: B2AI_STANDARD:1406
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Open benchmark framework and dataset collection for brain-computer
+    interface algorithms
+  formal_specification: https://github.com/NeuroTechX/moabb
+  has_application:
+  - id: B2AI_APP:606
+    category: B2AI:Application
+    name: Lightweight interpretable neural network for EEG biomarker exploration
+    description: GREEN (Gabor Riemann EEGNet) is a lightweight neural network that
+      combines learnable wavelet transforms and Riemannian geometry to process raw
+      EEG. It was benchmarked on six prediction tasks across four datasets with over
+      5,000 participants, where it outperformed non-deep state-of-the-art models and
+      performed favorably against large deep learning models with orders of magnitude
+      fewer parameters. To test its use for brain-computer interfaces, the authors
+      reproduced the MOABB BNCI2014_001 motor imagery benchmark, and GREEN ranked
+      highly across within-session, cross-session, and cross-subject evaluations.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.patter.2025.101182
+      ref_title: 'GREEN: A lightweight architecture using learnable wavelets and Riemannian
+        geometry for biomarker exploration with EEG signals'
+      ref_authors:
+      - Paillard J
+      - Hipp JF
+      - Engemann DA
+      ref_publication_year: 2025
+      ref_journal: Patterns
+  - id: B2AI_APP:607
+    category: B2AI:Application
+    name: Cross-dataset generalization of deep learning motor imagery decoders
+    description: This study evaluated deep learning models for motor imagery EEG decoding
+      across eight datasets and found that variability between datasets reduced the
+      models' ability to generalize. Six of the datasets, including BNCI2014001 and
+      BNCI2014004, were downloaded with the MOABB package. The authors proposed an
+      online pre-alignment strategy that aligns the EEG distributions of different
+      subjects before training and inference, which significantly improved generalization
+      across datasets without additional calibration data.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fnhum.2020.00103
+      ref_title: Cross-Dataset Variability Problem in EEG Decoding With Deep Learning
+      ref_authors:
+      - Xu L
+      - Xu M
+      - Ke Y
+      - An X
+      - Liu S
+      - Ming D
+      ref_publication_year: 2020
+      ref_journal: Frontiers in Human Neuroscience
+  has_relevant_organization:
+  - B2AI_ORG:239
+  is_open: true
+  name: MOABB
+  publication:
+    ref_url: https://doi.org/10.1088/1741-2552/aadea0
+    ref_title: 'MOABB: trustworthy algorithm benchmarking for BCIs'
+    ref_authors:
+    - Jayaram V
+    - Barachant A
+    ref_publication_year: 2018
+    ref_journal: Journal of Neural Engineering
+  purpose_detail: The Mother of All BCI Benchmarks (MOABB) is an open source Python
+    framework for reproducible benchmarking of brain-computer interface (BCI) decoding
+    algorithms. It provides programmatic download of dozens of public EEG BCI datasets,
+    including motor imagery, event-related potential (P300), steady-state visual evoked
+    potential (SSVEP), and code-modulated visual evoked potential paradigms, standard
+    paradigm definitions for epoching and preprocessing, and evaluation procedures
+    for within-session, cross-session, and cross-subject testing, along with statistical
+    tools to compare pipelines across datasets. Pipelines can use scikit-learn, pyRiemann,
+    or deep learning models such as those in Braindecode. MOABB is maintained by the
+    NeuroTechX community and is released under the BSD 3-Clause license; version 1.7.2
+    was released in September 2026, and development is active.
+  related_to:
+  - B2AI_STANDARD:1401
+  - B2AI_STANDARD:1405
+  requires_registration: false
+  url: https://moabb.neurotechx.com/
