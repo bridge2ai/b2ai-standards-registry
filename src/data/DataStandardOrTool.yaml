@@ -77633,3 +77633,118 @@ data_standardortools_collection:
   - B2AI_ORG:247
   - B2AI_ORG:248
   url: https://fitbir.nih.gov/
+- id: B2AI_STANDARD:1412
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:10
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:36
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: PhysioNet, a repository of physiological signal, clinical, and other
+    biomedical research data and software
+  formal_specification: https://github.com/MIT-LCP/physionet-build
+  has_application:
+  - id: B2AI_APP:615
+    category: B2AI:Application
+    name: Transformer models for motor imagery EEG classification on the PhysioNet
+      dataset
+    description: This study designed Transformer-based deep learning models that use
+      the spatial and temporal structure of EEG to classify motor imagery, trained
+      and evaluated on the PhysioNet EEG motor imagery dataset with cross-individual
+      validation. With 3 seconds of EEG, the models reached 83.31%, 74.44%, and 64.22%
+      accuracy on two-, three-, and four-class tasks, above prior state-of-the-art
+      models. Attention weight topographies showed event-related desynchronization
+      over sensorimotor areas consistent with mu and beta rhythm analyses.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1109/TNSRE.2022.3194600
+      ref_title: A Transformer-Based Approach Combining Deep Learning Network and
+        Spatial-Temporal Information for Raw EEG Classification
+      ref_authors:
+      - Xie J
+      - Zhang J
+      - Sun J
+      - Ma Z
+      - Qin L
+      - Li G
+      - Zhou H
+      - Zhan Y
+      ref_publication_year: 2022
+      ref_journal: IEEE Transactions on Neural Systems and Rehabilitation Engineering
+  - id: B2AI_APP:616
+    category: B2AI:Application
+    name: RhythmNet convolutional recurrent network for atrial fibrillation detection
+    description: RhythmNet is a 21-layer one-dimensional convolutional recurrent neural
+      network trained on 8,528 single-lead ECG recordings from the 2017 PhysioNet/Computing
+      in Cardiology Challenge to classify heart rhythms including atrial fibrillation.
+      It applies 16 convolutions to raw ECG waveforms followed by three recurrent
+      layers to handle recordings of varying length. On 3,658 test recordings it reached
+      an F1 score of 82% for classifying sinus rhythm, atrial fibrillation, and other
+      arrhythmias.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1088/1361-6579/aad9ed
+      ref_title: ECG signal classification for the detection of cardiac arrhythmias
+        using a convolutional recurrent neural network
+      ref_authors:
+      - Xiong Z
+      - Nash MP
+      - Cheng E
+      - Fedorov VV
+      - Stiles MK
+      - Zhao J
+      ref_publication_year: 2018
+      ref_journal: Physiological Measurement
+  is_open: true
+  name: PhysioNet
+  publication:
+    ref_url: https://doi.org/10.1161/01.CIR.101.23.e215
+    ref_title: 'PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research
+      Resource for Complex Physiologic Signals'
+    ref_authors:
+    - Goldberger AL
+    - Amaral LAN
+    - Glass L
+    - Hausdorff JM
+    - Ivanov PC
+    - Mark RG
+    - Mietus JE
+    - Moody GB
+    - Peng CK
+    - Stanley HE
+    ref_publication_year: 2000
+    ref_journal: Circulation
+  purpose_detail: PhysioNet is a platform for sharing biomedical and clinical research
+    data, software, and machine learning models, founded in 1999 as the NIH Research
+    Resource for Complex Physiologic Signals. It is managed by the MIT Laboratory
+    for Computational Physiology with contributions from Beth Israel Deaconess Medical
+    Center and is funded by NIBIB, NHLBI, and the NIH Office of the Director. It hosts
+    hundreds of resources, including waveform databases such as the MIT-BIH Arrhythmia
+    Database, Sleep-EDF, and the EEG Motor Movement/Imagery Dataset, critical care
+    databases such as MIMIC, and Bridge2AI-Voice releases. Many signal databases use
+    the WFDB format and open-source WFDB software, while others use formats such as
+    EDF. Most resources are openly available, while others are restricted or require
+    credentialing, training, and a signed data use agreement. PhysioNet co-hosts the
+    annual George B. Moody PhysioNet Challenge (formerly the PhysioNet/Computing in
+    Cardiology Challenge), whose datasets are common machine learning benchmarks.
+    The platform software (physionet-build) is open source under the BSD 3-Clause
+    license. The site reports more than 250,000 registered users.
+  related_to:
+  - B2AI_STANDARD:202
+  - B2AI_STANDARD:936
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:901
+  - B2AI_STANDARD:1407
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:57
+  url: https://physionet.org/
