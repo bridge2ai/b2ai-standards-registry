@@ -75058,3 +75058,111 @@ data_standardortools_collection:
   - B2AI_STANDARD:1380
   requires_registration: false
   url: https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale
+- id: B2AI_STANDARD:1380
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - diagnosticinstrument
+  - standards_process_maturity_final
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: modified Rankin Scale, a 0-6 ordinal scale of global disability and
+    dependence after stroke
+  has_application:
+  - id: B2AI_APP:579
+    category: B2AI:Application
+    name: Deep neural network prediction of 3-month mRS outcome in acute ischemic
+      stroke
+    description: Heo and colleagues defined a favorable long-term outcome as a modified
+      Rankin Scale score of 0, 1 or 2 at 3 months and trained a deep neural network,
+      a random forest and logistic regression to predict it from data in a prospective
+      acute ischemic stroke cohort. The study included 2,604 patients, 78% of whom
+      had favorable outcomes. The deep neural network reached an AUC of 0.888, significantly
+      higher than the 0.839 of the ASTRAL score, while the random forest (0.857) and
+      logistic regression (0.849) models were not significantly better than ASTRAL.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1161/strokeaha.118.024293
+      ref_title: Machine Learning-Based Model for Prediction of Outcomes in Acute
+        Stroke
+      ref_authors:
+      - Heo J
+      - Yoon JG
+      - Park H
+      - Kim YD
+      - Nam HS
+      - Heo JH
+      ref_publication_year: 2019
+      ref_journal: Stroke
+  - id: B2AI_APP:580
+    category: B2AI:Application
+    name: Machine learning prediction of mRS-defined functional independence after
+      endovascular stroke treatment
+    description: Van Os and colleagues applied random forests, support vector machines,
+      neural networks and a Super Learner to 1,383 patients from the MR CLEAN Registry
+      who received endovascular treatment for large vessel occlusion. One outcome
+      was functional independence at 3 months, defined as a modified Rankin Scale
+      score of 2 or less. Using baseline variables only, all models predicted this
+      outcome moderately well (mean AUC 0.77-0.79); adding treatment variables raised
+      the mean AUC to 0.88-0.91. Machine learning did not outperform logistic regression.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fneur.2018.00784
+      ref_title: 'Predicting Outcome of Endovascular Treatment for Acute Ischemic
+        Stroke: Potential Value of Machine Learning Algorithms'
+      ref_authors:
+      - van Os HJA
+      - Ramos LA
+      - Hilbert A
+      - van Leeuwen M
+      - van Walderveen MAA
+      - Kruyt ND
+      - Dippel DWJ
+      - Steyerberg EW
+      - van der Schaaf IC
+      - Lingsma HF
+      - Schonewille WJ
+      - Majoie CBLM
+      - Olabarriaga SD
+      - Zwinderman KH
+      - Venema E
+      - Marquering HA
+      - Wermer MJH
+      - the MR CLEAN Registry Investigators
+      ref_publication_year: 2018
+      ref_journal: Frontiers in Neurology
+  is_open: true
+  name: mRS
+  publication:
+    ref_url: https://doi.org/10.1161/01.str.19.5.604
+    ref_title: Interobserver agreement for the assessment of handicap in stroke patients.
+    ref_authors:
+    - van Swieten JC
+    - Koudstaal PJ
+    - Visser MC
+    - Schouten HJ
+    - van Gijn J
+    ref_publication_year: 1988
+    ref_journal: Stroke
+  purpose_detail: The modified Rankin Scale (mRS) is a clinician-rated ordinal scale
+    of global disability and dependence in daily activities, graded from 0 (no symptoms)
+    through 5 (severe disability) to 6 (death). It derives from the scale described
+    by John Rankin in 1957 and was modified in the late 1980s; the 1988 interobserver
+    agreement study by van Swieten and colleagues is the usual citation. The mRS assessed
+    at 90 days is the most widely used primary outcome in acute stroke trials, often
+    dichotomized as 0-2 (functional independence) versus 3-6, and it is a Supplemental-Highly
+    Recommended instrument in the NINDS Stroke CDEs. The scale has no single official
+    website or maintainer. The NINDS CDE site carries a notice of copyright for it,
+    which was not read, and no licence for the original scale was found; it is widely
+    reproduced. mRS scores are a common machine learning prediction target.
+  related_to:
+  - B2AI_STANDARD:1377
+  - B2AI_STANDARD:1379
+  requires_registration: false
+  url: https://strokengine.ca/en/assessments/modified-rankin-scale-mrs/
