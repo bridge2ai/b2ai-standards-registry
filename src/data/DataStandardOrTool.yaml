@@ -78888,3 +78888,77 @@ data_standardortools_collection:
     - Jenkinson M
     ref_publication_year: 2013
     ref_journal: NeuroImage
+- id: B2AI_STANDARD:1424
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:17
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: NIfTI-based standard data format for magnetic resonance spectroscopy
+  formal_specification: https://github.com/wtclarke/mrs_nifti_standard
+  has_application:
+  - id: B2AI_APP:631
+    category: B2AI:Application
+    name: Simulated artifact toolbox for training deep learning on GABA-edited MRS
+      (SMART MRS)
+    description: SMART_MRS is a Python toolbox that adds realistic artifacts, including
+      spurious echoes, eddy currents, nuisance peaks, line broadening, baseline contamination,
+      frequency drifts and phase shifts, to simulated single-voxel GABA-edited (MEGA-PRESS)
+      MRS data. Its input/output functions import and export data in the NIfTI-MRS
+      format and as FID-A MATLAB structures, so that simulated spectra can be exchanged
+      with tools such as FSL-MRS and Osprey. To show its use, the authors trained
+      a deep learning model for frequency and phase correction on artifact-corrupted
+      simulated data and applied it to in vivo data containing artifacts.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1002/mrm.30597
+      ref_title: 'SMART MRS: A Simulated MEGA-PRESS ARTifacts toolbox for GABA-edited
+        MRS'
+      ref_authors:
+      - Bugler H
+      - Shamaei A
+      - Souza R
+      - Harris AD
+      ref_publication_year: 2025
+      ref_journal: Magnetic Resonance in Medicine
+  is_open: true
+  name: NIfTI-MRS
+  purpose_detail: 'NIfTI-MRS is a standard data format for magnetic resonance spectroscopy
+    (MRS) built on NIfTI-2. Spectra are stored as complex-valued time-domain free
+    induction decays: the first three dimensions encode spatial position (one voxel
+    or a spectroscopic imaging grid), the fourth is the spectral dimension, and up
+    to three more dimensions hold items such as repeated transients, receive coils
+    or editing conditions, identified by dimension tags. Acquisition and processing
+    metadata are kept in a JSON header extension. The standard was developed by William
+    Clarke (University of Oxford) with the MRS community and published in 2022; version
+    0.11.2 was released in April 2026, and the specification text is licensed CC BY
+    4.0. The spec2nii tool converts vendor data to NIfTI-MRS, analysis packages such
+    as FSL-MRS and Osprey read it, and the MRS extension of BIDS (merged in BIDS v1.10.0)
+    uses it for data files.'
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1442
+  requires_registration: false
+  url: https://github.com/wtclarke/mrs_nifti_standard
+  publication:
+    ref_url: https://doi.org/10.1002/mrm.29418
+    ref_title: 'NIfTI-MRS: A standard data format for magnetic resonance spectroscopy'
+    ref_authors:
+    - Clarke WT
+    - Bell TK
+    - Emir UE
+    - Mikkelsen M
+    - Oeltzschner G
+    - Shamaei A
+    - Soher BJ
+    - Wilson M
+    ref_publication_year: 2022
+    ref_journal: Magnetic Resonance in Medicine
