@@ -81107,3 +81107,87 @@ data_standardortools_collection:
   - B2AI_STANDARD:1459
   requires_registration: false
   url: https://fmriprep.org/
+- id: B2AI_STANDARD:1453
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Tool that extracts image quality metrics from structural and functional
+    MRI and predicts scan quality
+  formal_specification: https://github.com/nipreps/mriqc
+  has_application:
+  - id: B2AI_APP:651
+    category: B2AI:Application
+    name: Quality prediction classifier for T1-weighted MRI in ageing and clinical
+      research cohorts
+    description: This study ran MRIQC and CAT12 on 2438 T1-weighted brain scans from
+      four ageing and neurodegeneration datasets acquired at 11 sites on 39 scanner
+      models. MRIQC image quality metrics and its pre-trained random forest classifier
+      were compared with visual quality ratings, and agreement was low to moderate
+      (kappa 0.30 for MRIQC predictions). The authors then trained a new classifier,
+      a robust undersampling boost (RUS) model, that combines the quality measures
+      from MRIQC and CAT12. It reached 87.7% balanced accuracy on held-out data and
+      78.2% on average in leave-one-site-out tests.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1162/imag.a.4
+      ref_title: 'Automated quality control of T1-weighted brain MRI scans for clinical
+        research datasets: methods comparison and design of a quality prediction classifier'
+      ref_authors:
+      - Bhalerao G
+      - Gillis G
+      - Dembele M
+      - Suri S
+      - Ebmeier K
+      - Klein J
+      - Hu M
+      - Mackay C
+      - Griffanti L
+      ref_publication_year: 2025
+      ref_journal: Imaging Neuroscience
+  has_relevant_organization:
+  - B2AI_ORG:186
+  is_open: true
+  name: MRIQC
+  publication:
+    ref_url: https://doi.org/10.1371/journal.pone.0184661
+    ref_title: 'MRIQC: Advancing the automatic prediction of image quality in MRI
+      from unseen sites'
+    ref_authors:
+    - Esteban O
+    - Birman D
+    - Schaer M
+    - Koyejo OO
+    - Poldrack RA
+    - Gorgolewski KJ
+    ref_publication_year: 2017
+    ref_journal: PLOS ONE
+  purpose_detail: MRIQC is an open source tool for quality control of unprocessed
+    MRI. It reads a BIDS dataset and computes image quality metrics (IQMs) for T1-weighted,
+    T2-weighted, BOLD functional and diffusion images, such as signal-to-noise and
+    contrast-to-noise ratios, entropy focus criterion, ghosting and head-motion summaries.
+    It produces a visual report for each scan and group reports across a dataset.
+    MRIQC also includes a supervised random forest classifier, trained on expert ratings
+    of T1-weighted scans from the ABIDE dataset, that predicts whether a scan should
+    be accepted or excluded. IQMs can be submitted anonymously to the MRIQC Web-API,
+    an open crowdsourced database of quality metrics and expert ratings. MRIQC is
+    part of the NiPreps project, began in the Poldrack lab at Stanford University,
+    and is released under the Apache 2.0 license; version 26.1.1 was released in November
+    2026.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1452
+  - B2AI_STANDARD:1451
+  - B2AI_STANDARD:1414
+  - B2AI_STANDARD:1448
+  requires_registration: false
+  url: https://mriqc.readthedocs.io/
