@@ -77918,3 +77918,159 @@ data_standardortools_collection:
   - B2AI_STANDARD:1457
   requires_registration: true
   url: https://adni.loni.usc.edu/
+- id: B2AI_STANDARD:1414
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Free and open repository for sharing neuroimaging and electrophysiology
+    datasets in BIDS format
+  formal_specification: https://github.com/OpenNeuroOrg/openneuro
+  has_application:
+  - id: B2AI_APP:619
+    category: B2AI:Application
+    name: EEG-based Alzheimer disease and frontotemporal dementia classification with
+      a CNN-transformer network
+    description: This study proposed a Dual-Branch Feature Fusion Network that combines
+      convolutional neural network and vision transformer branches with spatial and
+      channel attention to classify resting-state EEG. The model was trained and tested
+      on a publicly available resting-state EEG dataset from OpenNeuro (ds004504),
+      divided into training and test sets. A two-factor decision step combined per-segment
+      predictions with Mini-Mental State Examination scores. The method reached 80.23%
+      accuracy in separating Alzheimer disease, frontotemporal dementia, and healthy
+      control subjects.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fnins.2023.1272834
+      ref_title: Multi-feature fusion learning for Alzheimer's disease prediction
+        using EEG signals in resting state
+      ref_authors:
+      - Chen Y
+      - Wang H
+      - Zhang D
+      - Zhang L
+      - Tao L
+      ref_publication_year: 2023
+      ref_journal: Frontiers in Neuroscience
+  - id: B2AI_APP:620
+    category: B2AI:Application
+    name: EPISeg spinal cord segmentation model trained on a multi-center dataset
+      shared on OpenNeuro
+    description: The authors gathered a multi-center dataset of gradient-echo echo
+      planar spinal cord fMRI images with ground-truth segmentations and shared it
+      on OpenNeuro as dataset ds005143. They used this dataset to train EPISeg, a
+      deep learning model for automatic segmentation of the spinal cord on EPI images.
+      EPISeg improved segmentation quality over existing spinal cord segmentation
+      models and was robust to different acquisition protocols and common fMRI artifacts.
+      The model was integrated into the Spinal Cord Toolbox as a command-line tool.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1162/imag.a.98
+      ref_title: 'EPISeg: Automated segmentation of the spinal cord on echo planar
+        images using open-access multi-center data'
+      ref_authors:
+      - Banerjee R
+      - Kaptan M
+      - Tinnermann A
+      - Khatibi A
+      - Dabbagh A
+      - Büchel C
+      - Kündig CW
+      - Law CSW
+      - Pfyffer D
+      - Lythgoe DJ
+      - Tsivaka D
+      - Van De Ville D
+      - Eippert F
+      - Muhammad F
+      - Glover GH
+      - David G
+      - Haynes G
+      - Haaker J
+      - Brooks JCW
+      - Finsterbusch J
+      - Martucci KT
+      - Hemmerling KJ
+      - Mobarak-Abadi M
+      - Hoggarth MA
+      - Howard MA
+      - Bright MG
+      - Kinany N
+      - Kowalczyk OS
+      - Freund P
+      - Barry RL
+      - Mackey S
+      - Vahdat S
+      - Schading S
+      - McMahon SB
+      - Parish T
+      - Marchand-Pauvert V
+      - Chen Y
+      - Smith ZA
+      - Weber KA
+      - De Leener B
+      - Cohen-Adad J
+      ref_publication_year: 2025
+      ref_journal: Imaging Neuroscience
+  has_relevant_organization:
+  - B2AI_ORG:186
+  is_open: true
+  name: OpenNeuro
+  publication:
+    ref_url: https://doi.org/10.7554/elife.71774
+    ref_title: The OpenNeuro resource for sharing of neuroscience data
+    ref_authors:
+    - Markiewicz CJ
+    - Gorgolewski KJ
+    - Feingold F
+    - Blair R
+    - Halchenko YO
+    - Miller E
+    - Hardcastle N
+    - Wexler J
+    - Esteban O
+    - Goncalves M
+    - Jwa A
+    - Poldrack R
+    ref_publication_year: 2021
+    ref_journal: eLife
+  purpose_detail: OpenNeuro is a free and open repository for sharing neuroscience
+    data, including MRI, PET, MEG, EEG, and intracranial EEG datasets. It accepts
+    only data organized in the Brain Imaging Data Structure (BIDS), and uploads are
+    checked with the BIDS Validator. Each dataset version receives a DOI. Newly published
+    datasets are released under a CC0 license, after an optional embargo of up to
+    36 months, and uploaders must remove identifying information, including facial
+    features from structural scans. Public datasets can be searched and downloaded
+    without an account, including through a public Amazon S3 bucket, a command-line
+    client, a GraphQL API, and git access; an account is needed to upload. OpenNeuro
+    is run by the Stanford Center for Reproducible Neuroscience, and the platform
+    code is MIT licensed. The API listed 1,965 public datasets in December 2026, with
+    platform version 5.13.0 released in November 2026.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1432
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1409
+  - B2AI_STANDARD:1415
+  - B2AI_STANDARD:1439
+  - B2AI_STANDARD:1452
+  - B2AI_STANDARD:1453
+  - B2AI_STANDARD:1367
+  - B2AI_STANDARD:1410
+  - B2AI_STANDARD:1418
+  - B2AI_STANDARD:1421
+  - B2AI_STANDARD:1443
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:186
+  url: https://openneuro.org/
