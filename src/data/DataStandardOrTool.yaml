@@ -75299,3 +75299,107 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:223
   url: https://www.movementdisorders.org/MDS/MDS-Rating-Scales/MDS-Unified-Parkinsons-Disease-Rating-Scale-MDS-UPDRS.htm
+- id: B2AI_STANDARD:1382
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - diagnosticinstrument
+  - standards_process_maturity_final
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  - B2AI_TOPIC:66
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Kurtzke Expanded Disability Status Scale for multiple sclerosis, with
+    the standardized Neurostatus-EDSS scoring
+  has_application:
+  - id: B2AI_APP:583
+    category: B2AI:Application
+    name: Natural language processing extraction of EDSS scores from MS clinical notes
+    description: Yang and colleagues compared rule-based and deep learning natural
+      language processing methods for deriving the total EDSS score and EDSS functional
+      system subscores from 17,452 electronic health records of 4,906 MS patients
+      at a Canadian MS clinic. They tested a keyword rule-based approach, a convolutional
+      neural network that predicts the 19 half-step increments of the EDSS, and a
+      combined model. The combined keyword-CNN model performed best, with an accuracy
+      of 0.90 and precision, recall and F-score of 0.83. Performance for the subscores
+      was lower because of missing data.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.2196/25157
+      ref_title: 'Assessment of Natural Language Processing Methods for Ascertaining
+        the Expanded Disability Status Scale Score From the Electronic Health Records
+        of Patients With Multiple Sclerosis: Algorithm Development and Validation
+        Study'
+      ref_authors:
+      - Yang Z
+      - Pou-Prom C
+      - Jones A
+      - Banning M
+      - Dai D
+      - Mamdani M
+      - Oh J
+      - Antoniou T
+      ref_publication_year: 2022
+      ref_journal: JMIR Medical Informatics
+  - id: B2AI_APP:584
+    category: B2AI:Application
+    name: Machine learning estimation of EDSS from neurologist notes in a real-world
+      MS registry
+    description: Alves and colleagues developed a machine learning model to estimate
+      EDSS scores on specific encounter dates from neurologists' clinical notes in
+      the OM1 MS Registry. Encounters with clinician-recorded EDSS were used as labels,
+      with 2,632 encounters for training and 857 for validation. The model had an
+      AUC of 0.91, a PPV and NPV of 0.85, and a Spearman correlation of 0.75 with
+      clinician-recorded scores. Applying it to encounters without a recorded EDSS
+      generated estimated scores for 190,282 more encounters from 13,249 patients.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1177/20552173221108635
+      ref_title: Validation of a machine learning approach to estimate expanded disability
+        status scale scores for multiple sclerosis
+      ref_authors:
+      - Alves P
+      - Green E
+      - Leavy M
+      - Friedler H
+      - Curhan G
+      - Marci C
+      - Boussios C
+      ref_publication_year: 2022
+      ref_journal: Multiple Sclerosis Journal - Experimental, Translational and Clinical
+  has_relevant_organization:
+  - B2AI_ORG:220
+  is_open: false
+  name: EDSS
+  publication:
+    ref_url: https://doi.org/10.1212/wnl.33.11.1444
+    ref_title: 'Rating neurologic impairment in multiple sclerosis: an expanded disability
+      status scale (EDSS)'
+    ref_authors:
+    - Kurtzke JF
+    ref_publication_year: 1983
+    ref_journal: Neurology
+  purpose_detail: The Expanded Disability Status Scale (EDSS), published by John Kurtzke
+    in 1983, rates neurological impairment and disability in multiple sclerosis (MS)
+    from 0 (normal examination) to 10 (death due to MS) in 0.5-point steps. It combines
+    grades from eight functional systems (pyramidal, cerebellar, brainstem, sensory,
+    bowel and bladder, visual, cerebral and other) with ambulation. The EDSS is the
+    standard disability endpoint in MS clinical trials and registries and a Supplemental-Highly
+    Recommended instrument in the NINDS Multiple Sclerosis CDEs. In trials it is usually
+    scored with the Neurostatus-EDSS definitions, developed under Ludwig Kappos at
+    University Hospital Basel and now provided by Neurostatus-UHB. The Neurostatus
+    definitions carry a copyright notice, and rater training and certification run
+    through the login-based NeuroCert platform, which replaced neurostatus.net. No
+    licence statement for the original 1983 scale was found. EDSS scores are a frequent
+    machine learning target, including extraction from clinical notes.
+  related_to:
+  - B2AI_STANDARD:1377
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:226
+  url: https://www.neurostatus-uhb.com/
