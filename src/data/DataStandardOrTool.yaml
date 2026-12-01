@@ -76431,3 +76431,40 @@ data_standardortools_collection:
   - B2AI_STANDARD:1395
   requires_registration: false
   url: https://labstreaminglayer.org/
+- id: B2AI_STANDARD:1398
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Extensible Data Format, a container file format for multiple synchronized
+    multimodal time series streams
+  formal_specification: https://github.com/sccn/xdf/wiki/Specifications
+  has_relevant_organization:
+  - B2AI_ORG:154
+  is_open: true
+  name: XDF
+  publication:
+    ref_url: ''
+  purpose_detail: The Extensible Data Format (XDF) is a general-purpose container
+    format for multichannel time series and their metadata, designed alongside the
+    Lab Streaming Layer. An XDF file holds any number of streams, each with an XML
+    header describing format and metadata, sample chunks with timestamps, and clock
+    offset measurements that allow streams from different devices to be synchronized
+    after recording. It is the format written by the LSL LabRecorder and is widely
+    used for mobile EEG, brain-computer interface and multimodal (EEG, eye tracking,
+    motion, markers) experiments. The specification is maintained in the sccn/xdf
+    GitHub repository and wiki; the last tagged release is v1.12 from 2016, and the
+    specification text states that it is licensed under the GNU GPL, while the reference
+    code is BSD-2-Clause. Readers include pyxdf (Python), the MATLAB xdf importer
+    and the EEGLAB XDF import plugin.
+  related_to:
+  - B2AI_STANDARD:1397
+  - B2AI_STANDARD:1402
+  requires_registration: false
+  url: https://github.com/sccn/xdf
