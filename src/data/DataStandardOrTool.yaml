@@ -78536,3 +78536,118 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:250
   url: https://loris.ca/
+- id: B2AI_STANDARD:1420
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:80
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Human Connectome Project imaging and behavioral data distributed through
+    ConnectomeDB and BALSA
+  has_application:
+  - id: B2AI_APP:626
+    category: B2AI:Application
+    name: DDSeg deep learning tissue segmentation of diffusion MRI trained on Human
+      Connectome Project data
+    description: This study presented DDSeg, a convolutional neural network that segments
+      brain tissue types directly from diffusion MRI without an anatomical scan or
+      inter-modality registration. The network learned tissue segmentation from high-quality
+      Human Connectome Project data, where registration of anatomical MRI to diffusion
+      MRI is precise. It used diffusion tensor and diffusion kurtosis parameters as
+      input and a new augmented target loss to improve accuracy at tissue boundaries.
+      The HCP-trained model reached high accuracy on HCP data and generalized to diffusion
+      MRI from other acquisitions with lower resolution and fewer gradient directions.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.neuroimage.2021.117934
+      ref_title: Deep learning based segmentation of brain tissue from diffusion MRI
+      ref_authors:
+      - Zhang F
+      - Breger A
+      - Cho KIK
+      - Ning L
+      - Westin CF
+      - O’Donnell LJ
+      - Pasternak O
+      ref_publication_year: 2021
+      ref_journal: NeuroImage
+  - id: B2AI_APP:627
+    category: B2AI:Application
+    name: Machine learning classifier for the HCP multi-modal cortical parcellation
+    description: Using multi-modal MRI from the Human Connectome Project, the authors
+      delineated 180 cortical areas per hemisphere in a group average of 210 healthy
+      young adults, including 97 newly described areas. To identify these areas automatically
+      in new subjects, they trained a machine learning classifier to recognize the
+      multi-modal fingerprint of each cortical area. The classifier detected 96.6%
+      of the cortical areas in new subjects, replicated the group parcellation, and
+      located areas in individuals with atypical parcellations. The parcellation and
+      classifier were released for use in other studies.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/nature18933
+      ref_title: A multi-modal parcellation of human cerebral cortex
+      ref_authors:
+      - Glasser MF
+      - Coalson TS
+      - Robinson EC
+      - Hacker CD
+      - Harwell J
+      - Yacoub E
+      - Ugurbil K
+      - Andersson J
+      - Beckmann CF
+      - Jenkinson M
+      - Smith SM
+      - Van Essen DC
+      ref_publication_year: 2016
+      ref_journal: Nature
+  has_relevant_organization:
+  - B2AI_ORG:249
+  is_open: true
+  name: HCP data
+  publication:
+    ref_url: https://doi.org/10.1016/j.neuroimage.2013.05.041
+    ref_title: 'The WU-Minn Human Connectome Project: An overview'
+    ref_authors:
+    - Van Essen DC
+    - Smith SM
+    - Barch DM
+    - Behrens TEJ
+    - Yacoub E
+    - Ugurbil K
+    ref_publication_year: 2013
+    ref_journal: NeuroImage
+  purpose_detail: The Human Connectome Project (HCP) data resource, run by the Connectome
+    Coordination Facility at Washington University in St. Louis, distributes imaging
+    and behavioral data from the WU-Minn HCP Young Adult study and the related Lifespan
+    and disease connectome studies. HCP Young Adult includes behavioral and 3T MRI
+    data from 1,206 healthy adults aged 22 to 35 collected in 2012 to 2015, with structural
+    scans for 1,113, plus 7T MRI and MEG for a subset of twins. The data use standardized
+    acquisition protocols and the HCP minimal preprocessing pipelines, which produce
+    CIFTI grayordinate files. Data are downloaded from ConnectomeDB, which now runs
+    on the BALSA platform; an updated HCP Young Adult release came out in August 2025
+    and Aging Adult Brain Connectome Release 2 in January 2026. Open-access data require
+    an account and acceptance of data use terms, and some data are under restricted
+    terms.
+  related_to:
+  - B2AI_STANDARD:1423
+  - B2AI_STANDARD:1422
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1417
+  - B2AI_STANDARD:1446
+  - B2AI_STANDARD:1445
+  - B2AI_STANDARD:1418
+  - B2AI_STANDARD:1416
+  - B2AI_STANDARD:1449
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:249
+  url: https://www.humanconnectome.org/
