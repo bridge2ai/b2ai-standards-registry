@@ -80638,3 +80638,87 @@ data_standardortools_collection:
   - B2AI_STANDARD:1452
   requires_registration: false
   url: https://afni.nimh.nih.gov/
+- id: B2AI_STANDARD:1449
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - fileformat
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Software for diffusion MRI processing, tractography, and connectome
+    analysis, and its MIF image and TCK streamline file formats
+  formal_specification: https://mrtrix.readthedocs.io/en/latest/getting_started/image_data.html
+  has_application:
+  - id: B2AI_APP:647
+    category: B2AI:Application
+    name: White matter tract segmentation with a convolutional network on MRtrix3
+      fiber orientation peaks (TractSeg)
+    description: TractSeg is a convolutional neural network that segments 72 white
+      matter tracts directly from fiber orientation distribution function peaks, without
+      tractography, registration, or parcellation. Its input peaks were extracted
+      with the multi-shell multi-tissue constrained spherical deconvolution and peak
+      extraction tools of MRtrix, and the reference tract segmentations used for training
+      were derived from MRtrix whole-brain probabilistic tractography (iFOD2). The
+      model was trained and evaluated on 105 subjects from the Human Connectome Project,
+      using peaks from three MRtrix CSD variants so that it works with different acquisitions.
+      The authors report that it is much faster than existing methods with higher
+      accuracy.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.neuroimage.2018.07.070
+      ref_title: TractSeg - Fast and accurate white matter tract segmentation
+      ref_authors:
+      - Wasserthal J
+      - Neher P
+      - Maier-Hein KH
+      ref_publication_year: 2018
+      ref_journal: NeuroImage
+  is_open: true
+  name: MRtrix3
+  publication:
+    ref_url: https://doi.org/10.1016/j.neuroimage.2019.116137
+    ref_title: 'MRtrix3: A fast, flexible and open software framework for medical
+      image processing and visualisation'
+    ref_authors:
+    - Tournier JD
+    - Smith R
+    - Raffelt D
+    - Tabbara R
+    - Dhollander T
+    - Pietsch M
+    - Christiaens D
+    - Jeurissen B
+    - Yeh CH
+    - Connelly A
+    ref_publication_year: 2019
+    ref_journal: NeuroImage
+  purpose_detail: MRtrix3 is an open source software package for medical image processing
+    and visualisation, focused on diffusion MRI. It provides constrained spherical
+    deconvolution (including multi-shell multi-tissue CSD) for estimating fiber orientation
+    distributions, probabilistic and anatomically constrained tractography, SIFT streamline
+    filtering, fixel-based analysis, structural connectome construction, and the MRView
+    viewer. MRtrix3 defines its own image formats, MIF (a single file) and MIH (a
+    header with a separate data file), which store images of any dimensionality with
+    extensible key-value headers, and the TCK format for tractography streamlines.
+    It is developed by an international team of contributors and is released under
+    the Mozilla Public License 2.0. The latest release is 3.0.8, from October 2025.
+    MRtrix3 fiber orientation and tractography outputs are used as training inputs
+    and targets for deep learning tract segmentation models.
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1430
+  - B2AI_STANDARD:1425
+  - B2AI_STANDARD:1454
+  - B2AI_STANDARD:1418
+  - B2AI_STANDARD:1420
+  - B2AI_STANDARD:1459
+  - B2AI_STANDARD:1451
+  requires_registration: false
+  url: https://www.mrtrix.org/
