@@ -79153,3 +79153,35 @@ data_standardortools_collection:
   url: https://github.com/neuroscales/nifti-zarr
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1429
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:65
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Legacy CTI/Siemens ECAT file format for PET images and sinograms
+  is_open: false
+  name: ECAT 7
+  purpose_detail: ECAT 7 is a legacy file format for positron emission tomography
+    (PET) data from CTI/Siemens ECAT scanners and their software. An ECAT file is
+    organized in 512-byte blocks and consists of a main header, one or more matrix
+    lists that act as directories, and matrix data blocks with their own subheaders,
+    so that one file can hold the frames, planes, gates and bed positions of a dynamic
+    study. ECAT files hold reconstructed image volumes as well as sinogram and normalization
+    data. The format was defined by the manufacturer, with no public standards body
+    or open specification document, and current scanners export DICOM instead. ECAT
+    files are still found in older PET archives and research datasets. NiBabel reads
+    ECAT images, and PET2BIDS converts ECAT files to NIfTI for PET-BIDS datasets.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:98
+  - B2AI_STANDARD:1454
+  requires_registration: false
+  url: https://nipy.org/nibabel/reference/nibabel.ecat.html
+  publication:
+    ref_url: ''
