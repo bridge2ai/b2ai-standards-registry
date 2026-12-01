@@ -74330,3 +74330,81 @@ data_standardortools_collection:
     - Zuberi SM
     ref_publication_year: 2017
     ref_journal: Epilepsia
+- id: B2AI_STANDARD:1371
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - guidelines
+  - implementation_maturity_production
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:46
+  - B2AI_TOPIC:47
+  - B2AI_TOPIC:48
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: American Academy of Sleep Medicine manual of rules for scoring sleep
+    stages and events in polysomnography and home sleep apnea tests
+  is_open: false
+  name: AASM Scoring Manual
+  purpose_detail: 'The AASM Manual for the Scoring of Sleep and Associated Events
+    is the American Academy of Sleep Medicine reference for scoring polysomnography
+    and home sleep apnea tests. It specifies technical parameters, the five-stage
+    scheme for 30-second epochs (W, N1, N2, N3, and R), arousal rules, and rules for
+    respiratory, cardiac, and movement events, with terminology and reporting requirements.
+    First published in 2007 as a replacement for the Rechtschaffen and Kales sleep
+    staging rules, it is updated by the AASM Scoring Manual Editorial Board. Version
+    3 was released on 15 February 2023 and AASM-accredited facilities were required
+    to implement it by 31 December 2023. The manual is proprietary: the online edition
+    is free to AASM members and sold to non-members. Its stage and event definitions
+    are the labels used by most scored sleep datasets and by automated sleep staging
+    models.'
+  related_to:
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:1407
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:216
+  url: https://aasm.org/clinical-resources/scoring-manual/
+  publication:
+    ref_url: https://doi.org/10.5664/jcsm.6576
+    ref_title: AASM Scoring Manual Updates for 2017 (Version 2.4)
+    ref_authors:
+    - Berry RB
+    - Brooks R
+    - Gamaldo C
+    - Harding SM
+    - Lloyd RM
+    - Quan SF
+    - Troester MT
+    - Vaughn BV
+    ref_publication_year: 2017
+    ref_journal: Journal of Clinical Sleep Medicine
+  has_application:
+  - id: B2AI_APP:573
+    category: B2AI:Application
+    name: U-Sleep deep learning sleep staging across clinical cohorts
+    description: U-Sleep is a fully convolutional neural network for automated sleep
+      staging that accepts arbitrary combinations of EEG and EOG channels. It was
+      trained and evaluated on polysomnography from 15,660 participants in 16 clinical
+      studies and outputs the five AASM stages (W, N1, N2, N3, REM); for data originally
+      scored with the Rechtschaffen and Kales rules, stages S3 and S4 were merged
+      into N3. It performed on par with dataset-specific sleep staging systems on
+      multiple clinical datasets and, against consensus scores from an unseen clinic,
+      as accurately as the best human expert. Its architecture can also produce stage
+      labels at intervals shorter than 30 seconds.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s41746-021-00440-5
+      ref_title: 'U-Sleep: resilient high-frequency sleep staging'
+      ref_authors:
+      - Perslev M
+      - Darkner S
+      - Kempfner L
+      - Nikolic M
+      - Jennum PJ
+      - Igel C
+      ref_publication_year: 2021
+      ref_journal: npj Digital Medicine
