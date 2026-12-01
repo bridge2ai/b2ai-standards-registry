@@ -78267,3 +78267,85 @@ data_standardortools_collection:
   - B2AI_STANDARD:1420
   requires_registration: true
   url: https://www.nitrc.org/
+- id: B2AI_STANDARD:1417
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:77
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Extensible Neuroimaging Archive Toolkit, an open source imaging informatics
+    platform for archiving, sharing, and processing imaging data
+  formal_specification: https://github.com/NrgXnat/xnat-web
+  has_application:
+  - id: B2AI_APP:624
+    category: B2AI:Application
+    name: Clinical deployment and prospective validation of radiology machine learning
+      models with XNAT
+    description: At UCSF the authors built an end-to-end system for deploying and
+      prospectively validating machine learning models in the radiology clinical workflow
+      from free, open source components. Imaging data were routed from PACS to an
+      inference server running pipelines in NVIDIA Clara Deploy, and model results
+      and clinician feedback were stored in a customized XNAT instance kept separate
+      from the clinical record but linked from PACS. Prospective clinical validation
+      studies of three machine learning models were run on the system, yielding expert
+      feedback on model performance and usability as well as system reliability metrics.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1371/journal.pdig.0000227
+      ref_title: Implementation and prospective real-time evaluation of a generalized
+        system for in-clinic deployment and validation of machine learning models
+        in radiology
+      ref_authors:
+      - Hawkins JR
+      - Olson MP
+      - Harouni A
+      - Qin MM
+      - Hess CP
+      - Majumdar S
+      - Crane JC
+      ref_publication_year: 2023
+      ref_journal: PLOS Digital Health
+  is_open: true
+  name: XNAT
+  publication:
+    ref_url: https://doi.org/10.1385/ni:5:1:11
+    ref_title: The extensible neuroimaging archive toolkit
+    ref_authors:
+    - Marcus DS
+    - Olsen TR
+    - Ramaratnam M
+    - Buckner RL
+    ref_publication_year: 2007
+    ref_journal: Neuroinformatics
+  purpose_detail: XNAT (Extensible Neuroimaging Archive Toolkit) is an open source
+    imaging informatics platform for storing, organizing, sharing, and processing
+    imaging data and related clinical data. It integrates with DICOM, including receiving
+    images from scanners and PACS and anonymizing them on import, and provides project-based
+    access control, search and reporting, a REST API, pipeline and container services
+    for running processing on high-performance computing, and plugins such as the
+    OHIF viewer. XNAT is developed by the Neuroinformatics Research Group at Washington
+    University School of Medicine in St. Louis and released under a Simplified BSD
+    license. Institutions install it locally, so there is no central registration.
+    The current release lines are 1.10, 1.9, and 1.8, with security releases 1.10.2.1,
+    1.9.3.9 (October 2026), and 1.8.10.6. XNAT underlies many institutional and consortium
+    archives, including the NITRC image repository and the original Human Connectome
+    Project ConnectomeDB.
+  related_to:
+  - B2AI_STANDARD:98
+  - B2AI_STANDARD:883
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1416
+  - B2AI_STANDARD:1420
+  - B2AI_STANDARD:1419
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:249
+  url: https://www.xnat.org/
