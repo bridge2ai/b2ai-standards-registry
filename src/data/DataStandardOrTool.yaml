@@ -74120,3 +74120,151 @@ data_standardortools_collection:
       - Beniczky S
       ref_publication_year: 2023
       ref_journal: JAMA Neurology
+- id: B2AI_STANDARD:1369
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - implementation_maturity_production
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: American Clinical Neurophysiology Society Standardized Critical Care
+    EEG Terminology, 2021 version
+  is_open: true
+  name: ACNS Critical Care EEG Terminology
+  purpose_detail: The American Clinical Neurophysiology Society (ACNS) Standardized
+    Critical Care EEG Terminology is a nomenclature for describing rhythmic and periodic
+    patterns and related findings in EEGs of critically ill patients. Patterns are
+    named with a main term 1 for location (generalized, lateralized, bilateral independent,
+    unilateral independent, or multifocal) and a main term 2 for type (periodic discharges,
+    rhythmic delta activity, or spike and wave), giving labels such as LPD, GPD, LRDA,
+    and GRDA, with modifiers for frequency, prevalence, duration, and morphology.
+    The 2021 version, published in the Journal of Clinical Neurophysiology by an ACNS
+    committee, revised the 2012 terminology and added definitions of electrographic
+    and electroclinical seizures, status epilepticus, and the ictal-interictal continuum.
+    ACNS distributes a condensed version, a reference chart, and translations. The
+    terminology is widely used to label ICU EEG for research and for training seizure
+    and periodic pattern classifiers.
+  related_to:
+  - B2AI_STANDARD:1368
+  - B2AI_STANDARD:1370
+  - B2AI_STANDARD:1408
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:217
+  url: https://www.acns.org/practice/guidelines
+  publication:
+    ref_url: https://doi.org/10.1097/WNP.0000000000000806
+    ref_title: 'American Clinical Neurophysiology Society''s Standardized Critical
+      Care EEG Terminology: 2021 Version'
+    ref_authors:
+    - Hirsch LJ
+    - Fong MW
+    - Leitinger M
+    - LaRoche SM
+    - Beniczky S
+    - Abend NS
+    - Lee JW
+    - Wusthoff CJ
+    - Hahn CD
+    - Westover MB
+    - Gerard EE
+    - Herman ST
+    - Haider HA
+    - Osman G
+    - Rodriguez-Ruiz A
+    - Maciel CB
+    - Gilmore EJ
+    - Fernandez A
+    - Rosenthal ES
+    - Claassen J
+    - Husain AM
+    - Yoo JY
+    - So EL
+    - Kaplan PW
+    - Nuwer MR
+    - van Putten M
+    - Sutter R
+    - Drislane FW
+    - Trinka E
+    - Gaspard N
+    ref_publication_year: 2021
+    ref_journal: Journal of Clinical Neurophysiology
+  has_application:
+  - id: B2AI_APP:572
+    category: B2AI:Application
+    name: SPaRCNet classification of seizures and rhythmic and periodic patterns in
+      ICU EEG
+    description: SPaRCNet is a deep neural network that classifies 10-second scalp
+      EEG segments into seizures, lateralized and generalized periodic discharges
+      (LPD, GPD), lateralized and generalized rhythmic delta activity (LRDA, GRDA),
+      and other patterns, using the pattern names of the ACNS critical care EEG terminology.
+      It was trained on 6,095 EEGs from 2,711 patients at Massachusetts General Hospital,
+      with 50,697 segments annotated independently by 20 fellowship-trained neurophysiologists.
+      The model matched or exceeded most experts in discrimination and was better
+      calibrated than 80% or more of the experts for all six classes. The authors
+      grouped these patterns as an ictal-interictal-injury continuum (IIIC) that is
+      broader than the ictal-interictal continuum of the 2021 ACNS revision and did
+      not model its detailed modifiers.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1212/WNL.0000000000207127
+      ref_title: Development of Expert-Level Classification of Seizures and Rhythmic
+        and Periodic Patterns During EEG Interpretation
+      ref_authors:
+      - Jing J
+      - Ge W
+      - Hong S
+      - Fernandes MB
+      - Lin Z
+      - Yang C
+      - An S
+      - Struck AF
+      - Herlopian A
+      - Karakis I
+      - Halford JJ
+      - Ng MC
+      - Johnson EL
+      - Appavu BL
+      - Sarkis RA
+      - Osman G
+      - Kaplan PW
+      - Dhakar MB
+      - Arcot Jayagopal L
+      - Sheikh Z
+      - Taraschenko O
+      - Schmitt S
+      - Haider HA
+      - Kim JA
+      - Swisher CB
+      - Gaspard N
+      - Cervenka MC
+      - Rodriguez Ruiz AA
+      - Lee JW
+      - Tabaeizadeh M
+      - Gilmore EJ
+      - Nordstrom K
+      - Yoo JY
+      - Holmes MG
+      - Herman ST
+      - Williams JA
+      - Pathmanathan J
+      - Nascimento FA
+      - Fan Z
+      - Nasiri S
+      - Shafi MM
+      - Cash SS
+      - Hoch DB
+      - Cole AJ
+      - Rosenthal ES
+      - Zafar SF
+      - Sun J
+      - Westover MB
+      ref_publication_year: 2023
+      ref_journal: Neurology
