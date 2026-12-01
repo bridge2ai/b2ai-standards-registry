@@ -76348,3 +76348,86 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:235
   url: https://nixio.readthedocs.io/
+- id: B2AI_STANDARD:1397
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:80
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Lab Streaming Layer, a network protocol and library for time-synchronized
+    streaming of multimodal measurement data
+  formal_specification: https://github.com/sccn/labstreaminglayer
+  has_application:
+  - id: B2AI_APP:597
+    category: B2AI:Application
+    name: Real-time fNIRS/DOT processing platform with denoising autoencoder motion
+      artifact correction over LSL
+    description: This study built a real-time processing system for functional near-infrared
+      spectroscopy and diffuse optical tomography aimed at brain-computer interfaces
+      and neurofeedback. Raw multichannel fNIRS data from a wearable device are streamed
+      sample by sample through Lab Streaming Layer into a MATLAB pipeline that performs
+      baseline calibration, motion artifact correction with a denoising autoencoder
+      (DAE), and image reconstruction with a precalculated inverse Jacobian. The DAE
+      was trained on a whole-head high-density DOT dataset. The system processed about
+      750 channels in real time, and DAE correction outperformed traditional methods
+      on mean squared error and correlation with artifact-free data.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1109/TNSRE.2025.3553794
+      ref_title: A Deep-Learning Empowered, Real-Time Processing Platform of fNIRS/DOT
+        for Brain Computer Interfaces and Neurofeedback
+      ref_authors:
+      - Xia Y
+      - Chen J
+      - Li J
+      - Gong T
+      - Vidal-Rosas EE
+      - Loureiro R
+      - Cooper RJ
+      - Zhao H
+      ref_publication_year: 2025
+      ref_journal: IEEE Transactions on Neural Systems and Rehabilitation Engineering
+  has_relevant_organization:
+  - B2AI_ORG:154
+  is_open: true
+  name: LSL
+  publication:
+    ref_url: https://doi.org/10.1162/imag.a.136
+    ref_title: The lab streaming layer for synchronized multimodal recording
+    ref_authors:
+    - Kothe C
+    - Shirazi SY
+    - Stenner T
+    - Medine D
+    - Boulay C
+    - Grivich MI
+    - Artoni F
+    - Mullen T
+    - Delorme A
+    - Makeig S
+    ref_publication_year: 2025
+    ref_journal: Imaging Neuroscience
+  purpose_detail: The Lab Streaming Layer (LSL) is an open source system for collecting
+    time series measurements in research experiments over a local network, with time
+    synchronization, networking and disk recording handled by the library. Devices
+    and programs publish streams of samples (EEG, eye tracking, motion capture, physiological
+    signals, event markers) with XML metadata, and any client on the network can discover
+    and receive them with timestamps mapped onto a common clock. The core C++ library
+    liblsl has bindings for Python (pylsl), MATLAB, Java, C# and other languages,
+    and the LabRecorder application saves streams to XDF files. LSL originated at
+    the Swartz Center for Computational Neuroscience at UC San Diego and is maintained
+    by a community under mostly MIT licenses; pylsl 1.19.1 was released in November
+    2026. Many EEG amplifier vendors provide LSL drivers.
+  related_to:
+  - B2AI_STANDARD:1398
+  - B2AI_STANDARD:1402
+  - B2AI_STANDARD:1395
+  requires_registration: false
+  url: https://labstreaminglayer.org/
