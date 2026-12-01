@@ -75903,3 +75903,95 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:228
   url: https://github.com/msel-source/meflib
+- id: B2AI_STANDARD:1389
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: General Data Format for biomedical signals, an EDF-like binary format
+    with event tables
+  formal_specification: https://arxiv.org/abs/cs/0608052
+  has_application:
+  - id: B2AI_APP:592
+    category: B2AI:Application
+    name: HA-FuseNet motor imagery classification on GDF-format BCI Competition IV
+      2a data
+    description: HA-FuseNet is an end-to-end convolutional network with multi-scale
+      dense connections and hybrid and global self-attention modules for classifying
+      four motor imagery classes (left hand, right hand, feet and tongue). It was
+      trained and evaluated on BCI Competition IV dataset 2a, whose raw recordings
+      are stored as GDF files, and the authors describe extracting EEG channels and
+      events directly from the .gdf files. The model reached 77.89% average within-subject
+      accuracy, 8.42% higher than EEGNet according to the authors, and 68.53% cross-subject
+      accuracy.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fnhum.2025.1611229
+      ref_title: A study of motor imagery EEG classification based on feature fusion
+        and attentional mechanisms
+      ref_authors:
+      - Zhu T
+      - Tang H
+      - Jiang L
+      - Li Y
+      - Li S
+      - Wu Z
+      ref_publication_year: 2025
+      ref_journal: Frontiers in Human Neuroscience
+  - id: B2AI_APP:593
+    category: B2AI:Application
+    name: BioPyC offline EEG and biosignal classification toolbox with GDF input
+    description: BioPyC is an open-source Python platform with a graphical interface
+      that guides users through reading, filtering, classifying and statistically
+      comparing EEG and physiological signals without programming. At publication,
+      GDF was its supported raw data format, read and preprocessed through MNE-Python.
+      The authors used it to compare classifiers on four studies, classifying motor
+      imagery tasks (from a GDF dataset), cognitive workload, emotions and attention
+      states from EEG.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3390/s21175740
+      ref_title: BioPyC, an Open-Source Python Toolbox for Offline Electroencephalographic
+        and Physiological Signals Classification
+      ref_authors:
+      - Appriou A
+      - Pillette L
+      - Trocellier D
+      - Dutartre D
+      - Cichocki A
+      - Lotte F
+      ref_publication_year: 2021
+      ref_journal: Sensors
+  is_open: true
+  name: GDF
+  publication:
+    ref_url: https://doi.org/10.48550/arXiv.cs/0608052
+    ref_title: GDF - A general dataformat for biosignals
+    ref_authors:
+    - Schlögl A
+    ref_publication_year: 2006
+    ref_journal: arXiv
+  purpose_detail: The General Data Format for biomedical signals (GDF) is a binary
+    file format for multichannel biosignals such as EEG, ECG and EMG. It was developed
+    by Alois Schlögl, and its header structure is similar to EDF and EDF+. It adds
+    per-channel data types including integer and floating-point samples, an event
+    table that stores each event's type and position and optionally its channel and
+    duration, and fields for subject and recording metadata. The specification is
+    published openly as an arXiv report, last revised as GDF version 2.51 in 2013.
+    Reference reading and writing software is part of the BioSig library, which is
+    released under the GPL. GDF is best known as the distribution format of BCI Competition
+    datasets, including BCI Competition IV dataset 2a, a common benchmark for motor
+    imagery decoding. MNE-Python and BioSig read GDF files. Development is now in
+    maintenance.
+  related_to:
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:901
+  - B2AI_STANDARD:1401
+  requires_registration: false
+  url: https://pub.ist.ac.at/~schloegl/matlab/eeg/gdf4/
