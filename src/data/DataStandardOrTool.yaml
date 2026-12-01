@@ -76635,3 +76635,97 @@ data_standardortools_collection:
   - B2AI_STANDARD:1393
   requires_registration: false
   url: https://spikeinterface.readthedocs.io/
+- id: B2AI_STANDARD:1401
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Open source Python package for MEG, EEG, and intracranial EEG analysis,
+    with MNE-BIDS for BIDS input and output
+  formal_specification: https://github.com/mne-tools/mne-python
+  has_application:
+  - id: B2AI_APP:600
+    category: B2AI:Application
+    name: Grip-force decoding from electrocorticography and subthalamic recordings
+      in Parkinson's disease
+    description: This study decoded grip force from intraoperative sensorimotor electrocorticography
+      (ECoG) and subthalamic local field potentials in 11 patients with Parkinson's
+      disease undergoing deep brain stimulation surgery. Raw data were stored in iEEG-BIDS,
+      and preprocessing, feature extraction, and Source Power Comodulation spatial
+      filtering were implemented with MNE-Python and MNE-BIDS. In a Bayesian hyperparameter
+      search across model types, gradient boosted trees (XGBoost) gave the best decoding,
+      and ECoG outperformed subthalamic signals. Decoding performance was negatively
+      correlated with motor impairment.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.7554/elife.75126
+      ref_title: Electrocorticography is superior to subthalamic local field potentials
+        for movement decoding in Parkinson’s disease
+      ref_authors:
+      - Merk T
+      - Peterson V
+      - Lipski WJ
+      - Blankertz B
+      - Turner RS
+      - Li N
+      - Horn A
+      - Richardson RM
+      - Neumann WJ
+      ref_publication_year: 2022
+      ref_journal: eLife
+  is_open: true
+  name: MNE-Python
+  publication:
+    ref_url: https://doi.org/10.3389/fnins.2013.00267
+    ref_title: MEG and EEG data analysis with MNE-Python
+    ref_authors:
+    - Gramfort A
+    - Luessi M
+    - Larson E
+    - Engemann DA
+    - Strohmeier D
+    - Brodbeck C
+    - Goj R
+    - Jas M
+    - Brooks T
+    - Parkkonen L
+    - Hämäläinen M
+    ref_publication_year: 2013
+    ref_journal: Frontiers in Neuroscience
+  purpose_detail: MNE-Python is an open source Python package for exploring, visualizing,
+    and analyzing human neurophysiological data, including magnetoencephalography
+    (MEG), electroencephalography (EEG), and intracranial EEG. It reads many vendor
+    and community formats, including FIF, EDF, BrainVision, and EEGLAB files, and
+    covers filtering, artifact handling, epoching, time-frequency analysis, connectivity,
+    forward modeling, source estimation, statistics, and decoding with scikit-learn
+    compatible estimators. The companion package MNE-BIDS (Appelhoff et al. 2019,
+    doi:10.21105/joss.01896) reads and writes data organized according to the EEG,
+    MEG, and iEEG extensions of BIDS. MNE-Python is developed by an international
+    community of contributors and is released under the BSD 3-Clause license; version
+    1.13.2 was released in September 2026 and MNE-BIDS 0.20.0 in September 2026. It
+    underlies other tools such as Braindecode and MOABB.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:1391
+  - B2AI_STANDARD:1387
+  - B2AI_STANDARD:1402
+  - B2AI_STANDARD:1403
+  - B2AI_STANDARD:1404
+  - B2AI_STANDARD:1405
+  - B2AI_STANDARD:1406
+  - B2AI_STANDARD:1367
+  - B2AI_STANDARD:1389
+  - B2AI_STANDARD:1390
+  - B2AI_STANDARD:1394
+  requires_registration: false
+  url: https://mne.tools/
