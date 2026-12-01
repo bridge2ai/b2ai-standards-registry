@@ -80558,3 +80558,83 @@ data_standardortools_collection:
   - B2AI_STANDARD:1403
   requires_registration: false
   url: https://www.fil.ion.ucl.ac.uk/spm/
+- id: B2AI_STANDARD:1448
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - fileformat
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Analysis of Functional NeuroImages, a suite of programs for processing
+    and analyzing fMRI and other brain MRI data, and its BRIK/HEAD dataset format
+  formal_specification: https://afni.nimh.nih.gov/pub/dist/doc/program_help/README.attributes.html
+  has_application:
+  - id: B2AI_APP:646
+    category: B2AI:Application
+    name: Real-time fMRI neurofeedback for smoking craving with AFNI support vector
+      machine classifiers
+    description: This study used real-time fMRI neurofeedback based on whole-brain
+      support vector machine classifiers to help smokers regulate craving. BOLD data
+      were preprocessed with AFNI, and a linear SVM classifying crave versus no-crave
+      conditions was trained with the AFNI program 3dsvm; its unthresholded output
+      drove a feedback display in real time. In 31 analysed participants, classification
+      accuracy between conditions rose across repeated neurofeedback runs at both
+      the individual and group levels. Individually trained classifiers were significantly
+      more accurate than group-level classifiers.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1098/rstb.2023.0094
+      ref_title: Regulation of craving for real-time fMRI neurofeedback based on individual
+        classification
+      ref_authors:
+      - Kim DY
+      - Lisinski J
+      - Caton M
+      - Casas B
+      - LaConte S
+      - Chiu PH
+      ref_publication_year: 2024
+      ref_journal: 'Philosophical Transactions of the Royal Society B: Biological
+        Sciences'
+  has_relevant_organization:
+  - B2AI_ORG:245
+  is_open: true
+  name: AFNI
+  publication:
+    ref_url: https://doi.org/10.1006/cbmr.1996.0014
+    ref_title: 'AFNI: Software for Analysis and Visualization of Functional Magnetic
+      Resonance Neuroimages'
+    ref_authors:
+    - Cox RW
+    ref_publication_year: 1996
+    ref_journal: Computers and Biomedical Research
+  purpose_detail: 'AFNI (Analysis of Functional NeuroImages) is a suite of C, Python,
+    and R programs and shell scripts for processing, analyzing, and displaying functional
+    and structural MRI data, with the SUMA viewer for cortical surface data. Common
+    uses include fMRI preprocessing and single-subject analysis with afni_proc.py,
+    group statistics, nonlinear alignment, and real-time fMRI. AFNI is developed by
+    the Scientific and Statistical Computing Core of the National Institute of Mental
+    Health. Its native dataset format stores each dataset as a pair of files: a .HEAD
+    text file of header attributes and a .BRIK file of binary voxel data. AFNI reads
+    and writes NIfTI and now commonly uses it, so BRIK/HEAD persists mainly in older
+    data. Most of AFNI is a United States Government Work in the public domain, with
+    bundled third-party code under other licences. Versions are date-based, and the
+    latest tag on GitHub is AFNI_26.3.13 (November 2026).'
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1422
+  - B2AI_STANDARD:1435
+  - B2AI_STANDARD:1451
+  - B2AI_STANDARD:1459
+  - B2AI_STANDARD:1453
+  - B2AI_STANDARD:1416
+  - B2AI_STANDARD:1452
+  requires_registration: false
+  url: https://afni.nimh.nih.gov/
