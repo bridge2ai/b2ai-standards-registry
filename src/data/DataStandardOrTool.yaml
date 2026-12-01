@@ -76129,3 +76129,64 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:231
   url: https://blackrockneurotech.com/
+- id: B2AI_STANDARD:1393
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:41
+  - B2AI_TOPIC:48
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Plexon PLX and PL2 file formats for multichannel spike and field potential
+    recordings
+  formal_specification: https://plexon.com/software-downloads/
+  has_application:
+  - id: B2AI_APP:595
+    category: B2AI:Application
+    name: WaveMAP machine learning classification of neuronal cell types from Plexon
+      PL2/PLX spike waveforms
+    description: This protocol classifies recorded neurons into subtypes from their
+      spike waveforms. Recordings in PL2, PLX or compatible formats are first spike-sorted
+      in Plexon Offline Sorter, using the Plexon MATLAB SDK to import the original
+      files. The averaged, normalized waveforms are then analyzed with WaveMAP, which
+      combines UMAP dimensionality reduction with Louvain clustering to separate neuron
+      types. MATLAB and Python scripts and sample data are provided for each step.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.xpro.2025.104169
+      ref_title: Protocol for machine learning-based classification of neuronal cell
+        types from spike waveforms
+      ref_authors:
+      - Wang Y
+      - Liu X
+      - Zhang Z
+      - Yin M
+      - Dai J
+      ref_publication_year: 2025
+      ref_journal: STAR Protocols
+  is_open: false
+  name: Plexon PLX/PL2
+  publication:
+    ref_url: ''
+  purpose_detail: PLX and PL2 are the data file formats of Plexon neurophysiology
+    acquisition systems. PLX is the older format used with the MAP system and Offline
+    Sorter; PL2 is the format of the OmniPlex system and stores sorted spikes, continuous
+    wideband and field potential signals, events, strobed words and auxiliary analog
+    inputs. Both formats are proprietary to Plexon Inc. No public format specification
+    was located. Plexon provides software development kits for C/C++, MATLAB and Neuroshare,
+    along with sample PL2 files, on its software downloads page, and open Python readers
+    are available in Neo and SpikeInterface. The formats are common in rodent and
+    primate extracellular recording studies, and data are often converted to NWB for
+    sharing.
+  related_to:
+  - B2AI_STANDARD:231
+  - B2AI_STANDARD:1399
+  - B2AI_STANDARD:1400
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:232
+  url: https://plexon.com/
