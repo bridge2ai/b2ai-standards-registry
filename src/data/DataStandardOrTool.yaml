@@ -80226,3 +80226,113 @@ data_standardortools_collection:
   url: https://openminds-documentation.readthedocs.io/
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1445
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - fileformat
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Suite for automated cortical surface reconstruction, segmentation,
+    and morphometry of brain MRI, and the MGH/MGZ volume and surface file formats
+    it defines
+  formal_specification: https://github.com/freesurfer/freesurfer
+  has_application:
+  - id: B2AI_APP:640
+    category: B2AI:Application
+    name: Deep learning whole-brain segmentation trained on FreeSurfer labels (FastSurfer)
+    description: FastSurfer is a deep learning pipeline that replicates the anatomical
+      segmentation, surface reconstruction, and cortical parcellation of FreeSurfer
+      for structural brain MRI. Its convolutional networks were trained on FreeSurfer
+      parcellations following the Desikan-Killiany-Tourville atlas protocol for 140
+      subjects drawn from ABIDE-II, ADNI, LA5c, and OASIS, with 20 MIRIAD subjects
+      for validation. Input volumes are conformed to FreeSurfer conventions before
+      entering the networks. The whole-brain segmentation runs in under one minute,
+      and the full pipeline produces FreeSurfer-style volume, surface, and thickness
+      outputs in about one hour.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.neuroimage.2020.117012
+      ref_title: FastSurfer - A fast and accurate deep learning based neuroimaging
+        pipeline
+      ref_authors:
+      - Henschel L
+      - Conjeti S
+      - Estrada S
+      - Diers K
+      - Fischl B
+      - Reuter M
+      ref_publication_year: 2020
+      ref_journal: NeuroImage
+  - id: B2AI_APP:641
+    category: B2AI:Application
+    name: Contrast- and resolution-agnostic brain segmentation trained on FreeSurfer
+      label maps (SynthSeg)
+    description: 'SynthSeg is a convolutional neural network that segments brain MRI
+      scans of any contrast and resolution without retraining. It is trained only
+      on synthetic images generated from anatomical label maps, and most of those
+      training label maps were produced by running FreeSurfer on T1-weighted scans:
+      the training set comprises 20 label maps from T1-39, 500 from HCP, and 500 from
+      ADNI. FreeSurfer segmentations also served as ground truth for evaluating SynthSeg
+      across many datasets. The trained model is distributed within FreeSurfer.'
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.media.2023.102789
+      ref_title: 'SynthSeg: Segmentation of brain MRI scans of any contrast and resolution
+        without retraining'
+      ref_authors:
+      - Billot B
+      - Greve DN
+      - Puonti O
+      - Thielscher A
+      - Van Leemput K
+      - Fischl B
+      - Dalca AV
+      - Iglesias JE
+      ref_publication_year: 2023
+      ref_journal: Medical Image Analysis
+  has_relevant_organization:
+  - B2AI_ORG:260
+  is_open: true
+  name: FreeSurfer
+  publication:
+    ref_url: https://doi.org/10.1016/j.neuroimage.2012.01.021
+    ref_title: FreeSurfer
+    ref_authors:
+    - Fischl B
+    ref_publication_year: 2012
+    ref_journal: NeuroImage
+  purpose_detail: FreeSurfer is a software suite for the analysis of structural and
+    functional brain MRI, best known for automated reconstruction of the cortical
+    surfaces, cortical thickness measurement, subcortical segmentation, and atlas-based
+    cortical parcellation. It is developed by the Laboratory for Computational Neuroimaging
+    at the Athinoula A. Martinos Center for Biomedical Imaging, Massachusetts General
+    Hospital. FreeSurfer defines file formats that many other tools read, including
+    the MGH volume format and its gzipped MGZ form, binary surface geometry files,
+    curvature and thickness overlays, annotation and label files, and LTA linear transforms;
+    NiBabel provides independent readers for several of them. The software is free
+    to download under the FreeSurfer Software License Agreement, but a license.txt
+    key file obtained by registering is needed to run it. The newest release tag on
+    GitHub is v8.2.0. FreeSurfer outputs are among the most common training labels
+    for deep learning brain segmentation models.
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1422
+  - B2AI_STANDARD:1454
+  - B2AI_STANDARD:1420
+  - B2AI_STANDARD:1457
+  - B2AI_STANDARD:1459
+  - B2AI_STANDARD:1451
+  - B2AI_STANDARD:1416
+  - B2AI_STANDARD:1418
+  - B2AI_STANDARD:1446
+  - B2AI_STANDARD:1452
+  requires_registration: true
+  url: https://surfer.nmr.mgh.harvard.edu/
