@@ -79331,3 +79331,102 @@ data_standardortools_collection:
   url: https://bids-validator.readthedocs.io/
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1433
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:71
+  - B2AI_TOPIC:15
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: MNI ICBM152 nonlinear brain templates, the population-average MRI volumes
+    that define MNI stereotaxic space
+  is_open: true
+  name: MNI ICBM152
+  purpose_detail: The MNI ICBM152 templates are population-average MRI brain volumes
+    that define Montreal Neurological Institute (MNI) stereotaxic space, the reference
+    space most used to normalize human brain MRI, functional MRI, and PET data. The
+    current ICBM 2009 nonlinear set was built by iterative nonlinear coregistration
+    of scans of 152 young adults (aged 18 to 44 years) from the International Consortium
+    for Brain Mapping project. Six variants are distributed, 2009a, 2009b, and 2009c,
+    each symmetric and asymmetric, at 1 mm or 0.5 mm resolution, with T1-weighted,
+    T2-weighted, and proton density averages and, for the 1 mm versions, tissue probability
+    maps and brain, eye, and face masks. Files are released in MINC1, MINC2, and NIfTI
+    formats by the McConnell Brain Imaging Centre at the Montreal Neurological Institute
+    under a permissive notice that allows use, copying, and redistribution without
+    fee. The MNI152 variants are also served through TemplateFlow, and fMRIPrep normalizes
+    to MNI152NLin2009cAsym by default.
+  related_to:
+  - B2AI_STANDARD:1434
+  - B2AI_STANDARD:1435
+  - B2AI_STANDARD:193
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1452
+  - B2AI_STANDARD:1415
+  - B2AI_STANDARD:1450
+  - B2AI_STANDARD:1456
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:253
+  url: https://nist.mni.mcgill.ca/icbm-152-nonlinear-atlases-2009/
+  publication:
+    ref_url: https://doi.org/10.1016/j.neuroimage.2010.07.033
+    ref_title: Unbiased average age-appropriate atlases for pediatric studies
+    ref_authors:
+    - Fonov V
+    - Evans AC
+    - Botteron K
+    - Almli CR
+    - McKinstry RC
+    - Collins DL
+    ref_publication_year: 2011
+    ref_journal: NeuroImage
+  has_application:
+  - id: B2AI_APP:634
+    category: B2AI:Application
+    name: Interpretable deep learning for Alzheimer disease classification from MNI152-registered
+      MRI
+    description: Qiu and colleagues built a deep learning framework that links a fully
+      convolutional network, which produces voxel-level maps of Alzheimer disease
+      probability from local brain structure, to a multilayer perceptron that combines
+      these maps with age, sex, and Mini-Mental State Examination score. All input
+      MRI scans were registered to the MNI152 ICBM 2009c nonlinear symmetric template
+      with FSL FLIRT before training, so the network operates on images in MNI space.
+      The model was trained on 417 ADNI participants and validated on the AIBL (n
+      = 382), Framingham Heart Study (n = 102), and NACC (n = 582) cohorts, with mean
+      areas under the curve of 0.996, 0.974, 0.876, and 0.954. It exceeded the diagnostic
+      performance of a team of 11 practicing neurologists.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1093/brain/awaa137
+      ref_title: Development and validation of an interpretable deep learning framework
+        for Alzheimer’s disease classification
+      ref_authors:
+      - Qiu S
+      - Joshi PS
+      - Miller MI
+      - Xue C
+      - Zhou X
+      - Karjadi C
+      - Chang GH
+      - Joshi AS
+      - Dwyer B
+      - Zhu S
+      - Kaku M
+      - Zhou Y
+      - Alderazi YJ
+      - Swaminathan A
+      - Kedar S
+      - Saint-Hilaire MH
+      - Auerbach SH
+      - Yuan J
+      - Sartor EA
+      - Au R
+      - Kolachalama VB
+      ref_publication_year: 2020
+      ref_journal: Brain
