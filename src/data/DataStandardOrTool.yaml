@@ -77388,3 +77388,87 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:242
   url: https://isip.piconepress.com/projects/nedc/html/tuh_eeg/
+- id: B2AI_STANDARD:1409
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:54
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: NeuroElectroMagnetic data Archive and tools Resource, an open archive
+    and analysis gateway for EEG, MEG, and iEEG data
+  formal_specification: https://github.com/nemarDatasets
+  has_application:
+  - id: B2AI_APP:612
+    category: B2AI:Application
+    name: Window leakage audit of EEG classifiers on a NEMAR Parkinson disease cohort
+    description: This study measured how splitting EEG windows from the same participant
+      across training and test sets inflates classifier performance, using an ADHD
+      cohort and a Parkinson disease cohort of 149 adults whose resting EEG was obtained
+      from NEMAR (OpenNeuro ds004584). Random forest, CNN-LSTM, EEGNet, and other
+      deep models were trained on 2-second windows harmonized to 18 channels at 128
+      Hz. Random-window splits gave 92.02% balanced accuracy for Parkinson disease,
+      which fell to 56.17% when participants were held out, and EEGNet reached the
+      best participant-disjoint balanced accuracy of 63.75%.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fninf.2026.1930795
+      ref_title: 'Window leakage in clinical EEG machine learning: matched subject-independent
+        evaluation across ADHD and Parkinson cohorts'
+      ref_authors:
+      - Aggul B
+      ref_publication_year: 2026
+      ref_journal: Frontiers in Neuroinformatics
+  has_relevant_organization:
+  - B2AI_ORG:245
+  - B2AI_ORG:154
+  is_open: true
+  name: NEMAR
+  publication:
+    ref_url: https://doi.org/10.1093/database/baac096
+    ref_title: 'NEMAR: an open access data, tools and compute resource operating on
+      neuroelectromagnetic data'
+    ref_authors:
+    - Delorme A
+    - Truong D
+    - Youn C
+    - Sivagnanam S
+    - Stirm C
+    - Yoshimoto K
+    - Poldrack RA
+    - Majumdar A
+    - Makeig S
+    ref_publication_year: 2022
+    ref_journal: Database
+  purpose_detail: NEMAR (NeuroElectroMagnetic data Archive and tools Resource) is
+    an open archive and gateway for finding, viewing, assessing, and analyzing human
+    neurophysiology data, including EEG, MEG, intracranial EEG, and EMG. It mirrors
+    electrophysiology datasets from OpenNeuro, which are organized in the Brain Imaging
+    Data Structure (BIDS) and often annotated with Hierarchical Event Descriptors
+    (HED), and adds data quality reports and visualizations. NEMAR is a project of
+    the Swartz Center for Computational Neuroscience (SCCN) and the San Diego Supercomputer
+    Center at the University of California San Diego, funded by the National Institute
+    of Mental Health (R24MH120037), and it is an NIH BRAIN Initiative data archive.
+    In December 2026 it listed 941 datasets with about 44,000 participants and 68.3
+    TB of data. Browsing and downloading are open to all, and an account is needed
+    only to upload. The site states that the repository is under review for potential
+    modification in compliance with Administration directives.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:1367
+  - B2AI_STANDARD:1402
+  - B2AI_STANDARD:1414
+  - B2AI_STANDARD:1410
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:243
+  - B2AI_ORG:244
+  url: https://nemar.org/
