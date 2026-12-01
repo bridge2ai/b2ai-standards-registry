@@ -81421,3 +81421,136 @@ data_standardortools_collection:
   - B2AI_STANDARD:1421
   requires_registration: false
   url: https://nilearn.github.io/
+- id: B2AI_STANDARD:1457
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:22
+  - B2AI_TOPIC:49
+  - B2AI_TOPIC:59
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Software platform for reproducible processing and analysis of clinical
+    neuroimaging studies
+  formal_specification: https://github.com/aramis-lab/clinica
+  has_application:
+  - id: B2AI_APP:655
+    category: B2AI:Application
+    name: Reproducible evaluation of convolutional neural networks for Alzheimer's
+      disease classification
+    description: This work reviewed more than 30 published studies that applied convolutional
+      neural networks to Alzheimer's disease classification from anatomical MRI and
+      found that over half may have suffered from data leakage. The authors extended
+      an open-source framework that converts ADNI, AIBL and OASIS data to BIDS and
+      provides preprocessing, CNN architectures and evaluation procedures, and integrated
+      its general-purpose tools into Clinica. With it they compared 2D slice, 3D patch,
+      region-of-interest and 3D subject-level CNNs on test sets held out until peer
+      review ended. The 3D approaches performed similarly, the 2D approach did worse,
+      and no CNN outperformed a support vector machine on voxel-based features.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1016/j.media.2020.101694
+      ref_title: 'Convolutional neural networks for classification of Alzheimer''s
+        disease: Overview and reproducible evaluation'
+      ref_authors:
+      - Wen J
+      - Thibeau-Sutre E
+      - Diaz-Melo M
+      - Samper-González J
+      - Routier A
+      - Bottani S
+      - Dormont D
+      - Durrleman S
+      - Burgos N
+      - Colliot O
+      ref_publication_year: 2020
+      ref_journal: Medical Image Analysis
+  - id: B2AI_APP:656
+    category: B2AI:Application
+    name: Deep learning detection of frontotemporal dementia built with Clinica and
+      MONAI
+    description: This study developed a computer-aided diagnosis tool for frontotemporal
+      dementia from 3D T1-weighted MRI in the NIFD database, combining Clinica and
+      MONAI to standardize the workflow. T1-weighted images were affinely registered
+      to MNI space with the Clinica t1-linear pipeline before training a deep learning
+      classifier in MONAI. The model reached 0.80 accuracy, sensitivity of 1, specificity
+      of 0.6 and an AUC of 0.86. Attention maps showed that its decisions relied on
+      brain regions typical of frontotemporal dementia.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3390/life12070947
+      ref_title: A Reproducible Deep-Learning-Based Computer-Aided Diagnosis Tool
+        for Frontotemporal Dementia Using MONAI and Clinica Frameworks
+      ref_authors:
+      - Termine A
+      - Fabrizio C
+      - Caltagirone C
+      - Petrosini L
+      - Frontotemporal Lobar Degeneration Neuroimaging Initiative
+      ref_publication_year: 2022
+      ref_journal: Life
+  has_relevant_organization:
+  - B2AI_ORG:263
+  - B2AI_ORG:252
+  is_open: true
+  name: Clinica
+  publication:
+    ref_url: https://doi.org/10.3389/fninf.2021.689675
+    ref_title: 'Clinica: An Open-Source Software Platform for Reproducible Clinical
+      Neuroscience Studies'
+    ref_authors:
+    - Routier A
+    - Burgos N
+    - Díaz M
+    - Bacci M
+    - Bottani S
+    - El-Rifai O
+    - Fontanella S
+    - Gori P
+    - Guillon J
+    - Guyot A
+    - Hassanaly R
+    - Jacquemont T
+    - Lu P
+    - Marcoux A
+    - Moreau T
+    - Samper-González J
+    - Teichmann M
+    - Thibeau-Sutre E
+    - Vaillant G
+    - Wen J
+    - Wild A
+    - Habert MO
+    - Durrleman S
+    - Colliot O
+    ref_publication_year: 2021
+    ref_journal: Frontiers in Neuroinformatics
+  purpose_detail: Clinica is an open source software platform for clinical neuroimaging
+    research. It provides converters that reorganize public cohorts such as ADNI,
+    AIBL, OASIS, OASIS-3, NIFD, UK Biobank and HABS into the Brain Imaging Data Structure
+    (BIDS), together with clinical and demographic data. It then runs standardized
+    pipelines for anatomical MRI, diffusion MRI and PET, built on tools such as SPM,
+    FreeSurfer, ANTs and FSL through Nipype, and writes results in a BIDS-like structure
+    called CAPS. Clinica has also included surface-based statistics and classical
+    machine learning modules. It was developed by the ARAMIS team of the Paris Brain
+    Institute and Inria and is released under the MIT license. Version 0.12.0 was
+    released in October 2026. It is the base of ClinicaDL, a companion library for
+    reproducible deep learning on neuroimaging, and is widely used to prepare Alzheimer's
+    disease cohorts for classification studies.
+  related_to:
+  - B2AI_STANDARD:33
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1413
+  - B2AI_STANDARD:1445
+  - B2AI_STANDARD:1446
+  - B2AI_STANDARD:1447
+  - B2AI_STANDARD:1450
+  - B2AI_STANDARD:1451
+  - B2AI_STANDARD:788
+  requires_registration: false
+  url: https://www.clinica.run/
