@@ -76190,3 +76190,37 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:232
   url: https://plexon.com/
+- id: B2AI_STANDARD:1394
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  contribution_date: '2026-12-01'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Neuroscan CNT, the continuous EEG file format of Compumedics Neuroscan
+    acquisition software
+  is_open: false
+  name: Neuroscan CNT
+  publication:
+    ref_url: ''
+  purpose_detail: The Neuroscan CNT format stores continuous EEG recorded with Compumedics
+    Neuroscan amplifiers and acquisition software. A CNT file contains a header with
+    recording parameters, channel names and two-dimensional electrode coordinates,
+    followed by the sample data as 16-bit or 32-bit integers and the recorded events.
+    The format is proprietary to Compumedics, and no public specification was located.
+    Open readers are available in EEGLAB (loadcnt), FieldTrip and MNE-Python (read_raw_cnt),
+    which works out the sample width from the file header. The unrelated ANT Neuro
+    EEProbe format also uses the .cnt extension, so readers must tell the two apart.
+    Raw EEG in CNT format still appears in openly shared EEG datasets.
+  related_to:
+  - B2AI_STANDARD:105
+  - B2AI_STANDARD:1401
+  - B2AI_STANDARD:1402
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:233
+  url: https://compumedicsneuroscan.com/
