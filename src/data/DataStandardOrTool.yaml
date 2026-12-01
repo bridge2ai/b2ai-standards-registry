@@ -2167,11 +2167,56 @@ data_standardortools_collection:
     - Poldrack RA
     ref_publication_year: 2016
     ref_journal: Sci Data
-  purpose_detail: The Brain Imaging Data Structure (BIDS) is a simple and intuitive
-    way to organize and describe data. This document defines the BIDS specification,
-    which provides many details to help implement the standard. It includes the core
-    specification as well as many extensions to specific brain imaging modalities,
-    and increasingly also to other kinds of data.
+  purpose_detail: The Brain Imaging Data Structure (BIDS) is a community standard
+    for organizing and describing neuroimaging and related data, using a fixed directory
+    hierarchy, file names built from key-value entities, JSON sidecar metadata and
+    TSV tables. The specification covers MRI (anatomical, functional, diffusion and
+    field map data, arterial spin labeling and quantitative MRI) and, through merged
+    extensions, MEG, EEG, intracranial EEG, PET, microscopy, near-infrared spectroscopy,
+    genetic descriptors, motion capture, MR spectroscopy (stored as NIfTI-MRS), electromyography
+    and eye tracking; version 1.11.0 (February 2026) also added an Atlases extension
+    for atlas and parcellation files. BIDS Derivatives conventions describe processed
+    outputs such as preprocessed images, surfaces and segmentations, and events can
+    be annotated with Hierarchical Event Descriptors (HED). The specification and
+    its machine-readable schema are maintained by the BIDS community on GitHub under
+    CC BY 4.0; the current release is v1.11.2 (September 2026). Datasets are checked
+    with the BIDS Validator, shared through archives such as OpenNeuro and processed
+    by BIDS Apps.
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:1367
+  - B2AI_STANDARD:1387
+  - B2AI_STANDARD:1388
+  - B2AI_STANDARD:1414
+  - B2AI_STANDARD:1424
+  - B2AI_STANDARD:1431
+  - B2AI_STANDARD:1432
+  - B2AI_STANDARD:1390
+  - B2AI_STANDARD:1391
+  - B2AI_STANDARD:1401
+  - B2AI_STANDARD:1402
+  - B2AI_STANDARD:1403
+  - B2AI_STANDARD:1404
+  - B2AI_STANDARD:1409
+  - B2AI_STANDARD:1410
+  - B2AI_STANDARD:1416
+  - B2AI_STANDARD:1418
+  - B2AI_STANDARD:1419
+  - B2AI_STANDARD:1422
+  - B2AI_STANDARD:1425
+  - B2AI_STANDARD:1429
+  - B2AI_STANDARD:1434
+  - B2AI_STANDARD:1439
+  - B2AI_STANDARD:1441
+  - B2AI_STANDARD:1442
+  - B2AI_STANDARD:1443
+  - B2AI_STANDARD:1451
+  - B2AI_STANDARD:1452
+  - B2AI_STANDARD:1453
+  - B2AI_STANDARD:1455
+  - B2AI_STANDARD:1456
+  - B2AI_STANDARD:1457
+  - B2AI_STANDARD:1458
   requires_registration: false
   url: https://bids-specification.readthedocs.io/en/stable/
   has_application:
@@ -13061,9 +13106,9 @@ data_standardortools_collection:
   contributor_github_name: caufieldjh
   contributor_name: Harry Caufield
   contributor_orcid: ORCID:0000-0001-5705-7831
-  description: Medical Imaging NetCDF (Minc) format
+  description: Medical Imaging NetCDF (MINC) format
   is_open: true
-  name: MNC
+  name: MINC
   publication:
     ref_url: https://doi.org/10.3389/fninf.2016.00035
     ref_title: 'MINC 2.0: A Flexible Format for Multi-Modal Images'
@@ -13084,8 +13129,24 @@ data_standardortools_collection:
     - Evans AC
     ref_publication_year: 2016
     ref_journal: Front. Neuroinform.
-  purpose_detail: A system for flexible, self-documenting representation of neuroscientific
-    imaging data with arbitrary orientation and dimensionality.
+  purpose_detail: MINC (Medical Imaging NetCDF) is a file format, programming library
+    and set of tools for medical and neuroscientific images, developed since 1992
+    at the McConnell Brain Imaging Centre (BIC) of the Montreal Neurological Institute,
+    McGill University. A MINC file holds a multidimensional image with named dimensions
+    of arbitrary number and orientation, world coordinate information, and a self-documenting
+    header that records acquisition attributes, vendor-specific scanner settings and
+    an explicit processing history. The original format, MINC1, was built on netCDF.
+    MINC 2.0, created in the early 2000s and described in a 2016 paper, moved storage
+    to HDF5 and added 64-bit file sizes and internal compression. The libminc library
+    and the minc-toolkit (minc-toolkit-v2, GPL-3.0; latest tag 1.9.18.4, 2023) provide
+    conversion, registration and analysis programs, and MINC underlies BIC processing
+    pipelines such as CIVET. NiBabel reads both MINC1 and MINC2 files.
+  related_to:
+  - B2AI_STANDARD:233
+  - B2AI_STANDARD:339
+  - B2AI_STANDARD:353
+  - B2AI_STANDARD:1454
+  - B2AI_STANDARD:1433
   requires_registration: false
   url: https://en.wikibooks.org/wiki/MINC/SoftwareDevelopment/MINC2.0_File_Format_Reference
   has_application:
