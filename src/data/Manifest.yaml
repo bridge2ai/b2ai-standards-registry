@@ -134,9 +134,14 @@ manifest_collection:
   organization: B2AI_ORG:114
   datasets:
   - B2AI_DATA:2
+  - B2AI_DATA:114
+  - B2AI_DATA:121
+  - B2AI_DATA:122
+  - B2AI_DATA:123
   data_parts:
   - data_part_name: WGS - Level 1
-    data_part_description: Whole genome sequencing raw reads and metadata.
+    data_part_description: Whole genome sequencing raw reads and metadata. Not included
+      in the downloadable dataset releases; available only under a Data Use Agreement.
     standards_and_tools:
     - B2AI_STANDARD:111
     uses_data_substrates:
@@ -202,6 +207,14 @@ manifest_collection:
     concerns_data_topics:
     - B2AI_TOPIC:4
     - B2AI_TOPIC:44
+    anatomy:
+    - UBERON:0000468
+  - data_part_name: Electronic health records
+    data_part_description: Electronic health record data for study participants. Not
+      included in the downloadable dataset releases; available only under a Data Use
+      Agreement.
+    concerns_data_topics:
+    - B2AI_TOPIC:9
     anatomy:
     - UBERON:0000468
   - data_part_name: Clinical labs
@@ -401,6 +414,8 @@ manifest_collection:
   - data_part_name: Environmental data
     data_part_description: Patient environment and air quality data. Includes temperature,
       humidity, oxygen, particle, and other measures of the environment.
+    standards_and_tools:
+    - B2AI_STANDARD:895
     concerns_data_topics:
     - B2AI_TOPIC:11
     anatomy:
