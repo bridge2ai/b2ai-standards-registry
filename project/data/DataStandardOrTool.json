@@ -67312,6 +67312,1668 @@
         "ref_journal": "Computer Methods and Programs in Biomedicine"
       },
       "formal_specification": "https://github.com/TorchIO-project/torchio"
+    },
+    {
+      "id": "B2AI_STANDARD:1461",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "FAIRhub",
+      "description": "FAIRhub data management and sharing platform for FAIR and AI-ready biomedical datasets",
+      "related_to": [
+        "B2AI_STANDARD:903"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "dataregistry",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:55",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:137"
+      ],
+      "purpose_detail": "FAIRhub is a web platform for managing, curating, and sharing clinical and biomedical research datasets so that they are FAIR (Findable, Accessible, Interoperable, Reusable) and ready for AI analysis. It is developed by the FAIR Data Innovations Hub at the California Medical Innovations Institute as part of the AI-READI project. The public site at fairhub.io lists published datasets with DataCite DOIs under the 10.60775 prefix, descriptive metadata, and access request workflows, while the companion data management application (fairhub-app) supports study setup, uploads, and versioned releases. Source code for both components is MIT licensed on GitHub. Browsing dataset landing pages is open, but downloading controlled datasets requires signing in and agreeing to the data use terms. AI-READI uploads its processed study data to FAIRhub at regular intervals and distributes its dataset releases through the platform.",
+      "is_open": true,
+      "requires_registration": true,
+      "url": "https://fairhub.io/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/fairdataihub/fairhub.io",
+      "responsible_organization": [
+        "B2AI_ORG:137",
+        "B2AI_ORG:114"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1462",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "pyfairdatatools",
+      "description": "Python package for the FAIR data tools of FAIRhub",
+      "related_to": [
+        "B2AI_STANDARD:903",
+        "B2AI_STANDARD:324"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:55",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:137"
+      ],
+      "purpose_detail": "pyfairdatatools is an open-source Python package that implements the FAIR data tooling behind the FAIRhub platform. It is developed by the FAIR Data Innovations Hub for the AI-READI project and distributed on PyPI under the MIT license (version 1.0.3, January 2026). The package bundles JSON schemas for the Clinical Dataset Structure metadata files (dataset_description, study_description, readme, participants, datatype dictionary, and folder structure) and provides functions to validate those files, generate them in JSON, XML, or text form, validate and write license files by SPDX identifier, build study descriptions from ClinicalTrials.gov records, and convert dataset descriptions into DataCite metadata payloads. No registration is needed to install or use it. The AI-READI FAIRhub publishing pipeline calls pyfairdatatools to convert dataset descriptions for DataCite DOI registration.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://ai-readi.github.io/pyfairdatatools/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/AI-READI/pyfairdatatools",
+      "responsible_organization": [
+        "B2AI_ORG:137",
+        "B2AI_ORG:114"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1463",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "FIT",
+      "description": "Flexible and Interoperable Data Transfer protocol and file format",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:18",
+        "B2AI_TOPIC:39",
+        "B2AI_TOPIC:79"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:266"
+      ],
+      "purpose_detail": "FIT (Flexible and Interoperable Data Transfer) is a compact binary protocol and file format designed by Garmin for storing and sharing data from sport, fitness, and health devices. Its profile defines message templates for activities, sessions, laps, records, monitoring data, heart rate, sleep, workouts, and courses, and files are extensible with developer-defined fields. Garmin publishes the protocol documentation and the FIT SDK, with libraries for C, C++, C#, Java, JavaScript, Objective-C, Python, and Swift, royalty-free under the FIT Protocol License Agreement, a restrictive Garmin license that limits redistribution and requires conformance to the protocol, not an open-source license. The SDK is updated frequently (Python SDK 21.223.0 released December 2026). FIT is the native export format of Garmin wearables and is read by many third-party fitness platforms. AI-READI extracts data from participants' Garmin Vivosmart 5 devices as compressed FIT files before converting them for release.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://developer.garmin.com/fit/overview/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://developer.garmin.com/fit/protocol/",
+      "responsible_organization": [
+        "B2AI_ORG:266"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1464",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "ICD-10-PCS",
+      "description": "International Classification of Diseases, Tenth Revision, Procedure Coding System",
+      "related_to": [
+        "B2AI_STANDARD:174"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "codesystem",
+        "clinicaldata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:4",
+        "B2AI_TOPIC:9"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:17"
+      ],
+      "purpose_detail": "ICD-10-PCS (International Classification of Diseases, Tenth Revision, Procedure Coding System) is the United States code system for reporting procedures performed in hospital inpatient settings. It was developed under contract for the Centers for Medicare and Medicaid Services (CMS), which maintains it through the ICD-10 Coordination and Maintenance Committee, and it replaced ICD-9-CM Volume 3 procedure codes on October 1, 2015. Each code has seven alphanumeric characters; in the Medical and Surgical section the positions encode section, body system, root operation, body part, approach, device, and qualifier. The FY 2027 set has roughly 79,000 codes. CMS releases updated code tables, index, and guidelines each fiscal year (FY 2027 files took effect October 1, 2026), and the files are free to download without registration. AI-READI lists ICD-10-PCS among the source vocabularies for procedure_occurrence records in its OMOP-based EHR data acquisition pipeline.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:17"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1465",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "ROR",
+      "description": "Research Organization Registry",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:64"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:268"
+      ],
+      "purpose_detail": "ROR (Research Organization Registry) is a community-led registry of open persistent identifiers for research organizations, operated jointly by the California Digital Library, Crossref, and DataCite. It launched in 2019 seeded from GRID data and now holds well over 100,000 records, each with a ROR ID of the form https://ror.org/0xxxxxxxx plus names, aliases, acronyms, location, links, external identifiers (GRID, ISNI, Wikidata, Crossref Funder ID), and parent and child relationships. Records follow a versioned JSON schema (v2 is the current default), are curated through a public request process, and are released openly through a REST API and regular data dumps on Zenodo. Use requires no registration, though optional client IDs raise API rate limits. AI-READI uses ROR as an organization identifier scheme in its Clinical Dataset Structure dataset_description schema and in FAIRhub dataset metadata.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://ror.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.6087/kcse.192",
+        "ref_title": "Solutions for identification problems: a look at the Research Organization Registry",
+        "ref_authors": [
+          "Lammey R"
+        ],
+        "ref_publication_year": 2020,
+        "ref_journal": "Science Editing"
+      },
+      "formal_specification": "https://github.com/ror-community/ror-schema",
+      "responsible_organization": [
+        "B2AI_ORG:268"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1466",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "SPDX License List",
+      "description": "Software Package Data Exchange License List of standardized license identifiers",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "codesystem"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:40",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:64"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:196"
+      ],
+      "purpose_detail": "The SPDX License List is a curated list of licenses and license exceptions commonly used for open and collaborative software, data, hardware, and documentation. It is maintained by the SPDX Legal Team of the Software Package Data Exchange (SPDX) project, hosted by the Linux Foundation, and forms part of the SPDX Specification (published as ISO/IEC 5962). Each entry has a standardized short identifier (such as MIT, Apache-2.0, or CC-BY-4.0), a full name, vetted license text with matching guidelines markup, and a canonical permanent URL. The XML source lives on GitHub, generated JSON, RDF, and HTML formats are published at spdx.org, and releases are versioned (3.29, September 2026). The list is freely available without registration. The AI-READI Clinical Dataset Structure dataset_description schema directs data providers to SPDX identifiers when stating dataset licenses.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://spdx.org/licenses/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/spdx/license-list-XML",
+      "responsible_organization": [
+        "B2AI_ORG:196"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1467",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "scikit-learn",
+      "description": "scikit-learn, machine learning in Python",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "machinelearningframework",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:58",
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:74"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116",
+        "B2AI_ORG:117",
+        "B2AI_ORG:252"
+      ],
+      "purpose_detail": "scikit-learn is an open-source Python library for classical machine learning built on NumPy and SciPy. It provides a consistent estimator API for classification, regression, clustering, dimensionality reduction, model selection, cross-validation, hyperparameter search, preprocessing, feature extraction, and evaluation metrics, with implementations such as random forests, gradient boosting, support vector machines, and linear models. The project began in 2007 as a Google Summer of Code project; INRIA researchers took leadership and made the first public release in February 2010, and it is now maintained by an international community of core developers. It is distributed under the BSD 3-Clause license through PyPI and conda without registration; version 1.10.0 was released in December 2026. All four Bridge2AI Grand Challenges list scikit-learn as a dependency in their analysis and data-loading code, and CM4AI used its random forest implementation in published analyses.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://scikit-learn.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1145/2786984.2786995",
+        "ref_title": "Scikit-learn: Machine Learning Without Learning the Machinery",
+        "ref_authors": [
+          "Varoquaux G",
+          "Buitinck L",
+          "Louppe G",
+          "Grisel O",
+          "Pedregosa F",
+          "Mueller A"
+        ],
+        "ref_publication_year": 2015,
+        "ref_journal": "GetMobile: Mobile Computing and Communications"
+      },
+      "formal_specification": "https://github.com/scikit-learn/scikit-learn",
+      "responsible_organization": [
+        "B2AI_ORG:252"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1468",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Sierra ECG XML",
+      "description": "Philips Sierra ECG XML format for resting 12-lead electrocardiograms",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:10",
+        "B2AI_TOPIC:37",
+        "B2AI_TOPIC:79"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:267"
+      ],
+      "purpose_detail": "Sierra ECG XML is the proprietary XML format that Philips PageWriter TC series cardiographs and Philips ECG management systems use to export resting 12-lead electrocardiograms. A file holds patient and order data, acquisition settings, device and software identifiers, interpretive statements and global and per-lead measurements from the Philips DXL algorithm, and Base64-encoded waveform data, usually compressed with the Philips XLI scheme. Schema versions include 1.03, 1.04, and 1.04.01. Philips defines and controls the format and no public Philips specification was found; the open-source sierra-ecg-tools project (MIT license) offers community XSD copies and readers for Python, C, C#, Java, and JavaScript. AI-READI exports ECGs from a Philips PageWriter TC30 in this compressed XML format (PhilipsECG 1.04.01) before converting key fields and waveforms to WFDB.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://www.philips.com/healthcare/product/HC989803184921/-",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/sixlettervariables/sierra-ecg-tools",
+      "responsible_organization": [
+        "B2AI_ORG:267"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1469",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "All of Us PPI",
+      "description": "All of Us Participant Provided Information (PPI) vocabulary",
+      "related_to": [
+        "B2AI_STANDARD:243",
+        "B2AI_STANDARD:730"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "codesystem"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:31",
+        "B2AI_TOPIC:29",
+        "B2AI_TOPIC:53"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:76",
+        "B2AI_ORG:269"
+      ],
+      "purpose_detail": "The Participant Provided Information (PPI) vocabulary is a custom vocabulary created by the NIH All of Us Research Program to encode the content of its participant surveys, such as The Basics, Lifestyle, Overall Health, and Social Determinants of Health, within the OMOP Common Data Model. It supplies concepts for survey modules, questions, and answer choices, together with special codes such as PMI_SKIP for items a participant saw but chose not to answer. PPI is distributed with the OHDSI Standardized Vocabularies under the vocabulary id PPI and can be browsed freely in ATHENA, while downloading vocabulary bundles requires a free ATHENA account. All of Us stores survey answers in the OMOP observation table using these concepts. AI-READI uses PPI answer codes, for example SDOH_9, in its REDCap value-set mappings that translate survey responses to OMOP.",
+      "is_open": true,
+      "requires_registration": true,
+      "url": "https://athena.ohdsi.org/search-terms/terms?vocabulary=PPI",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:269"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1470",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "SP-X DICOM Converter",
+      "description": "Heidelberg Engineering SP-X DICOM Converter for SPECTRALIS imaging data",
+      "related_to": [
+        "B2AI_STANDARD:98"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "eyedata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:24",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:79"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:270"
+      ],
+      "purpose_detail": "SP-X DICOM Converter (SP-X_DICOM_Converter.exe) is a proprietary Windows command-line utility from Heidelberg Engineering, the German maker of the SPECTRALIS optical coherence tomography (OCT) and retinal imaging platform. It converts SPECTRALIS exports, including OCT angiography (OCTA) acquisitions, from Heidelberg's native format into DICOM files so they can be read by standard imaging software. The tool is distributed by Heidelberg Engineering to its customers and is not publicly downloadable or openly licensed, and no public specification or product page describing it was found; Heidelberg's broader DICOM support is provided through its HEYEX image management software. AI-READI's fairhub-pipeline wraps this converter in Python, PowerShell, and batch scripts that batch-convert SPECTRALIS subject and session folders to DICOM, and notes that the converter itself must be obtained from Heidelberg Engineering.",
+      "is_open": false,
+      "requires_registration": true,
+      "url": "https://www.heidelbergengineering.com/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:270"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1471",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "SEMAPV",
+      "description": "Semantic Mapping Vocabulary",
+      "related_to": [
+        "B2AI_STANDARD:378"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:53",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:63"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:271"
+      ],
+      "purpose_detail": "The Semantic Mapping Vocabulary (SEMAPV) is a vocabulary of the processes, entities, and agents involved in creating and curating semantic mappings between terms. It is developed by the Mapping Commons community alongside the Simple Standard for Sharing Ontological Mappings (SSSOM), and supplies the terms used in the SSSOM mapping_justification field, such as semapv:ManualMappingCuration, semapv:LexicalMatching, and semapv:LogicalReasoning, along with terms for pre- and post-processing steps. SEMAPV is published as OWL and TSV files in a public GitHub repository under the CC0 1.0 public domain dedication, with dated releases (for example v2026-06-02) and an archived Zenodo record; its maintainers describe it as still in beta. AI-READI's clinical OMOP concept map documentation states that every mapping row carries the justification semapv:ManualMappingCuration.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://mapping-commons.github.io/semantic-mapping-vocabulary/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/mapping-commons/semantic-mapping-vocabulary",
+      "responsible_organization": [
+        "B2AI_ORG:271"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1472",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Azure Storage Explorer",
+      "description": "Microsoft Azure Storage Explorer desktop client for Azure storage",
+      "related_to": [
+        "B2AI_STANDARD:790"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "cloudservice"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:61",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:56"
+      ],
+      "purpose_detail": "Azure Storage Explorer is a free desktop application from Microsoft for managing data held in Azure Storage accounts. It runs on Windows, macOS, and Linux and lets users upload, download, copy, and organize data in blob containers, file shares, queues, tables, and Azure Data Lake Storage, and manage access through shared access signatures, access control lists, and CORS rules. The application is free to download, but it is proprietary software and working with data requires an Azure account or access granted by an account holder. Microsoft uses a public GitHub repository for issues and release notes; version 1.47.1 was released in November 2026. The AI-READI dataset paper lists data transfer to Azure Storage Explorer among the access functions of its data platform.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://azure.microsoft.com/en-us/products/storage/storage-explorer",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:56"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1473",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Docker",
+      "description": "Docker container platform",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:61",
+        "B2AI_TOPIC:59"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116",
+        "B2AI_ORG:272"
+      ],
+      "purpose_detail": "Docker is a platform for building, distributing, and running software in containers, which package an application together with its libraries and configuration so that it runs the same way on different machines. Images are defined in a Dockerfile, built in layers, and shared through registries such as Docker Hub. Docker, Inc. maintains the Docker tools; the core container engine is developed as the open-source Moby project under the Apache 2.0 license, with releases such as Docker Engine 29.10.2 in December 2026, while Docker Desktop is free for personal and small-business use and requires a paid subscription for larger organizations. AI-READI, CHoRUS, and CM4AI each publish Dockerfiles or Docker images for their software, for example the CHoRUS chorus-etl image used for data quality checks at contributing sites.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.docker.com/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/moby/moby",
+      "responsible_organization": [
+        "B2AI_ORG:272"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1474",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "GitHub",
+      "description": "GitHub code hosting and collaboration platform",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "cloudservice"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:61"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116",
+        "B2AI_ORG:117",
+        "B2AI_ORG:273",
+        "B2AI_ORG:56"
+      ],
+      "purpose_detail": "GitHub is a web-based platform for hosting Git version-control repositories and collaborating on software and documentation. Beyond code hosting it provides issue tracking, pull requests and code review, project boards, wikis, GitHub Pages static websites, GitHub Actions continuous integration, and package and release hosting. GitHub is operated by GitHub, Inc., a subsidiary of Microsoft since 2018. The service is proprietary; public repositories can be browsed and cloned without an account, while creating repositories or contributing requires a free or paid account. All four Bridge2AI Grand Challenges host their code on GitHub, including AI-READI's EHR data acquisition code, the CHoRUS StandardsModule and its issue tracker, the CM4AI Cell Maps toolkit source code, and the Bridge2AI-Voice b2aiprep package.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://github.com/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:273"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1475",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "NumPy",
+      "description": "NumPy, the fundamental package for array computing in Python",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:74"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "NumPy is the core open-source Python library for numerical computing. It provides the n-dimensional array object, vectorized mathematical operations, broadcasting, linear algebra, Fourier transforms, and random number generation, and its array interface underlies most of the scientific Python ecosystem, including pandas, SciPy, and scikit-learn. NumPy is developed by a community of maintainers as a fiscally sponsored project of NumFOCUS and is released under a BSD-style license; the 2.x series began in 2024 and version 2.5.5 was released in November 2026. It is installed from PyPI or conda-forge without registration. AI-READI, CHoRUS, and CM4AI list NumPy as a dependency of their software, for example the AI-READI retinal imaging code, the CHoRUS waveform tools, and the CM4AI cellmaps_image_embedding package.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://numpy.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41586-020-2649-2",
+        "ref_title": "Array programming with NumPy",
+        "ref_authors": [
+          "Harris CR",
+          "Millman KJ",
+          "van der Walt SJ",
+          "Gommers R",
+          "Virtanen P",
+          "Cournapeau D",
+          "Wieser E",
+          "Taylor J",
+          "Berg S",
+          "Smith NJ",
+          "Kern R",
+          "Picus M",
+          "Hoyer S",
+          "van Kerkwijk MH",
+          "Brett M",
+          "Haldane A",
+          "del Rio JF",
+          "Wiebe M",
+          "Peterson P",
+          "Gerard-Marchant P",
+          "Sheppard K",
+          "Reddy T",
+          "Weckesser W",
+          "Abbasi H",
+          "Gohlke C",
+          "Oliphant TE"
+        ],
+        "ref_publication_year": 2020,
+        "ref_journal": "Nature"
+      },
+      "formal_specification": "https://github.com/numpy/numpy"
+    },
+    {
+      "id": "B2AI_STANDARD:1476",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "PyPI",
+      "description": "Python Package Index",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:116",
+        "B2AI_ORG:274"
+      ],
+      "purpose_detail": "The Python Package Index (PyPI) is the official public repository of software packages for the Python programming language. It hosts source distributions and built wheels with their metadata, and tools such as pip and uv install packages from it by name and version. PyPI is operated by the Python Software Foundation, and its server software, Warehouse, is open source under the Apache 2.0 license. Anyone can search and download packages without an account, while publishing a package requires a PyPI account with two-factor authentication or a trusted publishing setup. CM4AI distributes each step of its Cell Maps toolkit, including the pipeline, as a PyPI package, and AI-READI publishes its pyfairdatatools library on PyPI.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://pypi.org/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/pypi/warehouse",
+      "responsible_organization": [
+        "B2AI_ORG:274"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1477",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "sierraecg",
+      "description": "sierraecg Python library for reading Philips Sierra ECG XML files",
+      "related_to": [
+        "B2AI_STANDARD:1468"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:10",
+        "B2AI_TOPIC:37",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:267"
+      ],
+      "purpose_detail": "sierraecg is an open-source Python library for reading electrocardiograms stored in the Philips Sierra ECG XML format exported by Philips PageWriter cardiographs and ECG management systems. It parses the XML, decodes the Base64 waveform data and decompresses the Philips XLI compression scheme, and returns the samples, duration, and sampling frequency of each lead, optionally with representative beats. The library is the Python part of the sierra-ecg-tools project written by Christopher Watford, which also offers readers in other languages; it is independent of Philips and released under the MIT license. Version 0.4.0 is available from PyPI without registration. AI-READI's fairhub-pipeline ECG converter imports read_file from sierraecg to load Philips ECG XML files before converting them to WFDB.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://pypi.org/project/sierraecg/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/sixlettervariables/sierra-ecg-tools"
+    },
+    {
+      "id": "B2AI_STANDARD:1478",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "wfdb-python",
+      "description": "WFDB Python package for physiologic waveform data",
+      "related_to": [
+        "B2AI_STANDARD:202"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:37",
+        "B2AI_TOPIC:10",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:57"
+      ],
+      "purpose_detail": "wfdb-python is the native Python implementation of the Waveform Database (WFDB) software package, maintained by the MIT Laboratory for Computational Physiology, the group behind PhysioNet. It reads, writes, plots, and processes physiologic signals and annotations in WFDB format, can stream records directly from PhysioNet, converts between WFDB and formats such as CSV, EDF, and WAV, and includes signal processing tools such as QRS detection and heart rate calculation. The package is distributed on PyPI as wfdb under the MIT license without registration; version 6.2.0 was released in December 2026. AI-READI uses wfdb in its fairhub-pipeline to convert ECG data to WFDB and in its example notebooks, and the CHoRUS waveform tools list wfdb as a dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://wfdb.readthedocs.io/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/MIT-LCP/wfdb-python",
+      "responsible_organization": [
+        "B2AI_ORG:57"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1479",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Becker & Hickl SDT",
+      "description": "Becker & Hickl SDT time-correlated single photon counting data file format",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat",
+        "eyedata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:24",
+        "B2AI_TOPIC:19"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "SDT is the binary data file format written by the SPCM data acquisition software of Becker & Hickl GmbH, a Berlin company that makes time-correlated single photon counting (TCSPC) electronics. An .sdt file stores the photon arrival-time histograms recorded per pixel and per detector channel together with the measurement setup, which makes it the raw data format for fluorescence lifetime imaging (FLIM) systems built on Becker & Hickl hardware, including the Heidelberg Engineering Spectralis fluorescence lifetime imaging ophthalmoscope (FLIO). The format is vendor-defined rather than an open standard; files are analyzed in the commercial SPCImage software, and independent open-source readers exist. It is not to be confused with the CDISC SDTM standard. AI-READI receives each FLIO measurement as an .sdt file plus an HTML measurement record, and its fairhub-pipeline includes a reader for the .sdt format that is used to convert the data to DICOM.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://www.becker-hickl.com/products/spcm-data-acquisition-software/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:275"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1480",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "IEEE 1752.1",
+      "description": "IEEE Standard for Open Mobile Health Data - Representation of Metadata, Sleep, and Physical Activity Measures",
+      "related_to": [
+        "B2AI_STANDARD:246"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "datamodel",
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:18",
+        "B2AI_TOPIC:39",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "IEEE 1752.1-2021 is an IEEE Standards Association standard that defines JSON schemas for representing mobile health data, covering shared metadata (such as time frames, units, and data provenance) together with sleep and physical activity measures such as step count and activity episodes. It was developed by the IEEE 1752 working group from the Open mHealth schemas, and data that conforms to it declares its schemas under the namespace ieee. The standard document is published by IEEE, and the JSON schemas themselves are distributed openly through the IEEE open-source repository for the 1752 working group. The standard is intended to let data from wearables and mobile apps be exchanged and combined in a consistent structure. AI-READI uses IEEE 1752.1 schemas (namespace ieee) to represent the physical activity data from its wearable activity monitor in the released dataset.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://standards.ieee.org/ieee/1752.1/6982/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1109/IEEESTD.2021.9540821",
+        "ref_title": "IEEE Standard for Open Mobile Health Data - Representation of Metadata, Sleep, and Physical Activity Measures"
+      },
+      "formal_specification": "https://opensource.ieee.org/omh/1752/",
+      "responsible_organization": [
+        "B2AI_ORG:44"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1481",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "SKOS",
+      "description": "Simple Knowledge Organization System",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "datamodel",
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:53",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:75"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115"
+      ],
+      "purpose_detail": "SKOS (Simple Knowledge Organization System) is a W3C data model and RDF vocabulary for representing thesauri, classification schemes, taxonomies, subject heading lists, and other controlled vocabularies on the web. It defines concepts, concept schemes, preferred and alternative labels, hierarchical relations (broader, narrower), and a set of mapping properties (exactMatch, closeMatch, broadMatch, narrowMatch, relatedMatch) for linking concepts across vocabularies. The SKOS Reference became a W3C Recommendation on 18 August 2009 and is freely available under W3C document terms without registration. The SKOS mapping properties are widely reused as mapping predicates, for example in SSSOM mapping sets. AI-READI and CHoRUS both use SKOS mapping predicates such as skos:exactMatch, skos:closeMatch, and skos:broadMatch to describe how their source concepts map to standard OMOP concepts.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.w3.org/2004/02/skos/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://www.w3.org/TR/skos-reference/",
+      "responsible_organization": [
+        "B2AI_ORG:99"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1482",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "CSV",
+      "description": "Comma-separated values file format",
+      "related_to": [
+        "B2AI_STANDARD:878"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat",
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:5"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "CSV (comma-separated values) is a plain-text tabular data format in which each line is a record and fields are separated by commas, with an optional header line and double quotes around fields that contain commas, quotes, or line breaks. The format long predates formal standardization; RFC 4180, published by the IETF in October 2005 as an informational RFC, documents the common format and registers the text/csv MIME type. CSV is openly specified, needs no registration, and is read and written by nearly all spreadsheet, database, statistics, and programming tools, although dialects differ in delimiters, quoting, and encoding. Metadata for CSV files can be added with companion standards such as CSVW. AI-READI releases environmental sensor and REDCap-derived clinical measurements as CSV files, and CHoRUS asks contributing sites to upload low-frequency numeric signals and other tabular data as CSV.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.rfc-editor.org/rfc/rfc4180",
+      "publication": {
+        "ref_url": "https://doi.org/10.17487/RFC4180",
+        "ref_title": "Common Format and MIME Type for Comma-Separated Values (CSV) Files",
+        "ref_authors": [
+          "Shafranovich Y"
+        ],
+        "ref_publication_year": 2005
+      },
+      "formal_specification": "https://www.rfc-editor.org/rfc/rfc4180",
+      "responsible_organization": [
+        "B2AI_ORG:45"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1483",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Docusaurus",
+      "description": "Docusaurus static documentation website generator",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:52"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115"
+      ],
+      "purpose_detail": "Docusaurus is an open-source static site generator for documentation websites, created and maintained by Meta (formerly Facebook) and released under the MIT license. Authors write pages in Markdown or MDX, and Docusaurus builds them with React into a static HTML site that supports versioned documentation, a blog, sidebar navigation, search integration, and internationalization. It is installed from npm as the @docusaurus packages, requires no registration, and the resulting site can be hosted on any static web server. The source code has been developed on GitHub since 2017, and version 3 is the current major release series (3.10.2 as of July 2026). AI-READI builds its dataset documentation site with Docusaurus (version 3), and CHoRUS writes its standard operating procedures in Markdown and publishes them as a website generated by Docusaurus.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://docusaurus.io/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/facebook/docusaurus",
+      "responsible_organization": [
+        "B2AI_ORG:55"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1484",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "JSON",
+      "description": "JavaScript Object Notation data interchange format",
+      "related_to": [
+        "B2AI_STANDARD:345"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat",
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:5"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "JSON (JavaScript Object Notation) is a lightweight, language-independent text format for structured data, built from objects (unordered name-value pairs), arrays, strings, numbers, booleans, and null. It is specified in parallel by IETF RFC 8259 (December 2017, an Internet Standard that also requires UTF-8 for exchanged JSON text) and by Ecma International as ECMA-404, and the json.org site gives the grammar. The format is openly specified, needs no registration, and is supported by parsers in essentially every programming language. Many other standards build on it, including JSON Schema for validation, JSON-LD for linked data, and Open mHealth and IEEE 1752.1 for mobile health data. AI-READI releases its continuous glucose monitor data, and other wearable device data, as JSON files.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.json.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.17487/RFC8259",
+        "ref_title": "The JavaScript Object Notation (JSON) Data Interchange Format",
+        "ref_publication_year": 2017
+      },
+      "formal_specification": "https://www.rfc-editor.org/rfc/rfc8259",
+      "responsible_organization": [
+        "B2AI_ORG:45"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1485",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Pillow",
+      "description": "Pillow Python imaging library, the maintained fork of the Python Imaging Library (PIL)",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "Pillow is an open-source Python library for opening, manipulating, and saving raster images in many file formats, including PNG, JPEG, TIFF, BMP, and GIF. It began in 2010 as a fork of the Python Imaging Library (PIL) by Fredrik Lundh and Secret Labs AB, started by Jeffrey A. Clark, and is maintained by a community of contributors through the python-pillow project on GitHub. Pillow provides image resizing, cropping, color-space conversion, filtering, and drawing, and is a common dependency for loading images into machine learning frameworks. It is released under the MIT-CMU license, is installed from PyPI with no registration, and reached version 13.0.0 in October 2026. AI-READI lists Pillow in the environment for its example notebooks, CM4AI requires it for its cell image embedding package, and the server component of the CHoRUS IVe repository lists it as a Python dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://python-pillow.github.io/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/python-pillow/Pillow"
+    },
+    {
+      "id": "B2AI_STANDARD:1486",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Python",
+      "description": "Python programming language",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116",
+        "B2AI_ORG:117"
+      ],
+      "purpose_detail": "Python is a general-purpose, interpreted, high-level programming language first released by Guido van Rossum in 1991. The language and its reference implementation, CPython, are developed openly by the Python core developers and are owned and stewarded by the Python Software Foundation, which distributes them under the PSF License with no registration required. The language is defined by the Python Language Reference and changed through Python Enhancement Proposals (PEPs), with a new 3.x feature release each year. Python and its package index, PyPI, host much of the scientific computing and machine learning ecosystem, including NumPy, pandas, scikit-learn, and PyTorch. All four Bridge2AI Grand Challenges use Python. Examples include the AI-READI watermarking pipeline, the CHoRUS chorus-upload tool, the CM4AI Cell Mapping Toolkit packages, and the Bridge2AI-Voice b2aiprep package.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.python.org/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://docs.python.org/3/reference/",
+      "responsible_organization": [
+        "B2AI_ORG:274"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1487",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "TensorBoard",
+      "description": "TensorBoard visualization toolkit for machine learning experiments",
+      "related_to": [
+        "B2AI_STANDARD:816"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "datavisualization"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:58",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "TensorBoard is an open-source visualization toolkit for machine learning experiments, developed by Google as part of the TensorFlow project and released under the Apache 2.0 license. It reads event log files written during model training and shows them in a local web interface, with dashboards for scalar metrics such as loss and accuracy, model graphs, histograms of weights, images, embeddings projected into low dimensions, and profiling data. Although it originated with TensorFlow, it is also used with PyTorch and other frameworks through their own logging utilities. It is installed from PyPI with no registration, its code has been on GitHub since 2017, and version 2.22.0 was released in December 2026. AI-READI pins tensorboard 2.19.0 in the requirements for aireadi_loader, its PyTorch data loader for training models on the AI-READI dataset.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.tensorflow.org/tensorboard",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/tensorflow/tensorboard",
+      "responsible_organization": [
+        "B2AI_ORG:37"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1488",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "xmltodict",
+      "description": "xmltodict Python library for converting XML to dictionaries",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:10"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "xmltodict is a small open-source Python library that parses XML documents into nested Python dictionaries, so that XML data can be handled much like JSON, and can also convert dictionaries back into XML. It is built on the expat parser in the Python standard library, supports streaming of large documents, and handles attributes and namespaces through configurable key prefixes. The library was created by Martin Blech in 2012, is maintained on GitHub by its author and contributors, and is released under the MIT license. It is installed from PyPI with no registration, and version 1.1.1 was released in December 2026. It is commonly used for reading XML exports from instruments and web services in data pipelines. AI-READI imports xmltodict in the ECG utilities of its fairhub-pipeline, where it is used in processing the XML files exported by the electrocardiograph.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/martinblech/xmltodict",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/martinblech/xmltodict"
+    },
+    {
+      "id": "B2AI_STANDARD:1489",
+      "category": "B2AI_STANDARD:BiomedicalStandard",
+      "name": "ClinicalTrials.gov Data Element Definitions",
+      "description": "ClinicalTrials.gov Protocol Registration Data Element Definitions for Interventional and Observational Studies",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "clinicaldata",
+        "minimuminformationschema",
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:66",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "The ClinicalTrials.gov Protocol Registration Data Element Definitions for Interventional and Observational Studies define the data elements that study sponsors and investigators submit to register a clinical study through the ClinicalTrials.gov Protocol Registration and Results System (PRS). They are maintained by the National Library of Medicine (NLM) at NIH, alongside companion definitions for results and expanded access records, and support registration under FDAAA 801 and its final rule (42 CFR Part 11). The definitions are grouped into modules such as study identification, status, sponsors and collaborators, oversight, description, conditions, design, arms and interventions, outcome measures, eligibility, and contacts and locations, each with a definition, any controlled list of values, and whether the element is required. A machine-readable protocol record XML schema accompanies them. The definitions are free to read without registration. AI-READI based the study_description.json metadata file of its Clinical Dataset Structure on these data elements, modified to suit datasets.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://clinicaltrials.gov/policy/protocol-definitions",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://prsinfo.clinicaltrials.gov/ProtocolRecordSchema.xsd",
+      "responsible_organization": [
+        "B2AI_ORG:74"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1490",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "JSON-LD",
+      "description": "JSON for Linking Data",
+      "related_to": [
+        "B2AI_STANDARD:904"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat",
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:63",
+        "B2AI_TOPIC:75"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "JSON-LD (JSON for Linking Data) is a JSON-based serialization for Linked Data published as a World Wide Web Consortium (W3C) Recommendation. It lets ordinary JSON documents carry RDF graph semantics by mapping keys and values to IRIs through a context, so the same document can be processed as plain JSON or as a set of RDF triples. JSON-LD 1.0 became a W3C Recommendation in January 2014 and JSON-LD 1.1, with companion API and framing specifications, in July 2020. The specifications are openly available without registration, and open-source processors exist for many programming languages. JSON-LD is the standard way to embed Schema.org markup in web pages and is the serialization used by RO-Crate metadata files. AI-READI embeds Schema.org JSON-LD in its FAIRhub dataset pages, and CM4AI packages its data releases with RO-Crate metadata and provenance records expressed in JSON-LD.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://json-ld.org/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://www.w3.org/TR/json-ld11/",
+      "responsible_organization": [
+        "B2AI_ORG:99"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1491",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Topcon FDA",
+      "description": "Topcon proprietary .fda ophthalmic imaging file format",
+      "related_to": [
+        "B2AI_STANDARD:98"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat",
+        "eyedata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:24",
+        "B2AI_TOPIC:15"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "Topcon FDA is the proprietary binary file format, identified by the .fda extension, written by Topcon optical coherence tomography (OCT) instruments such as the Maestro2 and Triton. It is not related to the US Food and Drug Administration or to the openFDA entry in this registry. A file is a sequence of named data chunks holding the OCT volume, fundus or infrared images, and acquisition and patient metadata; Topcon also uses a related .fds format. Topcon Corporation, a Japanese optics and medical device company, controls the format and does not publish a specification. Data are normally exported through Topcon software, and community tools such as the open-source OCT-Converter Python package read the format by reverse engineering. AI-READI collects retinal photography, OCT and OCTA from Maestro2 and Triton devices as .fda files and exports them to DICOM with Topcon's export tool before further processing.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://global.topcon.com/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:276"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1492",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Databricks",
+      "description": "Databricks Data Intelligence Platform",
+      "related_to": [
+        "B2AI_STANDARD:790"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "cloudplatform",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:61",
+        "B2AI_TOPIC:62",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:56"
+      ],
+      "purpose_detail": "Databricks is a commercial cloud data and AI platform built on a lakehouse architecture, developed by Databricks, a company founded in 2013 by the original creators of Apache Spark, Delta Lake and MLflow. It provides managed Apache Spark compute, Delta Lake tables with ACID transactions, SQL warehouses, collaborative notebooks, MLflow-based model management, and Unity Catalog for governance of data and AI assets. It runs on AWS, Google Cloud and Microsoft Azure; Azure Databricks is the Azure-optimized offering. Use is billed on a pay-as-you-go basis in Databricks units (DBUs) and requires an account. AI-READI runs its EHR data acquisition pipeline and EHR data quality dashboard queries on Azure Databricks, and CHoRUS provides MIMIC ETL code that connects to and can be executed against a Databricks instance.",
+      "is_open": false,
+      "requires_registration": true,
+      "url": "https://www.databricks.com/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:195"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1493",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "fitparse",
+      "description": "Python library for parsing ANT/Garmin FIT files",
+      "related_to": [
+        "B2AI_STANDARD:1463"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:39",
+        "B2AI_TOPIC:18",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "fitparse (python-fitparse) is an open-source Python library for parsing FIT (Flexible and Interoperable Data Transfer) files, the binary format used by Garmin and other ANT-compatible fitness and wearable devices. It reads FIT messages such as records, laps, sessions and device information into Python objects, applies the FIT profile to decode field names, units and scaling, and supports custom data processors. It was written by David Cooper with Carey Metcalfe and is released under the MIT license on GitHub and PyPI without registration. The latest release, 1.2.0, was published in September 2020, and the maintainer notes that he has limited time for the package and suggests fitdecode as an alternative. AI-READI uses fitparse in its FAIRhub pipeline to read Garmin activity FIT files from participant wearables.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/dtcooper/python-fitparse",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/dtcooper/python-fitparse"
+    },
+    {
+      "id": "B2AI_STANDARD:1494",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "matplotlib",
+      "description": "Matplotlib Python plotting library",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "datavisualization",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:74"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116",
+        "B2AI_ORG:117"
+      ],
+      "purpose_detail": "Matplotlib is an open-source Python library for creating static, animated and interactive visualizations, originally written by John D. Hunter and now developed by the Matplotlib development team as a NumFOCUS fiscally sponsored project. It provides an object-oriented API and the MATLAB-like pyplot interface for line, scatter, bar, histogram, image, contour and 3D plots, with output to raster and vector formats such as PNG, PDF and SVG, and integration with NumPy, pandas and Jupyter. It is distributed under a permissive PSF-based license through PyPI and conda without registration; version 3.11.2 was released in September 2026. Many scientific Python packages build on it, including seaborn. AI-READI, CHoRUS, CM4AI and Bridge2AI-Voice all list matplotlib as a dependency of their analysis notebooks, JupyterHub environments, and Python packages.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://matplotlib.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1109/MCSE.2007.55",
+        "ref_title": "Matplotlib: A 2D Graphics Environment",
+        "ref_authors": [
+          "Hunter JD"
+        ],
+        "ref_publication_year": 2007,
+        "ref_journal": "Computing in Science & Engineering"
+      },
+      "formal_specification": "https://github.com/matplotlib/matplotlib"
+    },
+    {
+      "id": "B2AI_STANDARD:1495",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "PyCap",
+      "description": "Python interface to the REDCap API",
+      "related_to": [
+        "B2AI_STANDARD:821"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:4",
+        "B2AI_TOPIC:31",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "PyCap is an open-source Python module that exposes the REDCap application programming interface through higher-level abstractions. Created by Scott Burns in 2011 and maintained by the redcap-tools community on GitHub, it is released under the MIT license and installed from PyPI without registration. A Project object connects to a REDCap server with an API URL and token and supports exporting and importing records, metadata (data dictionaries), field names, instruments, events, arms, files, reports, surveys and users, with optional export of records directly into pandas data frames. Using it requires an API token for a REDCap project. Version 2.7.0 was released in May 2025. AI-READI pins PyCap 2.6.0 in its REDCap API security check tool, which accesses the study REDCap projects programmatically.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://redcap-tools.github.io/PyCap/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/redcap-tools/PyCap"
+    },
+    {
+      "id": "B2AI_STANDARD:1496",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Read the Docs",
+      "description": "Read the Docs documentation building and hosting platform",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "cloudservice",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "Read the Docs is a documentation building and hosting platform that builds versioned documentation from a project's Git repository and publishes it with integrated search and pull request previews. It has hosted open-source documentation since 2010, and its platform code is open source under the MIT license. Projects configure builds with a .readthedocs.yaml file (configuration version 2) at the repository root, and the service supports Sphinx, MkDocs, Docusaurus and other documentation tools. Read the Docs Community is free and ad-supported for open-source projects, while Read the Docs for Business hosts private and commercial projects on paid plans; publishing documentation requires an account, while reading it does not. CM4AI hosts the user documentation of its Cell Mapping Toolkit packages on Read the Docs, and AI-READI configures its Clinical Dataset Structure specification for Read the Docs builds.",
+      "is_open": true,
+      "requires_registration": true,
+      "url": "https://about.readthedocs.com/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/readthedocs/readthedocs.org",
+      "responsible_organization": [
+        "B2AI_ORG:277"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1497",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "torchvision",
+      "description": "PyTorch computer vision library",
+      "related_to": [
+        "B2AI_STANDARD:816"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "machinelearningframework",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:58",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116",
+        "B2AI_ORG:117"
+      ],
+      "purpose_detail": "torchvision is the computer vision library of the PyTorch project, developed on GitHub alongside PyTorch and released under the BSD 3-Clause license. It provides popular image and video datasets, model architectures with pretrained weights for classification, detection, segmentation and video tasks (for example ResNet, Vision Transformer, Faster R-CNN and Mask R-CNN), image and video decoding, and composable transforms for preprocessing and data augmentation. Each torchvision release is paired with a specific PyTorch version; version 0.29.2 was published on PyPI in October 2026. It installs with pip or conda without registration. AI-READI, CHoRUS, CM4AI and Bridge2AI-Voice list torchvision as a dependency, including in the AI-READI data loader, the CM4AI image embedding package, the CHoRUS JupyterHub environment and the Bridge2AI-Voice b2aiprep package.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://docs.pytorch.org/vision/stable/index.html",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/pytorch/vision"
+    },
+    {
+      "id": "B2AI_STANDARD:1498",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "DOI",
+      "description": "Digital Object Identifier system",
+      "related_to": [
+        "B2AI_STANDARD:324"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:64",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:63"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:116",
+        "B2AI_ORG:278"
+      ],
+      "purpose_detail": "The Digital Object Identifier (DOI) system is a framework for assigning persistent, actionable identifiers to digital objects such as articles, datasets, and software, standardized as ISO 26324. It is governed by the International DOI Foundation, founded in 1998, and is built on the Handle System for resolution, so that a DOI name of the form 10.prefix/suffix resolves through doi.org to the current location of the object along with registered metadata. DOIs are issued by Registration Agencies such as Crossref and DataCite, which require membership to mint identifiers, while resolving and reading DOIs is free and open. The DOI Handbook documents the syntax, resolution, and governance rules. AI-READI assigns DOIs to its FAIRhub dataset releases (for example 10.60775/fairhub.5) and CM4AI publishes datasets with DOIs through the University of Virginia Dataverse.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.doi.org/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://www.doi.org/the-identifier/resources/handbook",
+      "responsible_organization": [
+        "B2AI_ORG:278"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1499",
+      "category": "B2AI_STANDARD:BiomedicalStandard",
+      "name": "Mars Letter Contrast Sensitivity Test",
+      "description": "Mars Letter Contrast Sensitivity Test",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "diagnosticinstrument",
+        "eyedata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:4",
+        "B2AI_TOPIC:44",
+        "B2AI_TOPIC:25"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:279"
+      ],
+      "purpose_detail": "The Mars Letter Contrast Sensitivity Test is a printed, hand-held clinical vision chart for measuring contrast sensitivity at near viewing distance, produced and sold by Mars Perceptrix. Each chart presents 48 Sloan letters of fixed size whose contrast declines in 0.04 log unit steps, so the score reflects the lowest contrast a patient can perceive rather than the smallest letter identified. A set includes three charts for the left eye, right eye, and binocular or repeated testing, and testing and scoring generally take under a minute per eye; a numeral version is also available. The charts are commercial products purchased from the manufacturer or its distributors. Its agreement with the Pelli-Robson chart and test-retest repeatability were evaluated by Dougherty and colleagues in 2005. AI-READI uses the Mars test as its standardized contrast sensitivity measure in the vision assessment portion of its clinical data.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://www.marsperceptrix.com/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1097/01.opx.0000187844.27025.ea",
+        "ref_title": "An Evaluation of the Mars Letter Contrast Sensitivity Test",
+        "ref_authors": [
+          "Dougherty BE",
+          "Flom RE",
+          "Bullimore MA"
+        ],
+        "ref_publication_year": 2005,
+        "ref_journal": "Optometry and Vision Science"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:279"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1500",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "AzCopy",
+      "description": "AzCopy command-line utility for Azure Storage data transfer",
+      "related_to": [
+        "B2AI_STANDARD:790"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "cloudservice",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:61",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:56"
+      ],
+      "purpose_detail": "AzCopy is a command-line utility from Microsoft for copying data to and from Azure Blob Storage and Azure Files, including transfers between storage accounts and from other cloud object stores such as Amazon S3. Version 10, the current major version, is written in Go, distributed as standalone binaries for Windows, Linux, and macOS, and released as open source under the MIT license on GitHub. It supports authentication through Microsoft Entra ID or shared access signature (SAS) tokens, parallel and resumable transfers, and directory synchronization. The tool itself is free to download without registration, though access to any given storage container requires credentials from its owner. AI-READI directs users to AzCopy (version 10 or later) to download its dataset from Azure storage, and CHoRUS installs AzCopy in the container image of its storage-mover application.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/Azure/azure-storage-azcopy",
+      "responsible_organization": [
+        "B2AI_ORG:56"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1501",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Dexcom Clarity",
+      "description": "Dexcom Clarity continuous glucose monitoring data management software",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "cloudservice"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:38",
+        "B2AI_TOPIC:43",
+        "B2AI_TOPIC:18",
+        "B2AI_TOPIC:79"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:280"
+      ],
+      "purpose_detail": "Dexcom Clarity is proprietary web-based software from Dexcom, Inc. for uploading, storing, reviewing, and exporting data from Dexcom continuous glucose monitoring (CGM) systems. It has a personal version for people who use Dexcom sensors and a Clarity Professional (clinic) version that lets healthcare providers and study sites link patient accounts or upload receivers, view glucose reports such as time in range and ambulatory glucose profiles, and export the underlying glucose readings. Use requires a Dexcom account, and clinic access requires registering for a professional account. AI-READI study sites used Clarity Professional accounts, registered by each site Data Manager, to collect and export CGM data from the Dexcom devices worn by participants.",
+      "is_open": false,
+      "requires_registration": true,
+      "url": "https://www.dexcom.com/clarity",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:280"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1502",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Garmin Express",
+      "description": "Garmin Express desktop application for Garmin device management",
+      "related_to": [
+        "B2AI_STANDARD:1463"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:39",
+        "B2AI_TOPIC:18",
+        "B2AI_TOPIC:79"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:266"
+      ],
+      "purpose_detail": "Garmin Express is a proprietary desktop application from Garmin for Windows and macOS that manages Garmin devices connected to a computer by USB. It installs device software and map updates, registers devices, backs up device data, and synchronizes activity and health data recorded by Garmin wearables, stored in files such as the FIT format, with the Garmin Connect service. The application is free to download from Garmin, while syncing to Garmin Connect requires a Garmin account. AI-READI study procedures instruct staff to download Garmin Express for Mac or Windows when setting up and retrieving data from the Garmin wearable activity monitors given to participants.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://www.garmin.com/en-US/software/express/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:266"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1503",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "MkDocs",
+      "description": "MkDocs static site generator for project documentation",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:32"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114"
+      ],
+      "purpose_detail": "MkDocs is an open-source static site generator, written in Python, that builds project documentation websites from Markdown source files and a single YAML configuration file. It provides a local development server with live reload, a plugin and theme system, and builds plain HTML that can be hosted on GitHub Pages or any web server. The project was started in 2014 by Tom Christie and is maintained by a community of contributors on GitHub under the BSD 2-Clause license, installed from PyPI without registration. A widely used third-party theme, Material for MkDocs by Martin Donath, adds search, navigation, and styling features and is distributed under the MIT license. AI-READI builds its Clinical Data Structure (CDS) specification website with MkDocs and the Material for MkDocs theme, pinned as mkdocs-material 9.5.13 in the repository requirements.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.mkdocs.org/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/mkdocs/mkdocs"
+    },
+    {
+      "id": "B2AI_STANDARD:1504",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "pylibjpeg",
+      "description": "pylibjpeg, a Python framework for decoding JPEG, JPEG-LS, JPEG 2000, and RLE images",
+      "related_to": [
+        "B2AI_STANDARD:98",
+        "B2AI_STANDARD:883",
+        "B2AI_STANDARD:344",
+        "B2AI_STANDARD:1280"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:65",
+        "B2AI_TOPIC:24",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115"
+      ],
+      "purpose_detail": "pylibjpeg is an open-source Python framework for decoding (and in part encoding) JPEG-family image data through installable plugins, maintained under the pydicom project on GitHub and distributed on PyPI under the MIT license without registration. The core package dispatches to plugins such as pylibjpeg-libjpeg (JPEG and JPEG-LS, wrapping libjpeg), pylibjpeg-openjpeg (JPEG 2000, wrapping OpenJPEG), and pylibjpeg-rle (RLE Lossless). Its main use is decompressing the encapsulated pixel data of DICOM files, and pydicom uses it as one of its optional pixel data handlers, alternative to GDCM, so that compressed images can be read as NumPy arrays. AI-READI lists pylibjpeg-openjpeg in its FAIRhub data processing pipeline to decode JPEG 2000 compressed DICOM retinal images, and CHoRUS lists pylibjpeg, pylibjpeg-libjpeg, and python-gdcm in its imaging code requirements.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/pydicom/pylibjpeg",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/pydicom/pylibjpeg"
+    },
+    {
+      "id": "B2AI_STANDARD:1505",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "SciPy",
+      "description": "SciPy, fundamental algorithms for scientific computing in Python",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:74",
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:5"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:115",
+        "B2AI_ORG:116",
+        "B2AI_ORG:281"
+      ],
+      "purpose_detail": "SciPy is an open-source Python library of fundamental algorithms for scientific computing, built on NumPy arrays. Its subpackages cover optimization, integration, interpolation, linear algebra, sparse matrices, signal processing, Fourier transforms, image processing, spatial data structures, special functions, and statistical distributions and tests. Development began in 2001, version 1.0 was released in 2017, and the project is maintained by a community of core developers as a fiscally sponsored project of NumFOCUS. It is distributed under the BSD 3-Clause license through PyPI and conda without registration. The SciPy 1.0 paper in Nature Methods (2020) describes its design and history. All three of AI-READI, CHoRUS, and CM4AI list SciPy as a dependency, in the AI-READI data loader, the CHoRUS JupyterHub environment, and the CM4AI cellmaps_coembedding package.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://scipy.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41592-019-0686-2",
+        "ref_title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "ref_authors": [
+          "Virtanen P",
+          "Gommers R",
+          "Oliphant TE",
+          "Haberland M",
+          "Reddy T",
+          "Cournapeau D"
+        ],
+        "ref_publication_year": 2020,
+        "ref_journal": "Nature Methods"
+      },
+      "formal_specification": "https://github.com/scipy/scipy",
+      "responsible_organization": [
+        "B2AI_ORG:281"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1506",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "uv",
+      "description": "uv, a Python package and project manager",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:61"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:114",
+        "B2AI_ORG:117",
+        "B2AI_ORG:282"
+      ],
+      "purpose_detail": "uv is an open-source Python package and project manager written in Rust and developed by Astral, the company that also maintains the Ruff linter. First released in February 2024, it combines functions of pip, pip-tools, virtualenv, pipx, and pyenv in one tool, resolving and installing dependencies, creating virtual environments, installing Python versions, and recording exact dependency versions in a cross-platform uv.lock lockfile driven by pyproject.toml. It is dual-licensed under MIT and Apache 2.0 and installed as a standalone binary or from PyPI without registration. AI-READI uses uv for dependency management in its retinal imaging code repository, and Bridge2AI-Voice uses uv with a uv.lock file in its senselab package.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://docs.astral.sh/uv/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/astral-sh/uv",
+      "responsible_organization": [
+        "B2AI_ORG:282"
+      ]
     }
   ],
   "@type": "DataStandardOrToolContainer"
