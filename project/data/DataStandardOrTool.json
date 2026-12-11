@@ -70776,6 +70776,2735 @@
       "responsible_organization": [
         "B2AI_ORG:304"
       ]
+    },
+    {
+      "id": "B2AI_STANDARD:1555",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Bridge2AI AI-Readiness Criteria",
+      "description": "Bridge2AI criteria and rubric for assessing the AI-readiness of biomedical datasets",
+      "related_to": [
+        "B2AI_STANDARD:764"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "guidelines"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:5",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:78",
+        "B2AI_TOPIC:40"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:106",
+        "B2AI_ORG:110",
+        "B2AI_ORG:116",
+        "B2AI_ORG:117"
+      ],
+      "purpose_detail": "The Bridge2AI AI-Readiness Criteria are a set of recommendations defining what makes a biomedical dataset ready for use in artificial intelligence and machine learning. They were developed by the Bridge2AI Standards Core with members of all four Bridge2AI Grand Challenges and first posted as a bioRxiv preprint in October 2024 (Clark et al.). The criteria are organized into domains covering FAIRness, provenance, characterization, pre-model explainability, ethics, sustainability, and computability, and are also expressed as a Rubric for Review of AI-readiness Evaluation Criteria with 28 criteria in seven domains, each graded 0, 1, or 2. The preprint is openly available under a CC BY-ND license, and FAIRSCAPE provides an open source grader that scores RO-Crate, Croissant, or schema.org metadata against the rubric. CM4AI grades its dataset metadata against the rubric with the FAIRSCAPE AI-readiness grader, and Bridge2AI-Voice documents its dataset AI-readiness against these criteria.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.biorxiv.org/content/10.1101/2024.10.23.619844",
+      "publication": {
+        "ref_url": "https://doi.org/10.1101/2024.10.23.619844",
+        "ref_title": "AI-readiness Criteria for Biomedical Data in Functional Genomics and Clinical Medicine",
+        "ref_authors": [
+          "Clark T",
+          "Caufield H",
+          "Parker JA",
+          "Al Manir S",
+          "Amorim E",
+          "Eddy J",
+          "Gim N",
+          "Gow B",
+          "Goar W",
+          "Hansen JN",
+          "Harris N",
+          "Hermjakob H",
+          "Joachimiak M",
+          "Jordan G",
+          "Lee I",
+          "Levinson MA",
+          "McWeeney SK",
+          "Nebeker C",
+          "Niestroy J",
+          "Nikolov M",
+          "Ratcliffe SJ",
+          "Reese J",
+          "Shaffer J",
+          "Sheffield NC",
+          "Sheynkman G",
+          "Stevenson J",
+          "Chen JY",
+          "Mungall C",
+          "Wagner A",
+          "Kong SW",
+          "Ghosh SS",
+          "Patel B",
+          "Williams AE",
+          "Munoz-Torres MC"
+        ],
+        "ref_publication_year": 2024,
+        "ref_journal": "bioRxiv"
+      },
+      "formal_specification": "https://github.com/fairscape/AIreadiness-grader",
+      "responsible_organization": [
+        "B2AI_ORG:106",
+        "B2AI_ORG:110"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1556",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Bruker .d",
+      "description": "Bruker raw mass spectrometry data directory format (.d) used by timsTOF instruments",
+      "related_to": [
+        "B2AI_STANDARD:221"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat",
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:23"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:305"
+      ],
+      "purpose_detail": "Bruker .d is the proprietary raw data format written by Bruker mass spectrometers, including the timsTOF trapped ion mobility time-of-flight instruments used for proteomics. A .d acquisition is a directory rather than a single file. For timsTOF data it holds an analysis.tdf SQLite database with acquisition metadata, frame and precursor tables, and an analysis.tdf_bin binary file holding the compressed spectra with ion mobility dimension. The format is defined and maintained by Bruker; it is read through Bruker software and the Bruker TDF SDK, and open source readers such as AlphaTIMS and OpenTIMS, and it can be converted to open formats such as mzML. CM4AI releases its timsTOF affinity purification mass spectrometry raw files in Bruker .d format.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://www.bruker.com/en/products-and-solutions/mass-spectrometry/timstof.html",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:305"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1557",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "CompPASS",
+      "description": "Comparative Proteomic Analysis Software Suite for scoring protein-protein interactions from AP-MS data",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:74"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:163"
+      ],
+      "purpose_detail": "CompPASS (Comparative Proteomic Analysis Software Suite) is a scoring method for identifying high-confidence protein-protein interactions in affinity purification mass spectrometry (AP-MS) experiments. It was introduced by Sowa, Bennett, Gygi, and Harper at Harvard Medical School in 2009 in a study of the human deubiquitinating enzyme interaction landscape. CompPASS compares each bait pull-down against many unrelated pull-downs and computes scores such as the Z-score and the WD-score from the frequency, abundance, and reproducibility of each prey, separating specific interactors from background contaminants. CompPASS-Plus, developed for the BioPlex interactome, adds a classifier on these features to call interactions at a target false discovery rate. Open source implementations exist, including the cRomppass R package. CM4AI filters its AP-MS interactions with CompPASS-Plus at a 1% false discovery rate.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/dnusinow/cRomppass",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.cell.2009.04.042",
+        "ref_title": "Defining the Human Deubiquitinating Enzyme Interaction Landscape",
+        "ref_authors": [
+          "Sowa ME",
+          "Bennett EJ",
+          "Gygi SP",
+          "Harper JW"
+        ],
+        "ref_publication_year": 2009,
+        "ref_journal": "Cell"
+      },
+      "formal_specification": "https://github.com/dnusinow/cRomppass",
+      "responsible_organization": [
+        "B2AI_ORG:163"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1558",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "Complex Portal",
+      "description": "EMBL-EBI Complex Portal, a manually curated resource of macromolecular complexes",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata",
+        "dataregistry"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:62",
+        "B2AI_TOPIC:20"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:29"
+      ],
+      "purpose_detail": "The Complex Portal is a manually curated, encyclopaedic resource of stable macromolecular complexes from human and model organisms, maintained at EMBL-EBI as part of the IntAct molecular interaction database team. Each entry records the complex participants and their stoichiometry, function, binding topology, evidence, and cross-references to UniProt, ChEBI, RNAcentral, Gene Ontology, PDB, and other resources, with stable Complex Portal accession identifiers. Content is freely available without registration through the website, a REST API, and bulk downloads; the 2022 release extended curation to predicted and computationally derived complexes. CM4AI deposits the protein assemblies in its cell map at the EBI Complex Portal.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.ebi.ac.uk/complexportal/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkab991",
+        "ref_title": "Complex Portal 2022: new curation frontiers",
+        "ref_authors": [
+          "Meldal BHM",
+          "Perfetto L",
+          "Combe C",
+          "Lubiana T",
+          "Ferreira Cavalcante JV",
+          "Bye-A-Jee H",
+          "Waagmeester A",
+          "del-Toro N",
+          "Shrivastava A",
+          "Barrera E",
+          "Wong E",
+          "Mlecnik B",
+          "Bindea G",
+          "Panneerselvam K",
+          "Willighagen E",
+          "Rappsilber J",
+          "Porras P",
+          "Hermjakob H",
+          "Orchard S"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "formal_specification": "https://github.com/Complex-Portal",
+      "responsible_organization": [
+        "B2AI_ORG:29"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1559",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "MuData",
+      "description": "MuData HDF5-based file format (.h5mu) for multimodal annotated data",
+      "related_to": [
+        "B2AI_STANDARD:899"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat",
+        "multimodal"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:55"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:306"
+      ],
+      "purpose_detail": "MuData is a data structure and file format for multimodal omics data, maintained by the scverse community. A MuData object holds several AnnData objects, one per modality (for example gene expression, chromatin accessibility, or surface protein counts), together with shared observation and variable annotations and joint embeddings. MuData objects are stored in .h5mu files, which are HDF5 files whose modality groups each follow the AnnData h5ad layout, and can also be written to Zarr. The mudata Python package is BSD-3-Clause licensed and is used by the muon multimodal analysis framework, with readers available for R and Julia. CM4AI distributes its aggregated Perturb-seq single-cell data in h5mu format.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://mudata.readthedocs.io/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1186/s13059-021-02577-8",
+        "ref_title": "MUON: multimodal omics analysis framework",
+        "ref_authors": [
+          "Bredikhin D",
+          "Kats I",
+          "Stegle O"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Genome Biology"
+      },
+      "formal_specification": "https://github.com/scverse/mudata",
+      "responsible_organization": [
+        "B2AI_ORG:306"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1560",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "mixscape",
+      "description": "Mixscape computational framework for analyzing pooled CRISPR single-cell screens",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "scrnaseqanalysis"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:74"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:149"
+      ],
+      "purpose_detail": "Mixscape is a computational method for analyzing pooled CRISPR screens with single- cell readouts such as Perturb-seq and ECCITE-seq, developed in the Satija lab at the New York Genome Center and published by Papalexi et al. in 2021. It computes a perturbation signature for each cell by subtracting the expression of nearby non- targeting control cells, uses a mixture model to classify cells receiving a targeting guide as perturbed or escaping perturbation, and applies linear discriminant analysis to visualize perturbation effects. Mixscape is distributed openly in the Seurat R package and has a Python implementation in the scverse pertpy package. CM4AI sets the X layer of its released Perturb-seq data to the X_pert perturbation signature output of the mixscape pipeline.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://satijalab.org/seurat/articles/mixscape_vignette",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41588-021-00778-2",
+        "ref_title": "Characterizing the molecular regulation of inhibitory immune checkpoints with multimodal single-cell screens",
+        "ref_authors": [
+          "Papalexi E",
+          "Mimitou EP",
+          "Butler AW",
+          "Foster S",
+          "Bracken B",
+          "Mauck WM",
+          "Wessels HH",
+          "Hao Y",
+          "Yeung BZ",
+          "Smibert P",
+          "Satija R"
+        ],
+        "ref_publication_year": 2021,
+        "ref_journal": "Nature Genetics"
+      },
+      "formal_specification": "https://github.com/satijalab/seurat",
+      "responsible_organization": [
+        "B2AI_ORG:149"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1561",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "NCBI Gene",
+      "description": "NCBI Gene, a gene-centered database with stable Gene identifiers",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "dataregistry"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:64",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:120"
+      ],
+      "purpose_detail": "NCBI Gene (formerly Entrez Gene) is a database of gene-specific information maintained by the National Center for Biotechnology Information. It integrates records for genes from genomes in the NCBI Reference Sequence (RefSeq) collection and other curated sources, with nomenclature, genomic location, gene products, function, phenotypes, pathways, interactions, and links to other NCBI and external resources. Each record has a stable integer NCBI Gene ID that is widely used as a gene identifier in genomics software and datasets. Data are freely available without registration through the web interface, the E-utilities and NCBI Datasets APIs, and FTP bulk downloads. CM4AI lists NCBI Gene IDs for the genes in its released cell map products.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.ncbi.nlm.nih.gov/gene/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gku1055",
+        "ref_title": "Gene: a gene-centered information resource at NCBI",
+        "ref_authors": [
+          "Brown GR",
+          "Hem V",
+          "Katz KS",
+          "Ovetsky M",
+          "Wallin C",
+          "Ermolaeva O",
+          "Tolstoy I",
+          "Tatusova T",
+          "Pruitt KD",
+          "Maglott DR",
+          "Murphy TD"
+        ],
+        "ref_publication_year": 2015,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:120"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1562",
+      "category": "B2AI_STANDARD:TrainingProgram",
+      "name": "Single-cell Best Practices",
+      "description": "Single-cell Best Practices, an open online book on single-cell data analysis",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "scrnaseqanalysis"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:52"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:307",
+        "B2AI_ORG:306"
+      ],
+      "purpose_detail": "Single-cell Best Practices is an open online book that describes recommended workflows for analyzing single-cell and spatial omics data, written by a community of more than 40 authors led by the Theis lab at Helmholtz Munich. Chapters cover preprocessing, quality control, normalization, feature selection, doublet detection, batch integration, cell type annotation, differential expression, trajectories, chromatin accessibility, surface protein, spatial, immune receptor, and CRISPR perturbation analysis, each with runnable Jupyter notebooks mostly using scverse tools. The book is freely available without registration and its source is on GitHub; an accompanying review was published in Nature Reviews Genetics in 2023. CM4AI performs all preprocessing of its Perturb-seq data in accordance with the Single-cell Best Practices guide.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.sc-best-practices.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41576-023-00586-w",
+        "ref_title": "Best practices for single-cell analysis across modalities",
+        "ref_authors": [
+          "Heumos L",
+          "Schaar AC",
+          "Lance C",
+          "Litinetskaya A",
+          "Drost F",
+          "Zappia L",
+          "Lucken MD",
+          "Strobl DC",
+          "Henao J",
+          "Curion F",
+          "Aliee H",
+          "Ansari M",
+          "Badia-i-Mompel P",
+          "Buttner M",
+          "Dann E",
+          "Dimitrov D",
+          "Dony L",
+          "Frishberg A",
+          "He D",
+          "Hediyeh-zadeh S",
+          "Hetzel L",
+          "Ibarra IL",
+          "Jones MG",
+          "Lotfollahi M",
+          "Martens LD",
+          "Muller CL",
+          "Nitzan M",
+          "Ostner J",
+          "Palla G",
+          "Patro R",
+          "Piran Z",
+          "Ramirez-Suastegui C",
+          "Saez-Rodriguez J",
+          "Sarkar H",
+          "Schubert B",
+          "Sikkema L",
+          "Srivastava A",
+          "Tanevski J",
+          "Virshup I",
+          "Weiler P",
+          "Schiller HB",
+          "Theis FJ"
+        ],
+        "ref_publication_year": 2023,
+        "ref_journal": "Nature Reviews Genetics"
+      },
+      "formal_specification": "https://github.com/theislab/single-cell-best-practices",
+      "responsible_organization": [
+        "B2AI_ORG:307"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1563",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "dill",
+      "description": "dill, a Python library extending pickle serialization to more Python object types",
+      "related_to": [
+        "B2AI_STANDARD:367"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:61"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:309"
+      ],
+      "purpose_detail": "dill is an open source Python library that extends the standard library pickle module so that a much wider range of Python objects can be serialized and restored, including functions, lambdas, closures, classes, nested functions, generators, and whole interpreter sessions. It exposes the same dump and load interface as pickle and is commonly used to pass objects between processes in parallel computing frameworks such as multiprocess and pathos. dill is developed by Mike McKerns under the UQ Foundation, is distributed under a BSD-3-Clause license on PyPI and conda- forge, and requires no registration. The cellmaps_coembedding package of CM4AI lists dill 0.3.8 or later as a dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://dill.readthedocs.io/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/uqfoundation/dill",
+      "responsible_organization": [
+        "B2AI_ORG:309"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1564",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Ollama",
+      "description": "Ollama, open source software for running large language models locally",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "machinelearningframework"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:58",
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:61",
+        "B2AI_TOPIC:32"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:308"
+      ],
+      "purpose_detail": "Ollama is open source software for downloading and running large language models on a local computer or server. It packages model weights, configuration, and prompt templates into models that are pulled from the Ollama library (for example Llama, Gemma, Mistral, Qwen, and DeepSeek families), runs them with a local inference engine on CPU or GPU, and exposes them through a command line interface and a local REST API, including an OpenAI-compatible endpoint. The software is developed by Ollama, Inc. and released under the MIT license; local use requires no registration, while optional cloud-hosted models require an account. The CM4AI cellmaps_hierarchyeval tool can call an Ollama command line binary or REST service to run LLM-based annotation of protein assemblies.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://ollama.com/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/ollama/ollama",
+      "responsible_organization": [
+        "B2AI_ORG:308"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1565",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "statsmodels",
+      "description": "statsmodels, a Python library for statistical modeling, testing, and data exploration",
+      "related_to": [
+        "B2AI_STANDARD:813"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:74",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:281"
+      ],
+      "purpose_detail": "statsmodels is an open source Python library for estimating statistical models, conducting statistical tests, and exploring data. It provides linear regression, generalized linear models, robust and mixed effects models, discrete choice models, survival analysis, time series analysis (ARIMA, state space, and vector autoregression), nonparametric methods, and multiple testing corrections, with R-style formula support and result summaries. The project began from code in scipy.stats, was described by Seabold and Perktold at the 2010 SciPy conference, is developed by a volunteer community as a NumFOCUS sponsored project, and is distributed under a BSD-3-Clause license with no registration. The CM4AI cellmaps_hierarchyeval package lists statsmodels 0.14 as a dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.statsmodels.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.25080/Majora-92bf1922-011",
+        "ref_title": "Statsmodels: Econometric and Statistical Modeling with Python",
+        "ref_authors": [
+          "Seabold S",
+          "Perktold J"
+        ],
+        "ref_publication_year": 2010,
+        "ref_journal": "Proceedings of the Python in Science Conference"
+      },
+      "formal_specification": "https://github.com/statsmodels/statsmodels",
+      "responsible_organization": [
+        "B2AI_ORG:281"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1566",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "AlphaFold-Multimer",
+      "description": "AlphaFold-Multimer, AlphaFold model for protein complex structure prediction",
+      "related_to": [
+        "B2AI_STANDARD:188",
+        "B2AI_STANDARD:263"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:27",
+        "B2AI_TOPIC:58"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:24"
+      ],
+      "purpose_detail": "AlphaFold-Multimer is a version of the AlphaFold deep learning structure predictor trained to predict the three-dimensional structures of multi-chain protein complexes from their amino acid sequences. It was developed by DeepMind, described in a 2021 preprint, and is distributed in the AlphaFold code base (multimer model weights, with updated versions in AlphaFold 2.2 and 2.3), which is released under the Apache 2.0 license with model parameters under CC BY 4.0. Predictions include per-residue and interface confidence scores (pLDDT, PAE, ipTM) and are written as PDB or mmCIF coordinate files. Community packages such as ColabFold and localcolabfold run the same models with faster MMseqs2-based alignment. No registration is needed to download the code or weights. CM4AI ran AlphaFold-Multimer through localcolabfold on candidate protein pairs to model the structures of interacting proteins in its U2OS cell map.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/google-deepmind/alphafold",
+      "publication": {
+        "ref_url": "https://doi.org/10.1101/2021.10.04.463034",
+        "ref_title": "Protein complex prediction with AlphaFold-Multimer",
+        "ref_authors": [
+          "Evans R",
+          "O'Neill M",
+          "Pritzel A",
+          "Antropova N",
+          "Senior A",
+          "Green T",
+          "Zidek A",
+          "Bates R",
+          "Blackwell S",
+          "Yim J",
+          "Ronneberger O",
+          "Bodenstein S",
+          "Zielinski M",
+          "Bridgland A",
+          "Potapenko A",
+          "Cowie A",
+          "Tunyasuvunakool K",
+          "Jain R",
+          "Clancy E",
+          "Kohli P",
+          "Jumper J",
+          "Hassabis D"
+        ],
+        "ref_publication_year": 2021,
+        "ref_journal": "bioRxiv"
+      },
+      "formal_specification": "https://github.com/google-deepmind/alphafold",
+      "responsible_organization": [
+        "B2AI_ORG:24"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1567",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Cell Mapping Toolkit",
+      "description": "Cell Mapping Toolkit, end-to-end pipeline for building multiscale maps of subcellular organization",
+      "related_to": [
+        "B2AI_STANDARD:372",
+        "B2AI_STANDARD:764",
+        "B2AI_STANDARD:805"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:59"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:154"
+      ],
+      "purpose_detail": "The Cell Mapping Toolkit is a set of open-source Python packages, coordinated by the cellmaps_pipeline package, that builds hierarchical maps of subcellular organization from protein localization images and protein interaction data. It was developed by the Bridge2AI Cell Maps for AI (CM4AI) project in the Ideker lab at UC San Diego and described by Lenkiewicz et al. in 2025. Component packages download Human Protein Atlas immunofluorescence images and AP-MS data, compute image and interaction embeddings, coembed them, build a protein-protein similarity network, detect a multiscale community hierarchy, and evaluate and annotate it against GO, CORUM, and HPA terms. Each step writes an RO-Crate with provenance that can be registered in FAIRSCAPE, and hierarchies can be uploaded to NDEx. The packages are MIT-licensed and installed from PyPI without registration. CM4AI built the toolkit and used it to construct the cell maps in its data releases.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://cellmaps-pipeline.readthedocs.io/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/bioinformatics/btaf205",
+        "ref_title": "Cell Mapping Toolkit: an end-to-end pipeline for mapping subcellular organization",
+        "ref_authors": [
+          "Lenkiewicz J",
+          "Churas C",
+          "Hu M",
+          "Qian G",
+          "Jain M",
+          "Levinson MA",
+          "Al Manir S",
+          "Qin Y",
+          "Fong D",
+          "Ono K",
+          "Chen J",
+          "Gao C",
+          "Pratt D",
+          "Parker JA",
+          "Clark T",
+          "Ideker T",
+          "Schaffer LV"
+        ],
+        "ref_publication_year": 2025,
+        "ref_journal": "Bioinformatics"
+      },
+      "formal_specification": "https://github.com/idekerlab/cellmaps_pipeline",
+      "responsible_organization": [
+        "B2AI_ORG:116"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1568",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "CORUM",
+      "description": "CORUM, the comprehensive resource of mammalian protein complexes",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:307"
+      ],
+      "purpose_detail": "CORUM (comprehensive resource of mammalian protein complexes) is a manually curated database of experimentally characterized protein complexes from mammalian organisms, mostly human, mouse, and rat. It is maintained at Helmholtz Munich (formerly the MIPS group at Helmholtz Zentrum Muenchen) and has been available since 2007. Each entry records the complex subunits with UniProt and gene identifiers, the experimental method used to characterize it, literature references, and functional annotations such as GO terms and FunCat categories; the 2022 release (CORUM 4.0) contains 5,204 complexes and added Functional Complex Groups and a co-expression viewer. Complexes can be browsed and searched on the website and the full data set downloaded as flat files without registration. CM4AI used the CORUM 4.1 release as a reference set of protein complexes for evaluating and annotating communities in its cell map hierarchies.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://mips.helmholtz-muenchen.de/corum/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkac1015",
+        "ref_title": "CORUM: the comprehensive resource of mammalian protein complexes-2022",
+        "ref_authors": [
+          "Tsitsiridis G",
+          "Steinkamp R",
+          "Giurgiu M",
+          "Brauner B",
+          "Fobo G",
+          "Frishman G",
+          "Montrone C",
+          "Ruepp A"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:307"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1569",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "Ensembl",
+      "description": "Ensembl genome database and gene annotation resource",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "referencegenome"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:33",
+        "B2AI_TOPIC:62",
+        "B2AI_TOPIC:64"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:124",
+        "B2AI_ORG:29"
+      ],
+      "purpose_detail": "Ensembl is a genome database project that produces and distributes reference genome assemblies, gene and transcript annotation, comparative genomics, variation, and regulatory data for vertebrates and other eukaryotes. It is run by EMBL-EBI, originally jointly with the Wellcome Sanger Institute, and has issued numbered releases several times a year since 1999. Ensembl assigns stable, versioned identifiers to genes (ENSG), transcripts (ENST), proteins (ENSP), and exons (ENSE); these identifiers are widely used as gene keys in omics data sets and are kept in step with GENCODE for human and mouse. Data are open without restriction and can be browsed on the website or retrieved through BioMart, a REST API, a public MySQL server, and FTP downloads, with code on GitHub under the Apache 2.0 license. CM4AI uses Ensembl gene IDs to identify the proteins imaged in its immunofluorescence data.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.ensembl.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkae1071",
+        "ref_title": "Ensembl 2025",
+        "ref_authors": [
+          "Dyer SC",
+          "Austine-Orimoloye O",
+          "Azov AG",
+          "Barba M",
+          "Barnes I",
+          "Barrera-Enriquez VP",
+          "Becker A",
+          "Bennett R",
+          "Beracochea M",
+          "Berry A",
+          "Bhai J",
+          "Bhurji SK",
+          "Boddu S",
+          "Branco Lins PR",
+          "Brooks L",
+          "Ramaraju SB",
+          "Campbell LI",
+          "Martinez MC",
+          "Charkhchi M",
+          "Cortes LA",
+          "Davidson C",
+          "Denni S",
+          "Dodiya K",
+          "Donaldson S",
+          "El Houdaigui B",
+          "El Naboulsi T",
+          "Falola O",
+          "Fatima R",
+          "Genez T",
+          "Martinez JG",
+          "Gurbich T",
+          "Hardy M",
+          "Hollis Z",
+          "Hunt T",
+          "Kay M",
+          "Kaykala V",
+          "Lemos D",
+          "Lodha D",
+          "Mathlouthi N",
+          "Merino GA",
+          "Merritt R",
+          "Mirabueno LP",
+          "Mushtaq A",
+          "Hossain SN",
+          "Perez-Silva JG",
+          "Perry M",
+          "Pilizota I",
+          "Poppleton D",
+          "Prosovetskaia I",
+          "Raj S",
+          "Salam AIA",
+          "Saraf S",
+          "Saraiva-Agostinho N",
+          "Sinha S",
+          "Sipos B",
+          "Sitnik V",
+          "Steed E",
+          "Suner MM",
+          "Surapaneni L",
+          "Sutinen K",
+          "Tricomi FF",
+          "Tsang I",
+          "Urbina-Gomez D",
+          "Veidenberg A",
+          "Walsh TA",
+          "Willhoft NL",
+          "Allen J",
+          "Alvarez-Jarreta J",
+          "Chakiachvili M",
+          "Cheema J",
+          "da Rocha JB",
+          "De Silva NH",
+          "Giorgetti S",
+          "Haggerty L",
+          "Ilsley GR",
+          "Keatley J",
+          "Loveland JE",
+          "Moore B",
+          "Mudge JM",
+          "Naamati G",
+          "Tate J",
+          "Trevanion SJ",
+          "Winterbottom A",
+          "Flint B",
+          "Frankish A",
+          "Hunt SE",
+          "Finn RD",
+          "Freeberg MA",
+          "Harrison PW",
+          "Martin FJ",
+          "Yates AD"
+        ],
+        "ref_publication_year": 2024,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "formal_specification": "https://github.com/Ensembl",
+      "responsible_organization": [
+        "B2AI_ORG:124",
+        "B2AI_ORG:29"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1570",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "HGNC",
+      "description": "HUGO Gene Nomenclature Committee approved human gene symbols and names",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "codesystem"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:64"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:29"
+      ],
+      "purpose_detail": "The HUGO Gene Nomenclature Committee (HGNC) is the body responsible for approving unique symbols and names for human genes, including protein-coding genes, non-coding RNA genes, pseudogenes, and other loci. Each approved gene receives a stable HGNC identifier (HGNC ID), an approved symbol such as CREBBP, and an approved name, with previous symbols and aliases recorded, and genes are organized into gene groups. Assignments follow published HGNC guidelines. The committee is based at EMBL-EBI and publishes its data through the genenames.org website, which provides search, custom downloads, bulk files, and a REST API, freely and without registration. HGNC symbols are used as the standard gene labels in most human genomics resources. CM4AI uses HGNC primary gene symbols, alongside UniProt accessions, to identify bait and prey proteins in its AP-MS data.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.genenames.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkac888",
+        "ref_title": "Genenames.org: the HGNC resources in 2023",
+        "ref_authors": [
+          "Seal RL",
+          "Braschi B",
+          "Gray K",
+          "Jones TEM",
+          "Tweedie S",
+          "Haim-Vilmovsky L",
+          "Bruford EA"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "formal_specification": "https://www.genenames.org/about/guidelines/",
+      "responsible_organization": [
+        "B2AI_ORG:29"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1571",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "ModelArchive",
+      "description": "ModelArchive, deposition database for computational macromolecular structure models",
+      "related_to": [
+        "B2AI_STANDARD:215"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:27",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:310"
+      ],
+      "purpose_detail": "ModelArchive is a public deposition database for computational models of macromolecular structures, such as homology models and AI-predicted structures of proteins and complexes, that fall outside the scope of the Protein Data Bank, which archives experimentally determined structures. It is developed and run by the Schwede group at the Biozentrum of the University of Basel and SIB Swiss Institute of Bioinformatics. Deposited models are stored in the ModelCIF format, an extension of PDBx/mmCIF that records modelling protocols, input data, and per-residue confidence, and each deposition receives a stable ma- accession and can carry a DOI. Models are freely viewable and downloadable without an account; depositors sign in to submit. CM4AI deposited all of the structural models for its U2OS cell map in ModelArchive under the identifiers ma-idk-u2osmap and ma-m5og4.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://modelarchive.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.jmb.2025.168996",
+        "ref_title": "ModelArchive: A Deposition Database for Computational Macromolecular Structural Models",
+        "ref_authors": [
+          "Tauriello G",
+          "Waterhouse AM",
+          "Haas J",
+          "Behringer D",
+          "Bienert S",
+          "Garello T",
+          "Schwede T"
+        ],
+        "ref_publication_year": 2025,
+        "ref_journal": "Journal of Molecular Biology"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:310"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1572",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "OpenCell",
+      "description": "OpenCell, proteome-scale map of human protein localization and interactions",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:311"
+      ],
+      "purpose_detail": "OpenCell is a resource from the Chan Zuckerberg Biohub San Francisco that maps the subcellular localization and protein interactions of human proteins using endogenous tagging. Each target protein is tagged at its genomic locus in HEK293T cells with a split-fluorescent-protein tag by CRISPR knock-in, then imaged by live-cell confocal microscopy and analyzed by immunoprecipitation mass spectrometry to identify interaction partners. The 2022 Science paper described an initial library of 1,310 tagged proteins; the web portal presents localization annotations, microscopy images, and interaction networks for each target and offers bulk downloads of the interaction and localization data without registration, and the cell lines are available from the Biohub. CM4AI used the OpenCell interaction data as a reference set of protein-protein interactions when evaluating its cell maps.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://opencell.czbiohub.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1126/science.abi6983",
+        "ref_title": "OpenCell: Endogenous tagging for the cartography of human cellular organization",
+        "ref_authors": [
+          "Cho NH",
+          "Cheveralls KC",
+          "Brunner AD",
+          "Kim K",
+          "Michaelis AC",
+          "Raghavan P",
+          "Kobayashi H",
+          "Savy L",
+          "Li JY",
+          "Canaj H",
+          "Kim JYS",
+          "Stewart EM",
+          "Gnann C",
+          "McCarthy F",
+          "Cabrera JP",
+          "Brunetti RM",
+          "Chhun BB",
+          "Dingle G",
+          "Hein MY",
+          "Huang B",
+          "Mehta SB",
+          "Weissman JS",
+          "Gomez-Sjoberg R",
+          "Itzhak DN",
+          "Royer LA",
+          "Mann M",
+          "Leonetti MD"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Science"
+      },
+      "formal_specification": "https://github.com/czbiohub-sf/opencell-portal-pub",
+      "responsible_organization": [
+        "B2AI_ORG:311"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1573",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Spectronaut",
+      "description": "Spectronaut, Biognosys software for data-independent acquisition (DIA) mass spectrometry proteomics analysis",
+      "related_to": [
+        "B2AI_STANDARD:1576"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:312"
+      ],
+      "purpose_detail": "Spectronaut is a commercial software package from Biognosys for analyzing data-independent acquisition (DIA) mass spectrometry proteomics data. It identifies and quantifies peptides and proteins from raw instrument files of the major mass spectrometer vendors, either against spectral libraries or in library-free directDIA mode, and applies false discovery rate control, retention time alignment, normalization, and statistical testing. Results can be exported as configurable tab-separated reports at the precursor, peptide, or protein-group level. Spectronaut is updated with numbered annual versions and requires a paid license obtained from Biognosys, with time-limited trial licenses available after sign-up. CM4AI used Spectronaut to process its size-exclusion chromatography mass spectrometry (SEC-MS) runs and converts the exported protein-group TSV reports into RO-Crates for its data releases.",
+      "is_open": false,
+      "requires_registration": true,
+      "url": "https://biognosys.com/software/spectronaut/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1074/mcp.M114.044305",
+        "ref_title": "Extending the Limits of Quantitative Proteome Profiling with Data-Independent Acquisition and Application to Acetaminophen-Treated Three-Dimensional Liver Microtissues",
+        "ref_authors": [
+          "Bruderer R",
+          "Bernhardt OM",
+          "Gandhi T",
+          "Miladinovic SM",
+          "Cheng LY",
+          "Messner S",
+          "Ehrenberger T",
+          "Zanotelli V",
+          "Butscheid Y",
+          "Escher C",
+          "Vitek O",
+          "Rinner O",
+          "Reiter L"
+        ],
+        "ref_publication_year": 2015,
+        "ref_journal": "Molecular & Cellular Proteomics"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:312"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1574",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Kubernetes",
+      "description": "Kubernetes, open-source system for automating deployment, scaling, and management of containerized applications",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "cloudplatform"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:61"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:293",
+        "B2AI_ORG:196"
+      ],
+      "purpose_detail": "Kubernetes is an open-source container orchestration system that automates the deployment, scaling, networking, and management of containerized applications across clusters of machines. It was originally designed at Google, drawing on its internal Borg and Omega systems, released in 2014, and donated to the Cloud Native Computing Foundation (CNCF), part of the Linux Foundation, which now hosts the project. Workloads are declared as API objects such as Pods, Deployments, Services, and Jobs, and controllers continuously reconcile the cluster toward the declared state; managed versions are offered by the major cloud providers. Kubernetes is licensed under Apache 2.0, has minor releases about three times a year, and is available without registration, with official client libraries including a Python client. The FAIRSCAPE server used by CM4AI depends on the Kubernetes Python client to run its compute jobs on a Kubernetes cluster.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://kubernetes.io/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1145/2898442.2898444",
+        "ref_title": "Borg, Omega, and Kubernetes",
+        "ref_authors": [
+          "Burns B",
+          "Grant B",
+          "Oppenheimer D",
+          "Brewer E",
+          "Wilkes J"
+        ],
+        "ref_publication_year": 2016,
+        "ref_journal": "Queue"
+      },
+      "formal_specification": "https://github.com/kubernetes/kubernetes",
+      "responsible_organization": [
+        "B2AI_ORG:293"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1575",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Optuna",
+      "description": "Optuna, hyperparameter optimization framework",
+      "related_to": [
+        "B2AI_STANDARD:816"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "machinelearningframework"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:58",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:313"
+      ],
+      "purpose_detail": "Optuna is an open-source Python framework for automatic hyperparameter optimization of machine learning models. Users define the search space imperatively inside an objective function (define-by-run), and Optuna samples trials with algorithms such as the tree-structured Parzen estimator, CMA-ES, Gaussian process, and grid or random search, prunes unpromising trials early, and supports multi-objective optimization and distributed runs through shared storage backends. It was developed by Preferred Networks and introduced at KDD 2019, reached version 3.0 in 2022 and 4.0 in 2024, and is released under the MIT license on PyPI and conda without registration; it integrates with PyTorch, scikit-learn, LightGBM, and other libraries. CM4AI's cellmaps_vnn package, which trains visible neural network models on cell map hierarchies, lists Optuna as a dependency for hyperparameter tuning.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://optuna.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1145/3292500.3330701",
+        "ref_title": "Optuna: A Next-generation Hyperparameter Optimization Framework",
+        "ref_authors": [
+          "Akiba T",
+          "Sano S",
+          "Yanase T",
+          "Ohta T",
+          "Koyama M"
+        ],
+        "ref_publication_year": 2019,
+        "ref_journal": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining"
+      },
+      "formal_specification": "https://github.com/optuna/optuna",
+      "responsible_organization": [
+        "B2AI_ORG:313"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1576",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "TSV",
+      "description": "Tab-separated values text format for tabular data",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "fileformat"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:5"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:117",
+        "B2AI_ORG:314"
+      ],
+      "purpose_detail": "TSV (tab-separated values) is a plain-text format for tabular data in which each line is one record and the fields within a record are separated by tab characters, with a header line giving the column names. The media type text/tab-separated-values is registered with the Internet Assigned Numbers Authority (IANA); that registration requires a first line of field names, states that fields may not contain tabs, and requires every record to have the same number of fields, and unlike CSV it defines no quoting or escaping mechanism. Files typically use the .tsv or .tab extension and are read by spreadsheets, databases, R, pandas, and most bioinformatics tools. The format is open and needs no license or registration. CM4AI distributes processed AP-MS and SEC-MS tables as TSV files, and Bridge2AI-Voice provides derived acoustic features as TSV files in its PhysioNet release.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.iana.org/assignments/media-types/text/tab-separated-values",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://www.iana.org/assignments/media-types/text/tab-separated-values",
+      "responsible_organization": [
+        "B2AI_ORG:314"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1577",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "BAO",
+      "description": "BioAssay Ontology",
+      "related_to": [
+        "B2AI_STANDARD:388"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:53",
+        "B2AI_TOPIC:3",
+        "B2AI_TOPIC:8",
+        "B2AI_TOPIC:20"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:315"
+      ],
+      "purpose_detail": "The BioAssay Ontology (BAO) is an OWL ontology for describing biological assays and screening experiments, including assay format, detection technology, biological target, perturbagen, endpoint, and assay design. It was developed by the Schurer group at the University of Miami, originally to annotate and compare high-throughput screening datasets deposited in PubChem, and has since been used for the LINCS program and other assay collections. BAO is modular, reuses terms from other OBO ontologies, and is distributed openly through its GitHub repository, the EBI Ontology Lookup Service, and BioPortal, with no registration required. Releases are versioned (v2.8.19 published May 2026). CM4AI lists the BioAssay Ontology among the controlled vocabularies in the metadata of its Dataverse data releases.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.ebi.ac.uk/ols4/ontologies/bao",
+      "publication": {
+        "ref_url": "https://doi.org/10.1371/journal.pone.0049198",
+        "ref_title": "Formalization, Annotation and Analysis of Diverse Drug and Probe Screening Assay Datasets Using the BioAssay Ontology (BAO)",
+        "ref_authors": [
+          "Vempati UD",
+          "Przydzial MJ",
+          "Chung C",
+          "Abeyruwan S",
+          "Mir A",
+          "Sakurai K",
+          "Visser U",
+          "Lemmon VP",
+          "Schurer SC"
+        ],
+        "ref_publication_year": 2012,
+        "ref_journal": "PLoS ONE"
+      },
+      "formal_specification": "https://github.com/BioAssayOntology/BAO",
+      "responsible_organization": [
+        "B2AI_ORG:315"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1578",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "Cellosaurus",
+      "description": "Cellosaurus cell line knowledge resource",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:64",
+        "B2AI_TOPIC:67",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:310"
+      ],
+      "purpose_detail": "Cellosaurus is a knowledge resource on cell lines used in biomedical research, maintained by the CALIPHO group of the SIB Swiss Institute of Bioinformatics and founded by Amos Bairoch. Each cell line receives a stable accession of the form CVCL_XXXX and an entry recording names and synonyms, species of origin, disease, sex and age of the donor, parent and derived lines, STR profiles, known problematic or misidentified lines, and cross-references to cell line catalogs, ontologies, and literature. Release 57 (October 2026) covers about 169,000 cell lines. Data are freely available under a Creative Commons Attribution license through the website, an API, and downloadable files on the Expasy FTP server, with no registration required. CM4AI uses Cellosaurus identifiers (for example CVCL_0419) as the defined term set for cell line references in the RO-Crate metadata of its data releases.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.cellosaurus.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.7171/jbt.18-2902-002",
+        "ref_title": "The Cellosaurus, a Cell-Line Knowledge Resource",
+        "ref_authors": [
+          "Bairoch A"
+        ],
+        "ref_publication_year": 2018,
+        "ref_journal": "Journal of Biomolecular Techniques"
+      },
+      "formal_specification": "https://ftp.expasy.org/databases/cellosaurus/",
+      "responsible_organization": [
+        "B2AI_ORG:310"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1579",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Dataverse",
+      "description": "Dataverse open source research data repository software",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "dataregistry",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:5",
+        "B2AI_TOPIC:62",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:64"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:316"
+      ],
+      "purpose_detail": "Dataverse is open source web application software for sharing, preserving, citing, and exploring research data, developed by the Institute for Quantitative Social Science (IQSS) at Harvard University with a global community of contributors. A Dataverse installation hosts collections of datasets, each with a persistent identifier (usually a DOI), citation and domain metadata blocks, file-level versioning, access controls, and native, search, and SWORD REST APIs for programmatic deposit and retrieval. The software is released under the Apache 2.0 license, the current release line is 6.x (v6.12.1, October 2026), and more than 100 institutions run their own installations, including Harvard Dataverse and the University of Virginia Dataverse. Depositing requires an account on an installation, while public datasets can be downloaded without one. CM4AI pushes its data releases to the University of Virginia Dataverse instance through its REST API for long-term preservation.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://dataverse.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1177/0049124107306660",
+        "ref_title": "An Introduction to the Dataverse Network as an Infrastructure for Data Sharing",
+        "ref_authors": [
+          "King G"
+        ],
+        "ref_publication_year": 2007,
+        "ref_journal": "Sociological Methods & Research"
+      },
+      "formal_specification": "https://github.com/IQSS/dataverse",
+      "responsible_organization": [
+        "B2AI_ORG:316"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1580",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Figshare",
+      "description": "Figshare online repository for research outputs",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "dataregistry",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:5",
+        "B2AI_TOPIC:62",
+        "B2AI_TOPIC:64"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:317"
+      ],
+      "purpose_detail": "Figshare is an online repository where researchers and institutions deposit, share, and cite research outputs such as datasets, figures, code, posters, and media. It was founded in 2011 by Mark Hahnel and is operated by Figshare LLP, part of Digital Science. Each public item receives a DataCite DOI and can be versioned, and items may be kept private or shared before publication through private links. Individual accounts are free with a storage quota, institutions and publishers run branded Figshare instances, and a documented REST API supports upload and retrieval. Uploading requires a free account, while public items can be viewed and downloaded without registration, typically under CC BY or CC0 licenses. Figshare participates in the NIH Generalist Repository Ecosystem Initiative (GREI). CM4AI distributes its CRISPRi perturbation atlas of iPSCs through a Figshare link referenced from its Dataverse release metadata.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://info.figshare.com/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://docs.figshare.com/",
+      "responsible_organization": [
+        "B2AI_ORG:317"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1581",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "MaxQuant",
+      "description": "MaxQuant quantitative proteomics software",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:318"
+      ],
+      "purpose_detail": "MaxQuant is a software platform for analyzing large mass spectrometry-based proteomics datasets, developed by the Computational Systems Biochemistry group of Juergen Cox at the Max Planck Institute of Biochemistry, first described in 2008. It performs feature detection, peptide identification with its integrated Andromeda search engine, false discovery rate control, and protein quantification by label-free (MaxLFQ), SILAC, and isobaric labeling (TMT, iTRAQ) methods, with data-independent acquisition support in recent versions. MaxQuant is closed source but free to use; downloading it requires registration on the MaxQuant website, and it runs on Windows and Linux. Its output tables are commonly analyzed with the companion Perseus software. CM4AI processes its affinity purification mass spectrometry raw data with MaxQuant v1.6.12.0 using default parameters with LFQ quantification.",
+      "is_open": false,
+      "requires_registration": true,
+      "url": "https://maxquant.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/nbt.1511",
+        "ref_title": "MaxQuant enables high peptide identification rates, individualized p.p.b.-range mass accuracies and proteome-wide protein quantification",
+        "ref_authors": [
+          "Cox J",
+          "Mann M"
+        ],
+        "ref_publication_year": 2008,
+        "ref_journal": "Nature Biotechnology"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:318"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1582",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "MUSE",
+      "description": "MUSE multi-modality structured embedding",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "multimodal"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:58"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:153"
+      ],
+      "purpose_detail": "MUSE (multi-modality structured embedding) is a deep learning method and Python implementation that learns a joint latent representation of objects measured in two modalities, originally single-cell morphology from images and transcriptional profiles from spatially resolved transcriptomics. It combines modality-specific autoencoders with a self-supervised triplet loss on cluster labels so that the joint embedding preserves structure present in either modality. MUSE was developed in the Altschuler and Wu laboratory at the University of California, San Francisco, and published in Nature Biotechnology in 2022. The code is openly available on GitHub under the MIT license with no registration. CM4AI uses an implementation of MUSE in its cellmaps_coembedding package to co-embed protein image and protein interaction embeddings when building multimodal cell maps.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/AltschulerWu-Lab/MUSE",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41587-022-01251-z",
+        "ref_title": "Integrative spatial analysis of cell morphologies and transcriptional states with MUSE",
+        "ref_authors": [
+          "Bao F",
+          "Deng Y",
+          "Wan S",
+          "Shen SQ",
+          "Wang B",
+          "Dai Q",
+          "Altschuler SJ",
+          "Wu LF"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Nature Biotechnology"
+      },
+      "formal_specification": "https://github.com/AltschulerWu-Lab/MUSE",
+      "responsible_organization": [
+        "B2AI_ORG:153"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1583",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "SAINTexpress",
+      "description": "SAINTexpress, Significance Analysis of INTeractome express",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:74"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:319",
+        "B2AI_ORG:178"
+      ],
+      "purpose_detail": "SAINTexpress is command-line software for scoring protein-protein interactions from affinity purification mass spectrometry (AP-MS) data. It is a faster, simplified reimplementation of SAINT (Significance Analysis of INTeractome), which uses spectral counts or intensities for each bait-prey pair, compared against negative control purifications, to estimate the probability that a prey is a true interactor rather than a contaminant. SAINTexpress adds a simpler statistical model, support for multiple baits and controls, and optional use of external interaction data. It was developed by Hyungwon Choi and colleagues at the National University of Singapore with the Nesvizhskii (University of Michigan) and Gingras laboratories, and is freely downloadable from SourceForge without registration. CM4AI scores its AP-MS data with SAINTexpress v3.6.3, and its cellmaps_utils tools also accept SAINT-based Zmadex analysis tables.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://saint-apms.sourceforge.net/Main.html",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.jprot.2013.10.023",
+        "ref_title": "SAINTexpress: Improvements and additional features in Significance Analysis of INTeractome software",
+        "ref_authors": [
+          "Teo G",
+          "Liu G",
+          "Zhang J",
+          "Nesvizhskii AI",
+          "Gingras AC",
+          "Choi H"
+        ],
+        "ref_publication_year": 2014,
+        "ref_journal": "Journal of Proteomics"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:319",
+        "B2AI_ORG:178"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1584",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "UniProt",
+      "description": "Universal Protein Resource",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:29",
+        "B2AI_ORG:310",
+        "B2AI_ORG:320"
+      ],
+      "purpose_detail": "UniProt (Universal Protein Resource) is the central knowledge resource for protein sequences and functional annotation, maintained by the UniProt Consortium of EMBL-EBI, the SIB Swiss Institute of Bioinformatics, and the Protein Information Resource (PIR). Its main component, UniProtKB, combines manually reviewed Swiss-Prot entries with automatically annotated TrEMBL entries, each identified by a stable accession (for example Q13315). UniProt also provides UniRef sequence clusters, the UniParc sequence archive, and reference proteomes for thousands of organisms. Data are released several times a year under a Creative Commons Attribution 4.0 license and are available through the website, REST APIs, a SPARQL endpoint, and FTP downloads, with no registration required. CM4AI identifies prey proteins in its AP-MS data by UniProt accession and searched mass spectra against the UniProt human proteome.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.uniprot.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkae1010",
+        "ref_title": "UniProt: the Universal Protein Knowledgebase in 2025",
+        "ref_authors": [
+          "The UniProt Consortium"
+        ],
+        "ref_publication_year": 2024,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "formal_specification": "https://ftp.uniprot.org/pub/databases/uniprot/",
+      "responsible_organization": [
+        "B2AI_ORG:29",
+        "B2AI_ORG:310",
+        "B2AI_ORG:320"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1585",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "NetworkX",
+      "description": "NetworkX Python package for network analysis",
+      "related_to": [
+        "B2AI_STANDARD:337"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:75",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "NetworkX is a Python package for creating, manipulating, and analyzing graphs and complex networks. It provides data structures for undirected, directed, and multi-graphs with arbitrary node and edge attributes, implementations of standard graph algorithms (shortest paths, centrality, clustering, community detection, flows, isomorphism), random graph generators, and readers and writers for formats such as GraphML, GML, edge lists, and JSON. NetworkX was started in 2002 at Los Alamos National Laboratory by Aric Hagberg, Dan Schult, and Pieter Swart and is now maintained by the NetworkX developers on GitHub. It is released under the 3-clause BSD license and installed from PyPI or conda without registration; version 3.7 was released in September 2026. CM4AI's cellmaps_pipeline declares NetworkX (versions 2.8.x) as a dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://networkx.org/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/networkx/networkx"
+    },
+    {
+      "id": "B2AI_STANDARD:1586",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "RDFLib",
+      "description": "RDFLib Python library for working with RDF",
+      "related_to": [
+        "B2AI_STANDARD:373",
+        "B2AI_STANDARD:1490"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:75",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "RDFLib is a pure Python library for working with the Resource Description Framework (RDF). It provides a Graph interface backed by pluggable stores (in-memory, Berkeley DB, and remote SPARQL endpoints), parsers and serializers for RDF/XML, Turtle, N-Triples, N-Quads, TriG, TriX, JSON-LD, and other syntaxes, and a SPARQL 1.1 query and update engine with extension mechanisms. RDFLib is maintained by the RDFLib community on GitHub, which also maintains related packages such as pySHACL and sparqlwrapper. It is released under the 3-clause BSD license and installed from PyPI without registration; version 7.6.0 was released in February 2026. The FAIRSCAPE server used by CM4AI for its data releases lists RDFLib as a dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://rdflib.readthedocs.io/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/RDFLib/rdflib"
+    },
+    {
+      "id": "B2AI_STANDARD:1587",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "artMS",
+      "description": "Analytical R tools for Mass Spectrometry",
+      "related_to": [
+        "B2AI_STANDARD:1583",
+        "B2AI_STANDARD:1581",
+        "B2AI_STANDARD:1592",
+        "B2AI_STANDARD:705",
+        "B2AI_STANDARD:833"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:74"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:153"
+      ],
+      "purpose_detail": "artMS (Analytical R tools for Mass Spectrometry) is an open-source R package distributed through Bioconductor for the analysis of quantitative proteomics data produced by MaxQuant. It was developed by David Jimenez-Morales and colleagues in the Krogan lab at the University of California, San Francisco. artMS performs quality control of MaxQuant evidence and summary files, runs relative quantification and differential abundance analysis through MSstats, annotates results with gene and protein identifiers, performs enrichment analysis, and converts affinity purification mass spectrometry (AP-MS) results into input files for interaction scoring tools such as SAINTexpress. The package is released under the GPL (version 3 or later) and needs no registration; source code is on GitHub. CM4AI processes MaxQuant evidence files from its AP-MS experiments with artMS to generate SAINT input files.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://bioconductor.org/packages/artMS/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/biodavidjm/artMS",
+      "responsible_organization": [
+        "B2AI_ORG:153"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1588",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Cell Ranger",
+      "description": "10x Genomics Cell Ranger single cell analysis pipelines",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "scrnaseqanalysis",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:321"
+      ],
+      "purpose_detail": "Cell Ranger is a set of analysis pipelines from 10x Genomics for processing sequencing data from Chromium single cell assays, including gene expression, feature barcoding (such as CRISPR guide capture and cell surface protein), and immune profiling. Pipelines such as cellranger count, multi, vdj, and aggr align reads to a reference genome, assign reads to cell barcodes and UMIs, and output filtered feature-barcode matrices, BAM files, summary metrics, and Loupe browser files. Source code is published on GitHub, but the 10x Genomics license limits use to data generated with 10x Genomics products and forbids redistribution. Versions are numbered by release (10.1.0 was released in August 2026). CM4AI aligned its Chromium FASTQ files to human genome GRCh38 and its CRISPR library with Cell Ranger 7.1.0 and used cellranger count and cellranger aggr to build count matrices.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://github.com/10XGenomics/cellranger",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/ncomms14049",
+        "ref_title": "Massively parallel digital transcriptional profiling of single cells",
+        "ref_authors": [
+          "Zheng GXY",
+          "Terry JM",
+          "Belgrader P",
+          "Ryvkin P",
+          "Bent ZW",
+          "Wilson R",
+          "Ziraldo SB",
+          "Wheeler TD",
+          "McDermott GP",
+          "Zhu J",
+          "Gregory MT",
+          "Shuga J",
+          "Montesclaros L",
+          "Underwood JG",
+          "Masquelier DA",
+          "Nishimura SY",
+          "Schnall-Levin M",
+          "Wyatt PW",
+          "Hindson CM",
+          "Bharadwaj R",
+          "Wong A",
+          "Ness KD",
+          "Beppu LW",
+          "Deeg HJ",
+          "McFarland C",
+          "Loeb KR",
+          "Valente WJ",
+          "Ericson NG",
+          "Stevens EA",
+          "Radich JP",
+          "Mikkelsen TS",
+          "Hindson BJ",
+          "Bielas JH"
+        ],
+        "ref_publication_year": 2017,
+        "ref_journal": "Nature Communications"
+      },
+      "formal_specification": "https://github.com/10XGenomics/cellranger",
+      "responsible_organization": [
+        "B2AI_ORG:321"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1589",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Cytoscape Web",
+      "description": "Cytoscape Web, a browser-based implementation of Cytoscape",
+      "related_to": [
+        "B2AI_STANDARD:748",
+        "B2AI_STANDARD:805",
+        "B2AI_STANDARD:1336"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "datavisualization"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:154",
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "Cytoscape Web is a browser-based implementation of the Cytoscape network visualization and analysis platform, developed by the Cytoscape Consortium with major contributions from the Ideker lab at the University of California San Diego. It runs entirely in a web browser without installation, supports data-driven visual styles compatible with Cytoscape desktop, reads and writes the CX2 network exchange format, and integrates with NDEx for storing and sharing networks and with Cytoscape service apps for remote analysis. The code is MIT licensed on GitHub, and the hosted application is free to use, with an optional NDEx account for saving networks to the cloud. This 2025 application is distinct from an older Flash-based library also named Cytoscape Web (Lopes et al. 2010). CM4AI team members helped design and implement Cytoscape Web, and CM4AI uses it to display cell maps, including a circle packing cell view.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://web.cytoscape.org",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkaf365",
+        "ref_title": "Cytoscape Web: bringing network biology to the browser",
+        "ref_authors": [
+          "Ono K",
+          "Fong D",
+          "Gao C",
+          "Churas C",
+          "Pillich R",
+          "Lenkiewicz J",
+          "Pratt D",
+          "Pico AR",
+          "Hanspers K",
+          "Xin Y",
+          "Morris J",
+          "Kucera M",
+          "Franz M",
+          "Lopes C",
+          "Bader G",
+          "Ideker T",
+          "Chen J"
+        ],
+        "ref_publication_year": 2025,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "formal_specification": "https://github.com/cytoscape/cytoscape-web",
+      "responsible_organization": [
+        "B2AI_ORG:194"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1590",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "FAIR Guiding Principles",
+      "description": "FAIR Guiding Principles for scientific data management and stewardship",
+      "related_to": [
+        "B2AI_STANDARD:328"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "guidelines",
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:40",
+        "B2AI_TOPIC:64",
+        "B2AI_TOPIC:5"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:32"
+      ],
+      "purpose_detail": "The FAIR Guiding Principles are a set of fifteen high-level principles stating that scientific data and metadata should be Findable, Accessible, Interoperable, and Reusable, with particular emphasis on machine-actionability. They emerged from the 2014 Lorentz Center workshop Jointly Designing a Data FAIRport, were published by Wilkinson and colleagues in Scientific Data in 2016, and are hosted as a community statement by FORCE11, with explanatory pages maintained by the GO FAIR initiative. The principles (F1-F4, A1-A2, I1-I3, R1) cover persistent identifiers, rich metadata, standard retrieval protocols, shared vocabularies, provenance, and clear usage licenses, but do not prescribe specific technologies. They are openly available without registration. This entry covers the original data principles; the derived FAIR4RS principles for research software are a separate entry. CM4AI states that its data are released as FAIR digital objects with AI- readiness metadata.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.go-fair.org/fair-principles/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/sdata.2016.18",
+        "ref_title": "The FAIR Guiding Principles for scientific data management and stewardship",
+        "ref_authors": [
+          "Wilkinson MD",
+          "Dumontier M",
+          "Aalbersberg IJ",
+          "Appleton G",
+          "Axton M",
+          "Baak A",
+          "Blomberg N",
+          "Boiten JW",
+          "da Silva Santos LB",
+          "Bourne PE",
+          "Bouwman J",
+          "Brookes AJ",
+          "Clark T",
+          "Crosas M",
+          "Dillo I",
+          "Dumon O",
+          "Edmunds S",
+          "Evelo CT",
+          "Finkers R",
+          "Gonzalez-Beltran A",
+          "Gray AJG",
+          "Groth P",
+          "Goble C",
+          "Grethe JS",
+          "Heringa J",
+          "'t Hoen PAC",
+          "Hooft R",
+          "Kuhn T",
+          "Kok R",
+          "Kok J",
+          "Lusher SJ",
+          "Martone ME",
+          "Mons A",
+          "Packer AL",
+          "Persson B",
+          "Rocca-Serra P",
+          "Roos M",
+          "van Schaik R",
+          "Sansone SA",
+          "Schultes E",
+          "Sengstag T",
+          "Slater T",
+          "Strawn G",
+          "Swertz MA",
+          "Thompson M",
+          "van der Lei J",
+          "van Mulligen E",
+          "Velterop J",
+          "Waagmeester A",
+          "Wittenburg P",
+          "Wolstencroft K",
+          "Zhao J",
+          "Mons B"
+        ],
+        "ref_publication_year": 2016,
+        "ref_journal": "Scientific Data"
+      },
+      "formal_specification": "https://force11.org/info/the-fair-data-principles/",
+      "responsible_organization": [
+        "B2AI_ORG:32"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1591",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "HiDeF",
+      "description": "Hierarchical community Decoding Framework",
+      "related_to": [
+        "B2AI_STANDARD:1595",
+        "B2AI_STANDARD:748",
+        "B2AI_STANDARD:805"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:154"
+      ],
+      "purpose_detail": "HiDeF (Hierarchical community Decoding Framework) is an open-source Python tool for multiscale community detection in networks and other omics data. Developed by Fan Zheng and colleagues in the Ideker lab at the University of California San Diego, it sweeps the resolution parameter of graph community detection, retains communities that persist across many resolutions, and assembles them into a hierarchy in which smaller communities nest within larger ones. Output hierarchies can be loaded into Cytoscape and NDEx. HiDeF is distributed under the BSD 3-Clause license from GitHub without registration; release 1.1.5 dates from January 2024. CM4AI uses HiDeF in its cellmaps_generate_hierarchy tool to build cell map hierarchies from coembeddings, performing pan-resolution community detection on protein networks.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/fanzheng10/HiDeF",
+      "publication": {
+        "ref_url": "https://doi.org/10.1186/s13059-020-02228-4",
+        "ref_title": "HiDeF: identifying persistent structures in multiscale 'omics data",
+        "ref_authors": [
+          "Zheng F",
+          "Zhang S",
+          "Churas C",
+          "Pratt D",
+          "Bahar I",
+          "Ideker T"
+        ],
+        "ref_publication_year": 2021,
+        "ref_journal": "Genome Biology"
+      },
+      "formal_specification": "https://github.com/fanzheng10/HiDeF",
+      "responsible_organization": [
+        "B2AI_ORG:154"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1592",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "MSstats",
+      "description": "MSstats R package for statistical analysis of quantitative mass spectrometry proteomics",
+      "related_to": [
+        "B2AI_STANDARD:705",
+        "B2AI_STANDARD:833"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:74",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:322"
+      ],
+      "purpose_detail": "MSstats is an open-source R package, distributed through Bioconductor, for statistical relative quantification of proteins and peptides in mass spectrometry-based proteomics. It is developed by the Vitek lab at Northeastern University. MSstats fits linear mixed-effects models to feature-level intensities to summarize protein abundance and test for differential abundance, and it supports data-dependent acquisition, data-independent acquisition, and selected reaction monitoring experiments. Converter functions import output from MaxQuant, Skyline, Spectronaut, OpenMS, and other tools into a standard long table format. The package is released under the Artistic-2.0 license and needs no registration; the current development line is MSstats 4. CM4AI publishes AP-MS drug effect tables computed with MSstats and distributes peptide-level data in MSstats-compatible long format.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://msstats.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/bioinformatics/btu305",
+        "ref_title": "MSstats: an R package for statistical analysis of quantitative mass spectrometry-based proteomic experiments",
+        "ref_authors": [
+          "Choi M",
+          "Chang CY",
+          "Clough T",
+          "Broudy D",
+          "Killeen T",
+          "MacLean B",
+          "Vitek O"
+        ],
+        "ref_publication_year": 2014,
+        "ref_journal": "Bioinformatics"
+      },
+      "formal_specification": "https://github.com/Vitek-Lab/MSstats",
+      "responsible_organization": [
+        "B2AI_ORG:322"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1593",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "PrInCE",
+      "description": "Predicting Interactomes from Co-Elution",
+      "related_to": [
+        "B2AI_STANDARD:705",
+        "B2AI_STANDARD:833"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:323"
+      ],
+      "purpose_detail": "PrInCE (Predicting Interactomes from Co-Elution) is a computational method and software for predicting protein-protein interactions from co- fractionation mass spectrometry (CF-MS) data, such as size-exclusion chromatography profiles. It was developed in the Foster lab at the University of British Columbia. PrInCE derives features from pairs of protein elution profiles, including correlation and fitted Gaussian peaks, and trains a machine learning classifier against a reference set of known protein complexes to score candidate interactions at a chosen precision. The original implementation was described by Stacey and colleagues in 2017; the tool is now maintained as an open-source R package on Bioconductor and GitHub, available without registration. CM4AI reports running PrInCE with default parameters in its cell mapping analyses.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://bioconductor.org/packages/PrInCE/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1186/s12859-017-1865-8",
+        "ref_title": "A rapid and accurate approach for prediction of interactomes from co-elution data (PrInCE)",
+        "ref_authors": [
+          "Stacey RG",
+          "Skinnider MA",
+          "Scott NE",
+          "Foster LJ"
+        ],
+        "ref_publication_year": 2017,
+        "ref_journal": "BMC Bioinformatics"
+      },
+      "formal_specification": "https://github.com/fosterlab/PrInCE",
+      "responsible_organization": [
+        "B2AI_ORG:323"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1594",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "STRING",
+      "description": "Search Tool for the Retrieval of Interacting Genes/Proteins",
+      "related_to": [
+        "B2AI_STANDARD:805"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:62",
+        "B2AI_TOPIC:28"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:310",
+        "B2AI_ORG:210"
+      ],
+      "purpose_detail": "STRING (Search Tool for the Retrieval of Interacting Genes/Proteins) is a database of known and predicted protein-protein associations, covering both physical interactions and functional associations. It is developed by a consortium that includes the SIB Swiss Institute of Bioinformatics, the University of Zurich, the Novo Nordisk Foundation Center for Protein Research at the University of Copenhagen, and EMBL. Associations are scored from several evidence channels, including experimental data, curated pathway databases, co-expression, text mining, genomic neighborhood, gene fusion, and phylogenetic co-occurrence. Version 12.0 covers more than 12,000 organisms. Data can be searched on the website, queried through an API, or downloaded in bulk without registration, and are distributed under the CC BY 4.0 license. CM4AI cites the STRING v12 interactome by its NDEx identifier and built a proof-of-concept cell map from STRING associations.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://string-db.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkac1000",
+        "ref_title": "The STRING database in 2023: protein-protein association networks and functional enrichment analyses for any sequenced genome of interest",
+        "ref_authors": [
+          "Szklarczyk D",
+          "Kirsch R",
+          "Koutrouli M",
+          "Nastou K",
+          "Mehryary F",
+          "Hachilif R",
+          "Gable AL",
+          "Fang T",
+          "Doncheva NT",
+          "Pyysalo S",
+          "Bork P",
+          "Jensen LJ",
+          "von Mering C"
+        ],
+        "ref_publication_year": 2023,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "formal_specification": "https://string-db.org/cgi/download",
+      "responsible_organization": [
+        "B2AI_ORG:310",
+        "B2AI_ORG:210"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1595",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "leidenalg",
+      "description": "Python implementation of the Leiden algorithm for community detection",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "concerns_data_topic": [
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:324"
+      ],
+      "purpose_detail": "leidenalg is an open-source Python package implementing the Leiden algorithm for community detection in networks, built on the python-igraph library. The Leiden algorithm, introduced by Traag, Waltman, and van Eck at the Centre for Science and Technology Studies of Leiden University, improves on the Louvain method by guaranteeing that detected communities are well connected. The package, maintained by Vincent Traag, optimizes several quality functions, including modularity, the Constant Potts Model, and Reichardt-Bornholdt models, supports resolution parameters, multiplex networks, and fixed node memberships, and is licensed under GPL-3.0. It is installed from PyPI or conda without registration; release 0.12.0 appeared in May 2026. The CM4AI cellmaps_generate_hierarchy tool depends on leidenalg version 0.9.1 for community detection.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://leidenalg.readthedocs.io/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41598-019-41695-z",
+        "ref_title": "From Louvain to Leiden: guaranteeing well-connected communities",
+        "ref_authors": [
+          "Traag VA",
+          "Waltman L",
+          "van Eck NJ"
+        ],
+        "ref_publication_year": 2019,
+        "ref_journal": "Scientific Reports"
+      },
+      "formal_specification": "https://github.com/vtraag/leidenalg",
+      "responsible_organization": [
+        "B2AI_ORG:324"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1596",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "PhenoGraph",
+      "description": "PhenoGraph graph-based clustering of high-dimensional single-cell data",
+      "related_to": [
+        "B2AI_STANDARD:1595"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "scrnaseqanalysis"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:155"
+      ],
+      "purpose_detail": "PhenoGraph is a clustering method for partitioning high-dimensional single-cell measurements into phenotypically distinct subpopulations. It builds a k-nearest neighbor graph of cells, reweights edges by the Jaccard similarity of shared neighbors, and applies Louvain (or optionally Leiden) community detection to the resulting graph. It was introduced by Levine and colleagues in the Pe'er and Nolan labs in 2015 for mass cytometry data from acute myeloid leukemia and was later released as an open-source Python package maintained by the Pe'er lab, now at Memorial Sloan Kettering Cancer Center. The package is MIT licensed and installed from PyPI without registration; version 1.5.7 was released in October 2020. The CM4AI cellmaps_coembedding tool lists phenograph 1.5.7 or later as a dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/dpeerlab/PhenoGraph",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.cell.2015.05.047",
+        "ref_title": "Data-Driven Phenotypic Dissection of AML Reveals Progenitor-like Cells that Correlate with Prognosis",
+        "ref_authors": [
+          "Levine JH",
+          "Simonds EF",
+          "Bendall SC",
+          "Davis KL",
+          "Amir EaD",
+          "Tadmor MD",
+          "Litvin O",
+          "Fienberg HG",
+          "Jager A",
+          "Zunder ER",
+          "Finck R",
+          "Gedman AL",
+          "Radtke I",
+          "Downing JR",
+          "Pe'er D",
+          "Nolan GP"
+        ],
+        "ref_publication_year": 2015,
+        "ref_journal": "Cell"
+      },
+      "formal_specification": "https://github.com/dpeerlab/PhenoGraph",
+      "responsible_organization": [
+        "B2AI_ORG:155"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1597",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "UMAP",
+      "description": "Uniform Manifold Approximation and Projection",
+      "related_to": [
+        "B2AI_STANDARD:1467"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-10",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "datavisualization"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:74",
+        "B2AI_TOPIC:58"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:117",
+        "B2AI_ORG:325"
+      ],
+      "purpose_detail": "UMAP (Uniform Manifold Approximation and Projection) is a non-linear dimensionality reduction technique grounded in Riemannian geometry and algebraic topology, widely used to visualize high-dimensional data such as single-cell profiles and learned embeddings in two or three dimensions. The reference implementation is the umap-learn Python package, created by Leland McInnes of the Tutte Institute for Mathematics and Computing with John Healy and other contributors. It offers a scikit-learn compatible API, supports supervised and semi- supervised embedding, custom distance metrics, and transforming new data, and is released under the BSD 3-Clause license on PyPI and conda without registration; version 0.6.0 was released in November 2026. CM4AI reduces embeddings to two dimensions with UMAP, and the Bridge2AI-Voice senselab package depends on umap-learn 0.5.4 or later.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://umap-learn.readthedocs.io/",
+      "publication": {
+        "ref_url": "https://doi.org/10.21105/joss.00861",
+        "ref_title": "UMAP: Uniform Manifold Approximation and Projection",
+        "ref_authors": [
+          "McInnes L",
+          "Healy J",
+          "Saul N",
+          "Grossberger L"
+        ],
+        "ref_publication_year": 2018,
+        "ref_journal": "Journal of Open Source Software"
+      },
+      "formal_specification": "https://github.com/lmcinnes/umap",
+      "responsible_organization": [
+        "B2AI_ORG:325"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1598",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "BioPlex",
+      "description": "BioPlex human protein-protein interaction network (Biophysical Interactions of ORFeome-derived complexes)",
+      "related_to": [
+        "B2AI_STANDARD:805"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:163"
+      ],
+      "purpose_detail": "BioPlex (Biophysical Interactions of ORFeome-derived complexes) is a proteome-scale map of the human interactome produced by the Gygi and Harper laboratories at Harvard Medical School. Interactions are identified by affinity purification and mass spectrometry (AP-MS) of epitope-tagged ORFeome baits expressed in human cell lines. BioPlex 1.0 (2015) and 2.0 (2017) were built in HEK293T cells, and BioPlex 3.0 (2021) adds a second network in HCT116 cells, covering more than 100,000 interactions among roughly 15,000 proteins in HEK293T alone. Networks, bait lists, and interaction scores are freely downloadable from the BioPlex website without registration and are also distributed through NDEx. CM4AI downloaded the BioPlex v3 AP-MS network from NDEx as an input protein interaction resource for building its integrated cell maps.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://bioplex.hms.harvard.edu/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.cell.2021.04.011",
+        "ref_title": "Dual proteome-scale networks reveal cell-specific remodeling of the human interactome",
+        "ref_authors": [
+          "Huttlin EL",
+          "Bruckner RJ",
+          "Navarrete-Perea J",
+          "Cannon JR",
+          "Baltier K",
+          "Gebreab F",
+          "Gygi MP",
+          "Thornock A",
+          "Zarraga G",
+          "Tam S",
+          "Szpyt J",
+          "Gassaway BM",
+          "Panov A",
+          "Parzen H",
+          "Fu S",
+          "Golbazi A",
+          "Maenpaa E",
+          "Stricker K",
+          "Guha Thakurta S",
+          "Zhang T",
+          "Rad R",
+          "Pan J",
+          "Nusinow DP",
+          "Paulo JA",
+          "Schweppe DK",
+          "Vaites LP",
+          "Harper JW",
+          "Gygi SP"
+        ],
+        "ref_publication_year": 2021,
+        "ref_journal": "Cell"
+      },
+      "formal_specification": "https://bioplex.hms.harvard.edu/interactions.php",
+      "responsible_organization": [
+        "B2AI_ORG:163"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1599",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "ColabFold",
+      "description": "ColabFold protein structure and complex prediction software",
+      "related_to": [
+        "B2AI_STANDARD:263"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:27",
+        "B2AI_TOPIC:58",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:24",
+        "B2AI_ORG:326"
+      ],
+      "purpose_detail": "ColabFold is open-source software for predicting protein structures and protein complexes with AlphaFold2 and AlphaFold-Multimer (developed by DeepMind) and RoseTTAFold. It replaces the original multiple sequence alignment step with fast MMseqs2 searches against UniRef and environmental sequence databases, which cuts prediction time substantially. ColabFold was developed by Mirdita, Ovchinnikov, Steinegger and colleagues, with the Steinegger lab at Seoul National University maintaining the code under the MIT license. It runs in Google Colab notebooks or locally through localcolabfold, a separately maintained MIT-licensed installer by Yoshitaka Moriwaki that bundles ColabFold and its dependencies for Linux, macOS, and Windows (WSL2). No registration is required. CM4AI ran AlphaFold-Multimer on candidate protein pairs using localcolabfold with default settings.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/sokrypton/ColabFold",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41592-022-01488-1",
+        "ref_title": "ColabFold: making protein folding accessible to all",
+        "ref_authors": [
+          "Mirdita M",
+          "Schutze K",
+          "Moriwaki Y",
+          "Heo L",
+          "Ovchinnikov S",
+          "Steinegger M"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Nature Methods"
+      },
+      "formal_specification": "https://github.com/YoshitakaMo/localcolabfold",
+      "responsible_organization": [
+        "B2AI_ORG:326"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1600",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "DIA-NN",
+      "description": "DIA-NN data-independent acquisition proteomics analysis software",
+      "related_to": [
+        "B2AI_STANDARD:221"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:123",
+        "B2AI_ORG:327"
+      ],
+      "purpose_detail": "DIA-NN is software for processing data-independent acquisition (DIA) mass spectrometry proteomics data. It uses deep neural networks to score peptide identifications and applies interference correction to quantify precursors, peptides, and proteins, supporting both spectral-library and library-free searches. DIA-NN was created by Vadim Demichev in the Ralser laboratory and is now developed by Aptila Biotech. It is closed-source; an older Academia build is distributed free of charge through GitHub releases for non-profit academic research, while the current Enterprise version (2.x) requires a commercial or trial license from Aptila Biotech or Thermo Fisher. It reads vendor raw files, mzML, and common spectral library formats and writes Parquet and TSV reports. CM4AI searched its acquired SEC-MS data with DIA-NN version 1.8.1.0.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://github.com/vdemichev/DiaNN",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41592-019-0638-x",
+        "ref_title": "DIA-NN: neural networks and interference correction enable deep proteome coverage in high throughput",
+        "ref_authors": [
+          "Demichev V",
+          "Messner CB",
+          "Vernardis SI",
+          "Lilley KS",
+          "Ralser M"
+        ],
+        "ref_publication_year": 2020,
+        "ref_journal": "Nature Methods"
+      },
+      "formal_specification": "https://github.com/vdemichev/DiaNN",
+      "responsible_organization": [
+        "B2AI_ORG:327"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1601",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "GPT-4",
+      "description": "GPT-4 large multimodal language model",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "machinelearningframework",
+        "text",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:16",
+        "B2AI_TOPIC:32",
+        "B2AI_TOPIC:58"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:328"
+      ],
+      "purpose_detail": "GPT-4 is a large multimodal language model developed by OpenAI and released in March 2023. It accepts text and image inputs and produces text outputs, and is a Transformer-based model pre-trained on public and licensed data and then fine-tuned with reinforcement learning from human feedback. Model weights, architecture details, and training data are not public. Access is through the ChatGPT interface or the paid OpenAI API (and Microsoft Azure OpenAI Service), both of which require an account and API key; several later variants (GPT-4 Turbo, GPT-4o) followed the original release. OpenAI documented its capabilities and safety evaluation in the GPT-4 Technical Report. CM4AI prompted GPT-4 with the literature about the proteins in each assembly of its cell map to propose names for protein assemblies, keeping names with confidence of at least 0.85.",
+      "is_open": false,
+      "requires_registration": true,
+      "url": "https://openai.com/index/gpt-4-research/",
+      "publication": {
+        "ref_url": "https://doi.org/10.48550/arxiv.2303.08774",
+        "ref_title": "GPT-4 Technical Report",
+        "ref_authors": [
+          "OpenAI"
+        ],
+        "ref_publication_year": 2023,
+        "ref_journal": "arXiv"
+      },
+      "formal_specification": "https://platform.openai.com/docs/models",
+      "responsible_organization": [
+        "B2AI_ORG:328"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1602",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "MeSH",
+      "description": "Medical Subject Headings controlled vocabulary",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "codesystem",
+        "standards_process_maturity_final"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:16",
+        "B2AI_TOPIC:32",
+        "B2AI_TOPIC:53",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:74"
+      ],
+      "purpose_detail": "Medical Subject Headings (MeSH) is the controlled, hierarchically organized vocabulary produced by the US National Library of Medicine (NLM) for indexing, cataloging, and searching biomedical literature, including MEDLINE and PubMed. It contains about 30,000 descriptors arranged in 16 tree categories (anatomy, organisms, diseases, chemicals and drugs, and others), plus qualifiers and a large set of supplementary concept records for chemicals, diseases, and organisms. MeSH is updated annually, with each new year's vocabulary released in late fall. It can be browsed through the MeSH Browser and downloaded free of charge in XML, ASCII, and RDF formats without registration, and is also a source vocabulary in the UMLS Metathesaurus. CM4AI uses MeSH as the defined term set for keyword annotations in the metadata of its published datasets.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.nlm.nih.gov/mesh/meshhome.html",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://www.nlm.nih.gov/databases/download/mesh.html",
+      "responsible_organization": [
+        "B2AI_ORG:74"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1603",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "MyGene.info",
+      "description": "MyGene.info gene annotation web service",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:62",
+        "B2AI_TOPIC:64"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:329"
+      ],
+      "purpose_detail": "MyGene.info is a web service that provides gene annotation data through a REST API, built on the BioThings framework and maintained by the Su and Wu laboratories at Scripps Research. It aggregates annotations from sources such as NCBI Entrez Gene, Ensembl, UniProt, HGNC, Gene Ontology, and pathway databases into JSON gene documents that can be queried by symbol, identifier, or keyword and retrieved in batches, and it keeps these sources updated on a regular schedule. The service is free to use without registration, its code is openly available on GitHub, and official clients include the mygene Python package (current release 3.2.2) and an R/Bioconductor package. CM4AI's cellmaps_imagedownloader tool, which retrieves Human Protein Atlas images, lists the mygene Python client as a dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://mygene.info/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1186/s13059-016-0953-9",
+        "ref_title": "High-performance web services for querying gene and variant annotation",
+        "ref_authors": [
+          "Xin J",
+          "Mark A",
+          "Afrasiabi C",
+          "Tsueng G",
+          "Juchler M",
+          "Gopal N",
+          "Stupp GS",
+          "Putman TE",
+          "Ainscough BJ",
+          "Griffith OL",
+          "Torkamani A",
+          "Whetzel PL",
+          "Mungall CJ",
+          "Mooney SD",
+          "Su AI",
+          "Wu C"
+        ],
+        "ref_publication_year": 2016,
+        "ref_journal": "Genome Biology"
+      },
+      "formal_specification": "https://github.com/biothings/mygene.info",
+      "responsible_organization": [
+        "B2AI_ORG:329"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1604",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Sequest",
+      "description": "SEQUEST tandem mass spectrometry database search algorithm",
+      "related_to": [
+        "B2AI_STANDARD:742"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "proteindata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:123"
+      ],
+      "purpose_detail": "Sequest (SEQUEST) is a database search algorithm that identifies peptides from tandem mass spectra (MS/MS) by correlating observed fragment spectra with theoretical spectra generated from protein sequence databases, scoring matches with a cross-correlation (XCorr) function. It was developed by Jimmy Eng and John Yates at the University of Washington and published in 1994, and was among the first automated peptide identification methods. The algorithm is licensed to Thermo Fisher Scientific, which distributes it as SEQUEST HT within its commercial Proteome Discoverer software; a license must be purchased. Comet is an open-source descendant of the same approach. CM4AI identified proteins from MS2 spectra with Sequest in its proteomics experiments.",
+      "is_open": false,
+      "requires_registration": true,
+      "url": "https://www.thermofisher.com/us/en/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-software/multi-omics-data-analysis/proteome-discoverer-software.html",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/1044-0305(94)80016-2",
+        "ref_title": "An approach to correlate tandem mass spectral data of peptides with amino acid sequences in a protein database",
+        "ref_authors": [
+          "Eng JK",
+          "McCormack AL",
+          "Yates JR"
+        ],
+        "ref_publication_year": 1994,
+        "ref_journal": "Journal of the American Society for Mass Spectrometry"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:123"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1605",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Cell Maps VNN",
+      "description": "Cell Maps Visible Neural Network (VNN) Tool (cellmaps_vnn)",
+      "related_to": [
+        "B2AI_STANDARD:764"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit",
+        "machinelearningframework",
+        "implementation_maturity_pilot"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:8",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:58"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:154"
+      ],
+      "purpose_detail": "Cell Maps VNN (cellmaps_vnn) is a Python toolkit for building, training, and applying visible neural networks, interpretable models whose architecture mirrors a biological hierarchy of protein assemblies, to predict cellular responses to drugs. It was developed by the Ideker laboratory at UC San Diego as part of the CM4AI Cell Maps toolkit and follows the visible neural network approach introduced with DCell. The tool takes a hierarchy in HCX format, such as one produced by cellmaps_generate_hierarchy, plus cell feature files, and writes separate training, prediction, and annotation outputs registered as RO-Crates through FAIRSCAPE. It is distributed under the MIT license via GitHub and PyPI (version 0.3.0) with documentation on Read the Docs. CM4AI provides the VNN tool to create and use interpretable models of drug response built on its cell maps.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://cellmaps-vnn.readthedocs.io/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/nmeth.4627",
+        "ref_title": "Using deep learning to model the hierarchical structure and function of a cell",
+        "ref_authors": [
+          "Ma J",
+          "Yu MK",
+          "Fong S",
+          "Ono K",
+          "Sage E",
+          "Demchak B",
+          "Sharan R",
+          "Ideker T"
+        ],
+        "ref_publication_year": 2018,
+        "ref_journal": "Nature Methods"
+      },
+      "formal_specification": "https://github.com/idekerlab/cellmaps_vnn",
+      "responsible_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:154"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1606",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "node2vec",
+      "description": "node2vec algorithm for learning node embeddings in networks",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "machinelearningframework"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:58",
+        "B2AI_TOPIC:75"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116",
+        "B2AI_ORG:186"
+      ],
+      "purpose_detail": "node2vec is an algorithmic framework for learning continuous vector representations (embeddings) of nodes in a network. It generates biased second-order random walks controlled by a return parameter and an in-out parameter, which let it balance breadth-first and depth-first exploration, and then trains a skip-gram model on the walks so that nodes with similar neighborhoods or structural roles receive similar vectors. It was introduced by Aditya Grover and Jure Leskovec at Stanford University in 2016, and the reference implementation is available under the MIT license through GitHub and the Stanford SNAP project, with many independent reimplementations. The embeddings support node classification and link prediction. CM4AI uses node2vec in its cellmaps_ppi_embedding tool to generate embeddings from AP-MS protein-protein interaction networks.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://snap.stanford.edu/node2vec/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1145/2939672.2939754",
+        "ref_title": "node2vec: Scalable Feature Learning for Networks",
+        "ref_authors": [
+          "Grover A",
+          "Leskovec J"
+        ],
+        "ref_publication_year": 2016,
+        "ref_journal": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
+      },
+      "formal_specification": "https://github.com/aditya-grover/node2vec",
+      "responsible_organization": [
+        "B2AI_ORG:186"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1607",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "scikit-image",
+      "description": "scikit-image image processing library for Python",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-11",
+      "used_in_bridge2ai": true,
+      "collection": [
+        "toolkit",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:116"
+      ],
+      "purpose_detail": "scikit-image is an open-source Python library of image processing algorithms built on NumPy and SciPy. It provides routines for filtering, segmentation, feature detection, geometric transformation, morphology, color space conversion, restoration, measurement of labeled regions, and reading and writing images, operating on images represented as NumPy arrays. The library is developed by a volunteer community of contributors, is released under a BSD-style license, and is installed from PyPI or conda without registration; the current release series is 0.26. It is widely used for microscopy and other scientific image analysis. CM4AI's cellmaps_image_embedding tool, which generates embeddings from immunofluorescence images, lists scikit-image as a dependency.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://scikit-image.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.7717/peerj.453",
+        "ref_title": "scikit-image: image processing in Python",
+        "ref_authors": [
+          "van der Walt S",
+          "Schonberger JL",
+          "Nunez-Iglesias J",
+          "Boulogne F",
+          "Warner JD",
+          "Yager N",
+          "Gouillart E",
+          "Yu T"
+        ],
+        "ref_publication_year": 2014,
+        "ref_journal": "PeerJ"
+      },
+      "formal_specification": "https://github.com/scikit-image/scikit-image"
     }
   ],
   "@type": "DataStandardOrToolContainer"
