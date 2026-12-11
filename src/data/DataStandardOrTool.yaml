@@ -84046,3 +84046,1946 @@ data_standardortools_collection:
   used_in_bridge2ai: true
   publication:
     ref_url: ''
+- id: B2AI_STANDARD:1507
+  category: B2AI_STANDARD:Registry
+  concerns_data_topic:
+  - B2AI_TOPIC:29
+  - B2AI_TOPIC:14
+  - B2AI_TOPIC:6
+  - B2AI_TOPIC:11
+  - B2AI_TOPIC:68
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: AHRQ Social Determinants of Health Database, now the Community-Level Health
+    Database
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: AHRQ SDOH Database
+  purpose_detail: The AHRQ Social Determinants of Health (SDOH) Database is a set of
+    community-level data files compiled by the US Agency for Healthcare Research and
+    Quality from multiple federal and other public sources. Version 1 provided annual
+    county and census tract files for 2009 to 2020 and ZIP Code files for 2011 to 2020,
+    with variables grouped into five domains (social context, economic context, education,
+    physical infrastructure, and healthcare context), plus codebooks and source
+    documentation. AHRQ has since replaced it with the Community-Level Health (CLH)
+    Database, which extends coverage through 2023 and adds census block group files, and
+    advises against mixing variables from the two versions. The files are free to
+    download from the AHRQ website without registration. CHoRUS links patient locations
+    to SDoH indices, including the AHRQ measures, through PostGIS-based GIS linkage in
+    its exposure data workflow.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:2
+  url: https://www.ahrq.gov/sdoh/data-analytics/sdoh-data.html
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1508
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:78
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: EHDEN R package for quality control inspection of an OMOP CDM instance
+  formal_specification: https://github.com/EHDEN/CdmInspection
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:76
+  is_open: true
+  name: CdmInspection
+  purpose_detail: CdmInspection is an R package from the European Health Data and
+    Evidence Network (EHDEN) that supports quality control inspection of a database in
+    the OMOP Common Data Model as part of the EHDEN data partner inspection procedure. It
+    builds on results from ACHILLES and the Data Quality Dashboard and adds vocabulary
+    checks (unmapped source codes and records, top mapped and unmapped codes per domain,
+    drug mapping level, source-to-concept map extraction) and technical infrastructure
+    checks (query performance, Achilles timings, installed R and HADES packages, ATLAS
+    and WebAPI status). Results are written into a Word report template that an
+    inspector completes to judge ETL completeness and readiness to join OHDSI and EHDEN
+    network studies. It is released under the Apache 2.0 license (version 1.2.4, April
+    2024). CHoRUS generates its central data quality reports with an R package based on
+    CdmInspection.
+  related_to:
+  - B2AI_STANDARD:243
+  - B2AI_STANDARD:1306
+  - B2AI_STANDARD:733
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:283
+  url: https://github.com/EHDEN/CdmInspection
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1509
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - codesystem
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:67
+  - B2AI_TOPIC:64
+  - B2AI_TOPIC:9
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: ISBT 128 standard for terminology, identification, coding, and labeling
+    of medical products of human origin
+  formal_specification: https://iccbba.org/tech-spec/
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: false
+  name: ISBT 128
+  purpose_detail: ISBT 128 is the global standard for the terminology, identification,
+    coding, and labeling of medical products of human origin, including blood, cellular
+    therapy, tissue, human milk, and organ products. It is maintained by ICCBBA, a US
+    nonprofit organization, and defines a facility identification code, donation
+    identification numbers, barcode and data structure formats, a standard terminology,
+    and Product Description Codes held in the ICCBBA product code database. The technical
+    specification and reference tables are published on the ICCBBA website. Facilities
+    that apply ISBT 128 labels must register with ICCBBA and pay a one-time registration
+    fee and an annual license fee, while facilities that only scan ISBT 128 barcodes can
+    receive code updates through their software vendor. CHoRUS guidance for blood
+    transfusion data prefers valid standard ISBT concepts for granular blood products
+    when the source code can be resolved and licensing allows.
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:284
+  url: https://iccbba.org/our-standard/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1510
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - datavisualization
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OsiriX DICOM image viewer and PACS workstation for macOS
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: false
+  name: OsiriX
+  purpose_detail: OsiriX is an image processing application for macOS that views and
+    manages DICOM images and provides 2D, 3D, and 4D post-processing and PACS
+    connectivity. It was first released in 2004 as open source software by Antoine
+    Rosset, Luca Spadola, and Osman Ratib and is now developed by Pixmeo in Geneva,
+    Switzerland. The current commercial edition, OsiriX MD, is FDA cleared as a Class II
+    medical device and CE marked and is sold by subscription, while OsiriX Lite is a free
+    demonstration version with limited features that is not certified for clinical use.
+    It runs on Intel and Apple Silicon Macs and supports plugins for custom processing
+    tools. The open source Horos viewer was derived from the earlier open source OsiriX
+    code. The CHoRUS imaging procedures ask sites to load DICOM files in Horos or OsiriX
+    to confirm that the files open before submission.
+  related_to:
+  - B2AI_STANDARD:98
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:285
+  url: https://www.osirix-viewer.com/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1007/s10278-004-1014-6
+    ref_title: 'OsiriX: An Open-Source Software for Navigating in Multidimensional DICOM
+      Images'
+    ref_authors:
+    - Rosset A
+    - Spadola L
+    - Ratib O
+    ref_publication_year: 2004
+    ref_journal: Journal of Digital Imaging
+- id: B2AI_STANDARD:1511
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - codesystem
+  - drugdata
+  concerns_data_topic:
+  - B2AI_TOPIC:8
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:53
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OHDSI RxNorm Extension drug vocabulary for drugs not covered by RxNorm
+  formal_specification: https://github.com/OHDSI/Vocabulary-v5.0/tree/master/RxNorm_E
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:76
+  is_open: true
+  name: RxNorm Extension
+  purpose_detail: RxNorm Extension is a drug vocabulary created and maintained by the
+    OHDSI Vocabulary Team as part of the OMOP Standardized Vocabularies. RxNorm, from the
+    US National Library of Medicine, covers drugs marketed in the United States, so drug
+    products used only in other countries, such as ingredient, dose form, and strength
+    combinations not on the US market, are added to RxNorm Extension using the same
+    concept classes and relationship structure as RxNorm. Together with RxNorm it
+    provides the Standard Concepts of the OMOP Drug domain, so that drug codes from
+    national drug vocabularies can be mapped to a single hierarchy. It is built by SQL
+    scripts in the OHDSI Vocabulary-v5.0 repository and distributed through ATHENA, where
+    downloading vocabularies requires a free account. CHoRUS OMOP mapping principles map
+    multicomponent drugs to separate RxNorm or RxNorm Extension ingredients.
+  related_to:
+  - B2AI_STANDARD:544
+  - B2AI_STANDARD:730
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:76
+  url: https://athena.ohdsi.org/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1512
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - machinelearningframework
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: CatBoost gradient boosting on decision trees library
+  formal_specification: https://github.com/catboost/catboost
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: CatBoost
+  purpose_detail: CatBoost is an open source library for gradient boosting on decision
+    trees, developed by Yandex and first released in 2017. It builds oblivious
+    (symmetric) trees and uses ordered boosting and ordered target statistics to handle
+    categorical features natively while limiting target leakage. It supports
+    classification, regression, and ranking, trains on CPU or GPU, and has interfaces for
+    Python, R, Java, and C++, with command-line tools and model export to formats such as
+    ONNX and CoreML. It is released under the Apache 2.0 license (version 1.2.10,
+    February 2026). The CHoRUS machine learning workspace Jupyter kernel installs the
+    gradient boosting libraries XGBoost, LightGBM, and CatBoost for analysis of CHoRUS
+    data.
+  related_to:
+  - B2AI_STANDARD:1467
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:286
+  url: https://catboost.ai/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1513
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - machinelearningframework
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Keras deep learning API for Python
+  formal_specification: https://github.com/keras-team/keras
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: Keras
+  purpose_detail: Keras is a high-level deep learning API for Python, created by
+    Francois Chollet and first released in 2015, and now developed by the Keras team at
+    Google with community contributors. It provides layers, models, optimizers, losses,
+    and training loops for building and training neural networks through sequential,
+    functional, and subclassing interfaces, along with pretrained models through
+    KerasHub. Keras 3 is multi-backend and runs the same model code on JAX, TensorFlow,
+    or PyTorch. It is released under the Apache 2.0 license (version 3.16.0, December
+    2026). The CHoRUS machine learning workspace Jupyter kernel pins Keras 3.7.0 for
+    model development on CHoRUS data.
+  related_to:
+  - B2AI_STANDARD:816
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:37
+  url: https://keras.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1514
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:19
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OpenCV Open Source Computer Vision Library
+  formal_specification: https://github.com/opencv/opencv
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:116
+  - B2AI_ORG:117
+  is_open: true
+  name: OpenCV
+  purpose_detail: OpenCV (Open Source Computer Vision Library) is a C++ library of
+    several thousand algorithms for image processing, video analysis, camera
+    calibration, feature detection, object tracking, and machine learning, started at
+    Intel around 1999 and now maintained by the nonprofit OpenCV.org with community
+    contributors. It has bindings for Python, Java, and JavaScript, and the
+    opencv-python, opencv-python-headless, and contrib wheels on PyPI package
+    precompiled builds for Python (the headless builds omit GUI dependencies for server
+    use). The library is released under the Apache 2.0 license since version 4.5.0 (BSD
+    before), with version 5.1.0 released in November 2026. CM4AI image embedding code
+    requires opencv-python, and CHoRUS JupyterHub images and the Bridge2AI-Voice
+    senselab package install opencv-python-headless.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:287
+  url: https://github.com/opencv/opencv
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1515
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:32
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: ReportLab open source Python library for generating PDF documents
+  formal_specification: https://docs.reportlab.com/
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: ReportLab
+  purpose_detail: ReportLab is an open source Python library, maintained by the company
+    ReportLab since 2000, for generating PDF documents programmatically. Its canvas
+    interface draws text, shapes, and images directly on pages, and its PLATYPUS layout
+    engine assembles documents from flowable elements such as paragraphs, tables,
+    images, and page templates; it also includes a graphics and charting package that
+    can render to PDF and bitmap formats. The open source toolkit is released under a
+    BSD license and distributed on PyPI (version 5.1.3), while the company sells a
+    commercial ReportLab PLUS product that adds the Report Markup Language and other
+    features. The CHoRUS OMOP concept remediation tool requires reportlab to produce PDF
+    reports.
+  related_to:
+  - B2AI_STANDARD:361
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:288
+  url: https://www.reportlab.com/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1516
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - text
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:32
+  - B2AI_TOPIC:77
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Tesseract open source optical character recognition engine
+  formal_specification: https://github.com/tesseract-ocr/tesseract
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:37
+  is_open: true
+  name: Tesseract
+  purpose_detail: Tesseract is an open source optical character recognition (OCR)
+    engine that converts images of text into machine-readable text. It was developed at
+    Hewlett-Packard between 1985 and 1994, released as open source in 2005, sponsored by
+    Google from 2006 to 2018, and is now maintained by community developers in the
+    tesseract-ocr GitHub organization. Since version 4 it uses an LSTM neural network
+    line recognizer, it recognizes more than 100 languages with trained data files, and it
+    writes plain text, hOCR, PDF, TSV, and ALTO output through a command-line program and
+    a C++ API with wrappers such as pytesseract. It is released under the Apache 2.0
+    license (version 5.5.5, November 2026). The CHoRUS imaging pipeline installs
+    tesseract-ocr to detect text burned into image pixels for PHI redaction.
+  requires_registration: false
+  url: https://tesseract-ocr.github.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1109/icdar.2007.4376991
+    ref_title: An Overview of the Tesseract OCR Engine
+    ref_authors:
+    - Smith R
+    ref_publication_year: 2007
+    ref_journal: Ninth International Conference on Document Analysis and Recognition
+      (ICDAR 2007) Vol 2
+- id: B2AI_STANDARD:1517
+  category: B2AI_STANDARD:BiomedicalStandard
+  concerns_data_topic:
+  - B2AI_TOPIC:29
+  - B2AI_TOPIC:14
+  - B2AI_TOPIC:6
+  - B2AI_TOPIC:68
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Area Deprivation Index, a neighborhood socioeconomic disadvantage measure
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:289
+  is_open: true
+  name: ADI
+  purpose_detail: The Area Deprivation Index (ADI) is a measure of neighborhood socioeconomic
+    disadvantage that ranks United States census block groups by factors related to
+    income, education, employment, and housing quality. It was refined and validated
+    at the block group level by Amy Kind and colleagues at the University of Wisconsin-Madison
+    and is distributed through the Neighborhood Atlas, which publishes national percentile
+    rankings and within-state deciles alongside interactive maps. Each release is built
+    from American Community Survey 5-year estimates; the v4.0.1 methodology adds shrinkage
+    adjustments to stabilize block group estimates, and the 2024 ADI was released in
+    July 2026. Downloading the data requires a free Neighborhood Atlas account and
+    acceptance of its terms of use. CHoRUS links patient locations to SDoH indices
+    including the ADI through its PostGIS-based GIS exposure workflow.
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:289
+  url: https://www.neighborhoodatlas.medicine.wisc.edu/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1056/NEJMp1802313
+    ref_title: Making Neighborhood-Disadvantage Metrics Accessible - The Neighborhood
+      Atlas
+    ref_authors:
+    - Kind AJH
+    - Buckingham WR
+    ref_publication_year: 2018
+    ref_journal: New England Journal of Medicine
+- id: B2AI_STANDARD:1518
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:14
+  - B2AI_TOPIC:11
+  - B2AI_TOPIC:29
+  - B2AI_TOPIC:77
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Decentralized Geomarker Assessment for Multi-Site Studies
+  formal_specification: https://github.com/degauss-org/DeGAUSS
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:290
+  is_open: true
+  name: DeGAUSS
+  purpose_detail: DeGAUSS (Decentralized Geomarker Assessment for Multi-Site Studies)
+    is a set of containerized tools for geocoding addresses and deriving community
+    and environmental characteristics, such as census geographies, deprivation indices,
+    roadway proximity, and air pollution estimates, without sending protected health
+    information to a third party. It was developed by Cole Brokamp and colleagues at
+    Cincinnati Children's Hospital Medical Center and is distributed as Docker images
+    that run on a local machine, so the same geomarker assessment can be reproduced
+    at each site of a multi-site study. The code is open source under the GPL-3.0 license
+    and is available from GitHub and the DeGAUSS website without registration. CHoRUS
+    uses DeGAUSS backend tools in its GIS exposure data workflow.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:290
+  url: https://degauss.org/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1093/jamia/ocx128
+    ref_title: Decentralized and reproducible geocoding and characterization of community
+      and environmental exposures for multisite studies
+    ref_authors:
+    - Brokamp C
+    - Wolfe C
+    - Lingren T
+    - Harley J
+    - Ryan P
+    ref_publication_year: 2018
+    ref_journal: Journal of the American Medical Informatics Association
+- id: B2AI_STANDARD:1519
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - codesystem
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:79
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:73
+  - B2AI_TOPIC:4
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: ISO/IEEE 11073-10101 Point-of-care medical device communication nomenclature
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:44
+  - B2AI_ORG:49
+  is_open: false
+  name: ISO/IEEE 11073-10101
+  purpose_detail: ISO/IEEE 11073-10101 is the nomenclature part of the ISO/IEEE 11073
+    family of standards for point-of-care and personal health device communication.
+    It defines the medical device communication (MDC) codes and reference identifiers
+    for patient vital signs and device informatics, covering electrocardiography, haemodynamics,
+    respiration, blood gas, urine, fluid-related metrics, neurology, units of measurement,
+    device events, alarms, and body sites. The standard is developed by the IEEE 11073
+    Standards Committee of the IEEE Engineering in Medicine and Biology Society and
+    adopted by ISO; the current edition, IEEE/ISO 11073-10101-2020, was published in
+    August 2020 as an adoption of 11073-10101-2019. The text must be purchased or accessed
+    by subscription. CHoRUS expects the signal labels of each waveform channel to follow
+    the standardized names from the ISO/IEEE 11073 standards.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:44
+  - B2AI_ORG:49
+  url: https://standards.ieee.org/ieee/11073-10101/10343/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1520
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:49
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Persyst EEG review software and its .lay/.dat EEG recording format
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:291
+  is_open: false
+  name: Persyst
+  purpose_detail: Persyst is commercial electroencephalography (EEG) review and monitoring
+    software from Persyst Development LLC, providing universal review of recordings
+    from many EEG acquisition systems along with automated seizure detection, spike
+    detection, artifact reduction, trending, and electrical source imaging. Recordings
+    exported in the Persyst format consist of a text header file with the .lay extension,
+    which holds channel and acquisition metadata, paired with a binary .dat file of
+    sample data; open-source readers such as the MNE-Python read_raw_persyst function
+    can load this format. The software is proprietary and requires a license, with
+    free trials available on request; the current clinical product line is Persyst
+    15. CHoRUS lists the Persyst format as the expected format for EEG data in its
+    Tier 1 common data elements.
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:291
+  url: https://www.persyst.com/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1521
+  category: B2AI_STANDARD:DataStandard
+  collection:
+  - guidelines
+  - clinicaldata
+  concerns_data_topic:
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OHDSI THEMIS conventions for mapping data to the OMOP Common Data Model
+  formal_specification: https://github.com/OHDSI/Themis
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:76
+  is_open: true
+  name: THEMIS
+  purpose_detail: THEMIS is the OHDSI community workgroup and convention repository
+    that defines how source data should be represented when transformed into the OMOP
+    Common Data Model. Where the CDM workgroup governs model changes and the vocabulary
+    team governs concepts, THEMIS addresses cases where no convention exists or where
+    a data element could be stored in more than one place. Its published conventions
+    cover general topics such as observation periods, one-to-many mappings, patient
+    reported data, and gender identity, as well as table-specific rules for person,
+    visit occurrence, condition occurrence, drug exposure, measurement, observation,
+    death, location, provider, and care site. The conventions are maintained in an
+    Apache-2.0 licensed GitHub repository started in 2018 and published openly without
+    registration. CHoRUS follows the THEMIS conventions when mapping its clinical data
+    to the OMOP CDM.
+  related_to:
+  - B2AI_STANDARD:243
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:76
+  url: https://ohdsi.github.io/Themis/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1522
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:61
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Python pathlib-style classes for cloud storage services
+  formal_specification: https://github.com/drivendataorg/cloudpathlib
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:292
+  is_open: true
+  name: cloudpathlib
+  purpose_detail: cloudpathlib is an open-source Python library that provides classes
+    mirroring the standard library pathlib interface for files in cloud object storage,
+    with implementations for Amazon S3, Google Cloud Storage, and Azure Blob Storage.
+    It lets code list, read, write, and copy cloud objects with the same path operations
+    used for local files, and includes local caching of downloaded objects and optional
+    per-provider dependencies installed as extras. The library is developed by DrivenData,
+    was first published in 2020, is distributed under the MIT license through PyPI
+    without registration, and version 0.26.0 was released in October 2026. CHoRUS pins
+    cloudpathlib with its Azure extra as a dependency of its chorus-extract-upload tool.
+  related_to:
+  - B2AI_STANDARD:790
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:292
+  url: https://cloudpathlib.drivendata.org/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1523
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - audiovisual
+  - speechdata
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:36
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: librosa, a Python library for audio and music signal analysis
+  formal_specification: https://github.com/librosa/librosa
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:117
+  is_open: true
+  name: librosa
+  purpose_detail: librosa is an open-source Python library for audio and music signal
+    analysis. It provides functions for loading and resampling audio, computing short-time
+    Fourier transforms, mel spectrograms, mel-frequency cepstral coefficients, chroma
+    and other spectral features, and for onset detection, beat tracking, pitch estimation,
+    time stretching, and display of spectrograms. The project was started by Brian McFee
+    and colleagues in 2012 and is maintained by a community of contributors on GitHub.
+    It is distributed under the ISC license through PyPI and conda without registration;
+    version 1.0.1 was released in November 2026. CHoRUS imports librosa in the shared utility code
+    for its 2024 open house, and the Bridge2AI-Voice senselab package lists librosa
+    as a dependency.
+  requires_registration: false
+  url: https://librosa.org/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.25080/Majora-7b98e3ed-003
+    ref_title: 'librosa: Audio and Music Signal Analysis in Python'
+    ref_authors:
+    - McFee B
+    - Raffel C
+    - Liang D
+    - Ellis D
+    - McVicar M
+    - Battenberg E
+    - Nieto O
+    ref_publication_year: 2015
+    ref_journal: Proceedings of the Python in Science Conference
+- id: B2AI_STANDARD:1524
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:61
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OpenTelemetry Collector, a vendor-agnostic telemetry pipeline service
+  formal_specification: https://github.com/open-telemetry/opentelemetry-collector
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:293
+  is_open: true
+  name: OpenTelemetry Collector
+  purpose_detail: The OpenTelemetry Collector is a vendor-agnostic service that receives,
+    processes, and exports telemetry data, including traces, metrics, and logs, from
+    instrumented applications and infrastructure. Pipelines are configured from receiver,
+    processor, and exporter components, which lets one deployment accept data in formats
+    such as OTLP, Jaeger, and Prometheus and forward it to one or more monitoring back
+    ends. It is part of the OpenTelemetry project of the Cloud Native Computing Foundation;
+    the core distribution and a contrib distribution with additional components are
+    developed in separate Apache-2.0 licensed GitHub repositories and published as
+    container images without registration, with version 0.167.0 released in December
+    2026. CHoRUS builds a container from the opentelemetry-collector-contrib 0.88.0
+    image as part of its cloud container applications.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:293
+  url: https://opentelemetry.io/docs/collector/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1525
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - machinelearningframework
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:74
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: SHapley Additive exPlanations, a Python library for explaining model
+    predictions
+  formal_specification: https://github.com/shap/shap
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: SHAP
+  purpose_detail: SHAP (SHapley Additive exPlanations) is an open-source Python library
+    that explains the output of machine learning models by attributing each prediction
+    to input features using Shapley values from cooperative game theory. It includes
+    model-specific explainers such as TreeExplainer for tree ensembles, DeepExplainer
+    and GradientExplainer for neural networks, and LinearExplainer, as well as model-agnostic
+    KernelExplainer and permutation methods, plus plots for local and global explanations.
+    The library was created by Scott Lundberg at the University of Washington in 2016
+    and is now maintained by a community of contributors under the shap GitHub organization.
+    It is distributed under the MIT license through PyPI and conda without registration;
+    version 0.54.1 was released in October 2026. SHAP is listed in the Python requirements
+    of the CHoRUS mlw-jupyter-kernel container.
+  requires_registration: false
+  url: https://shap.readthedocs.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1038/s42256-019-0138-9
+    ref_title: From local explanations to global understanding with explainable AI
+      for trees
+    ref_authors:
+    - Lundberg SM
+    - Erion G
+    - Chen H
+    - DeGrave A
+    - Prutkin JM
+    - Nair B
+    - Katz R
+    - Himmelfarb J
+    - Bansal N
+    - Lee SI
+    ref_publication_year: 2020
+    ref_journal: Nature Machine Intelligence
+- id: B2AI_STANDARD:1526
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - machinelearningframework
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:74
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Time Series FeatuRe Extraction on basis of Scalable Hypothesis tests
+  formal_specification: https://github.com/blue-yonder/tsfresh
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:294
+  is_open: true
+  name: tsfresh
+  purpose_detail: tsfresh (Time Series FeatuRe Extraction on basis of Scalable Hypothesis
+    tests) is an open-source Python package that automatically computes a large set
+    of characteristics from time series, including statistical moments, autocorrelation,
+    entropy, spectral, and peak-based features, and then selects relevant features
+    for a regression or classification target using univariate hypothesis tests with
+    false discovery rate control. It integrates with pandas and scikit-learn and supports
+    parallel and distributed extraction. The package was developed at Blue Yonder,
+    whose GitHub organization hosts the repository created in 2016, and it is distributed
+    under the MIT license through PyPI and conda without registration; version 0.21.2
+    was released in May 2026. tsfresh is listed in the Python requirements of the CHoRUS
+    mlw-jupyter-kernel container.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:294
+  url: https://tsfresh.readthedocs.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1016/j.neucom.2018.03.067
+    ref_title: Time Series FeatuRe Extraction on basis of Scalable Hypothesis tests
+      (tsfresh - A Python package)
+    ref_authors:
+    - Christ M
+    - Braun N
+    - Neuffer J
+    - Kempa-Liehr AW
+    ref_publication_year: 2018
+    ref_journal: Neurocomputing
+- id: B2AI_STANDARD:1527
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - datavisualization
+  - implementation_maturity_pilot
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: ARES Indexer R package for observational data quality results
+  formal_specification: https://github.com/OHDSI/AresIndexer
+  has_relevant_organization:
+  - B2AI_ORG:76
+  - B2AI_ORG:115
+  is_open: true
+  name: AresIndexer
+  purpose_detail: AresIndexer is an R package from the OHDSI community that creates the
+    index and supporting files used by the ARES (A Research Exploration System) web
+    application. It reads the output of the ACHILLES characterization package and the
+    DataQualityDashboard package for one or more data sources in the OMOP Common Data
+    Model, and writes the JSON files and indexes that ARES needs to display network,
+    source, and release level summaries of data characterization and data quality over
+    time. The package is written by Frank DeFalco, depends on Achilles,
+    DatabaseConnector, and SqlRender, and is released under the Apache 2.0 license. Its
+    latest tagged release is v0.2-beta (package version 0.2.0, August 2022), though the
+    repository continues to receive updates. The CHoRUS data quality procedure uses
+    AresIndexer to augment ACHILLES and DataQualityDashboard results from contributing
+    sites and prepare them for visualization in ARES.
+  related_to:
+  - B2AI_STANDARD:721
+  - B2AI_STANDARD:733
+  - B2AI_STANDARD:1306
+  - B2AI_STANDARD:243
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:76
+  url: https://ohdsi.github.io/AresIndexer/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1528
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:77
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Best-effort de-identification of DICOM medical images in Python
+  formal_specification: https://github.com/pydicom/deid
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: deid
+  purpose_detail: deid is an open-source Python library, maintained under the pydicom
+    GitHub organization, for best-effort de-identification of medical images, mainly
+    DICOM files. Built on pydicom, it applies user-defined recipe files (deid.dicom
+    recipes) that specify header actions such as removing, blanking, replacing, or
+    jittering tags, including private tags, and filter rules that flag images likely to
+    contain burned-in identifying text and define pixel regions to clean. Its cleaning
+    approach mirrors that of the RSNA Clinical Trial Processor (CTP). The companion
+    deid-data package provides example DICOM data used in tests and tutorials. The
+    library is MIT licensed, installed from PyPI with no registration, and the current
+    release is 0.4.13. The CHoRUS imaging pipeline lists deid-data, the companion data
+    package of deid, among its Python requirements for DICOM de-identification.
+  related_to:
+  - B2AI_STANDARD:98
+  - B2AI_STANDARD:83
+  - B2AI_STANDARD:883
+  requires_registration: false
+  url: https://pydicom.github.io/deid/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1529
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OHDSI WebAPI RESTful services for OMOP CDM databases
+  formal_specification: https://github.com/OHDSI/WebAPI
+  has_relevant_organization:
+  - B2AI_ORG:76
+  - B2AI_ORG:115
+  is_open: true
+  name: OHDSI WebAPI
+  purpose_detail: OHDSI WebAPI is the open-source RESTful service layer of the OHDSI
+    tool stack and the backend for the ATLAS web application. It provides a centralized
+    API over one or more databases converted to the OMOP Common Data Model version 5,
+    with services to search the OMOP standardized vocabularies and build concept sets,
+    define cohorts, characterize cohorts, compute incidence rates, run other
+    population-level analyses, and retrieve patient profiles. WebAPI is a Java web
+    application that keeps its own configuration and results in a PostgreSQL database.
+    It is maintained by the OHDSI community under the Apache 2.0 license and is
+    distributed as source and as Docker images; version 3.0 (October 2026) moved
+    configuration to external YAML files. The CHoRUS container apps build their WebAPI
+    service from the ohdsi/webapi 2.13.0 Docker image.
+  related_to:
+  - B2AI_STANDARD:731
+  - B2AI_STANDARD:243
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:76
+  url: https://github.com/OHDSI/WebAPI/wiki
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1530
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - clinicaldata
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:10
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:79
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Philips Data Warehouse Connect patient monitoring data warehouse
+  has_relevant_organization:
+  - B2AI_ORG:267
+  - B2AI_ORG:115
+  is_open: false
+  name: Philips Data Warehouse Connect
+  purpose_detail: Philips Data Warehouse Connect (DWC) is a commercial Philips product
+    associated with the IntelliVue Information Center (PIIC iX) central monitoring
+    system that makes patient monitoring data available for retrospective review and
+    research through a SQL database deployed within the hospital. Philips product
+    literature describes it as providing access to beat-to-beat waveform, alert, and
+    parametric (numeric) data captured from Philips bedside monitors and telemetry. DWC
+    databases are set up inside hospital networks and have no public specification;
+    sites and researchers typically extract waveform and numeric tables with SQL queries
+    or custom export scripts. The newer cloud-based Philips Clinical Insights Manager
+    offers data migration for existing Data Warehouse Connect customers. CHoRUS lists
+    Philips DWC exports, alongside BedMaster files, among the raw waveform source
+    formats that contributing sites may upload.
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:267
+  url: https://www.philips.co.uk/healthcare/product/HCNOCTN170/intellivue-information-center-central-monitoring-system/overview
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1531
+  category: B2AI_STANDARD:Registry
+  concerns_data_topic:
+  - B2AI_TOPIC:14
+  - B2AI_TOPIC:29
+  - B2AI_TOPIC:11
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Topologically Integrated Geographic Encoding and Referencing (TIGER) Line shapefiles
+  formal_specification: https://www.census.gov/programs-surveys/geography/technical-documentation/complete-technical-documentation/tiger-geo-line.html
+  has_relevant_organization:
+  - B2AI_ORG:296
+  - B2AI_ORG:115
+  is_open: true
+  name: TIGER/Line
+  purpose_detail: TIGER/Line files are geographic data products from the US Census
+    Bureau, extracted from its Master Address File / Topologically Integrated Geographic
+    Encoding and Referencing (MAF/TIGER) database. They describe roads, railroads,
+    hydrography, address ranges along street segments, and the boundaries of legal and
+    statistical areas such as states, counties, census tracts, block groups, and blocks.
+    They are released annually as shapefiles and file geodatabases, with technical
+    documentation describing each layer and attribute. The files contain no demographic
+    data, but their geographic identifiers can be joined to Census and American
+    Community Survey tables. They are in the public domain and can be downloaded without
+    registration. Because they include address ranges, they are a common reference for
+    geocoding street addresses. The CHoRUS social determinants of health pipeline links
+    each address to its corresponding geocode using the TIGER/Line database.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:296
+  url: https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1532
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:78
+  - B2AI_TOPIC:77
+  - B2AI_TOPIC:5
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: DataProfiler library for schema, statistics, and sensitive entity detection
+  formal_specification: https://github.com/capitalone/DataProfiler
+  has_relevant_organization:
+  - B2AI_ORG:295
+  - B2AI_ORG:115
+  is_open: true
+  name: DataProfiler
+  purpose_detail: DataProfiler is an open-source Python library from Capital One that
+    profiles datasets to report their schema, column statistics, and the entities they
+    contain. It reads delimited text, JSON, Parquet, Avro, and plain text files, and
+    produces structured, unstructured, and graph profiles with summary statistics, data
+    types, null counts, and distributions that can be merged and compared across files.
+    Its Data Labeler uses a pretrained deep learning model to tag columns or text spans
+    with entity types, including sensitive data such as names, addresses, phone numbers,
+    Social Security numbers, and credit card numbers, and users can retrain or extend
+    the labeler. DataProfiler is released under the Apache 2.0 license, installed from
+    PyPI without registration, and the current release is 0.14.0 (September 2026). The
+    CHoRUS privacy scan tool depends on DataProfiler 0.8.8 to scan data for potential
+    sensitive information.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:295
+  url: https://capitalone.github.io/DataProfiler/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1533
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - audiovisual
+  - speechdata
+  concerns_data_topic:
+  - B2AI_TOPIC:36
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: C library for reading and writing sampled audio files
+  formal_specification: https://github.com/libsndfile/libsndfile
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:117
+  is_open: true
+  name: libsndfile
+  purpose_detail: libsndfile is an open-source C library for reading and writing files
+    that contain sampled audio data through a single API. Originally written by Erik de
+    Castro Lopo and now maintained by a community team on GitHub, it supports many
+    container and encoding formats, including WAV, AIFF, AU, CAF, RF64, W64, FLAC, Ogg
+    Vorbis, Opus, and, since version 1.1.0, MPEG audio including MP3. It handles
+    conversion between sample formats and is used as the file I/O layer by many audio
+    applications and language bindings, including the Python soundfile package.
+    libsndfile is released under the GNU LGPL 2.1, is packaged by major Linux
+    distributions as libsndfile1, and its current release is 1.2.2 (August 2023). CHoRUS
+    installs libsndfile1 in its waveform container, and Bridge2AI-Voice uses it
+    indirectly through the soundfile package in b2aiprep to read and write audio
+    recordings.
+  related_to:
+  - B2AI_STANDARD:387
+  - B2AI_STANDARD:331
+  - B2AI_STANDARD:314
+  - B2AI_STANDARD:351
+  requires_registration: false
+  url: https://libsndfile.github.io/libsndfile/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1534
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:59
+  - B2AI_TOPIC:61
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Prefect workflow orchestration framework for Python data pipelines
+  formal_specification: https://github.com/PrefectHQ/prefect
+  has_relevant_organization:
+  - B2AI_ORG:297
+  - B2AI_ORG:115
+  is_open: true
+  name: Prefect
+  purpose_detail: Prefect is an open-source workflow orchestration framework for
+    building, scheduling, and monitoring data pipelines in Python. Developers decorate
+    ordinary Python functions as flows and tasks, and Prefect adds retries, caching,
+    concurrency, scheduling, event-based triggers, logging, and a web UI for observing
+    runs, with deployments executed by workers on local machines, containers,
+    Kubernetes, or cloud services. It is developed by Prefect Technologies, Inc. and
+    released under the Apache 2.0 license. The open-source server can be self-hosted
+    without registration, while the hosted Prefect Cloud service requires an account.
+    Major versions 2 (2022) and 3 (2024) reworked the API; the current release is 3.9.8
+    (December 2026). The CHoRUS container apps run a Prefect 2.12.1 server image and
+    list prefect as a dependency of the CHoRUS ETL package that orchestrates data
+    processing steps.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:297
+  url: https://www.prefect.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1535
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - audiovisual
+  - speechdata
+  concerns_data_topic:
+  - B2AI_TOPIC:36
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: SoundFile Python audio library based on libsndfile, CFFI, and NumPy
+  formal_specification: https://github.com/bastibe/python-soundfile
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:117
+  is_open: true
+  name: soundfile
+  purpose_detail: soundfile (python-soundfile, also called SoundFile) is an open-source
+    Python package for reading and writing audio files. It wraps the libsndfile C
+    library through CFFI and returns audio data as NumPy arrays, so it supports the
+    formats libsndfile handles, such as WAV, FLAC, AIFF, Ogg Vorbis, and MP3, with
+    functions for whole-file reads and writes, block-wise streaming, and access to file
+    metadata. It is maintained by Bastian Bechtold and contributors, released under the
+    BSD 3-Clause license, and installed from PyPI (as soundfile) without registration;
+    binary wheels bundle libsndfile for common platforms. The current release is 0.14.0
+    (June 2026). It is a common audio I/O dependency of Python speech and signal
+    processing libraries. Bridge2AI-Voice imports soundfile in b2aiprep to read and
+    write voice recordings, and the CHoRUS waveform package lists soundfile as a
+    dependency.
+  related_to:
+  - B2AI_STANDARD:387
+  - B2AI_STANDARD:331
+  - B2AI_STANDARD:1533
+  requires_registration: false
+  url: https://python-soundfile.readthedocs.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1536
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - machinelearningframework
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:74
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Extreme Gradient Boosting library
+  formal_specification: https://github.com/dmlc/xgboost
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: XGBoost
+  purpose_detail: XGBoost (eXtreme Gradient Boosting) is an open-source library
+    implementing gradient boosted decision trees for classification, regression,
+    ranking, and survival analysis. Introduced by Tianqi Chen and Carlos Guestrin in
+    2016, it uses regularized objectives, sparsity-aware split finding, and weighted
+    quantile sketches, and supports multithreaded, GPU, and distributed training on
+    Dask, Spark, and other platforms. It is developed by the Distributed (Deep) Machine
+    Learning Community (DMLC) and contributors, released under the Apache 2.0 license,
+    and provides interfaces for Python, R, Java, Scala, C, and other languages,
+    installable from PyPI, CRAN, and Maven without registration. Version 3.0 was
+    released in 2025 and the current release is 3.4.2 (September 2026). XGBoost is
+    widely used for tabular clinical prediction tasks. The CHoRUS privacy scan tool
+    requires xgboost 1.7.0 or later, and the CHoRUS machine learning workspace kernel
+    also includes gradient boosting libraries.
+  related_to:
+  - B2AI_STANDARD:1467
+  requires_registration: false
+  url: https://xgboost.readthedocs.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1145/2939672.2939785
+    ref_title: 'XGBoost: A Scalable Tree Boosting System'
+    ref_authors:
+    - Chen T
+    - Guestrin C
+    ref_publication_year: 2016
+    ref_journal: Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+- id: B2AI_STANDARD:1537
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:4
+  - B2AI_TOPIC:79
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: BedMaster bedside patient monitor data acquisition system (BedMasterEx)
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:299
+  is_open: false
+  name: BedMaster
+  purpose_detail: BedMaster (current product name BedMasterEx) is a commercial data
+    acquisition system originally developed by Excel Medical Electronics, which was
+    acquired by Hillrom in 2020; Hillrom became part of Baxter International in 2021, and
+    BedMasterEx is now offered within Baxter's Medical Device Integration (MDI) product
+    line. It connects to networked bedside patient monitors and captures high-resolution
+    physiologic waveforms, vital signs, and alarm data, storing them for later retrieval
+    and exporting them as vendor-specific files that are widely used as raw waveform
+    sources in critical care research. It is proprietary, licensed software sold to
+    hospitals; its export formats are not openly specified. CHoRUS lists BedMaster files,
+    alongside Philips Data Warehouse Connect exports, among the raw waveform formats that
+    contributing sites may upload.
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:299
+  url: https://pro.baxter.com/products/care-communications/mdi-wave
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1538
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - datavisualization
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Horos open source medical image viewer for macOS
+  formal_specification: https://github.com/horosproject/horos
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: Horos
+  purpose_detail: Horos is a free, open source medical image viewer for macOS that
+    reads, displays, and processes DICOM images, including 2D slice viewing, multiplanar
+    reconstruction, 3D volume and surface rendering, and DICOM network query and retrieve.
+    It is a 64-bit application derived from the open source code of OsiriX and built on
+    open medical imaging libraries such as DCMTK, ITK, and VTK. Horos is distributed under
+    the GNU Lesser General Public License version 3, with source code hosted on GitHub by
+    the Horos Project; the most recent tagged release in that repository is 20240407.
+    The CHoRUS imaging standard operating procedure directs sites to load DICOM
+    files in Horos or OsiriX to confirm that they open correctly before submission.
+  related_to:
+  - B2AI_STANDARD:98
+  requires_registration: false
+  url: https://github.com/horosproject/horos
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1539
+  category: B2AI_STANDARD:SoftwareOrTool
+  concerns_data_topic:
+  - B2AI_TOPIC:9
+  - B2AI_TOPIC:78
+  - B2AI_TOPIC:74
+  - B2AI_TOPIC:68
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OmopSketch R package for characterising tables of an OMOP Common Data
+    Model instance
+  formal_specification: https://github.com/OHDSI/OmopSketch
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:76
+  - B2AI_ORG:298
+  is_open: true
+  name: OmopSketch
+  purpose_detail: OmopSketch is an R package that summarises key information in data
+    mapped to the OMOP Common Data Model, producing record counts, trends over time,
+    observation period summaries, missing data and concept-level characterisations for
+    each clinical table so that analysts can judge whether a database is suitable for a
+    given epidemiological study. It is developed within the DARWIN EU and OHDSI
+    communities by authors at the University of Oxford, builds on the omopgenerics,
+    CDMConnector, and PatientProfiles packages, and is released under the Apache License
+    2.0 on CRAN (version 1.1.2, December 2026) and GitHub. Results can be exported as
+    standardised summarised result objects and rendered as tables and plots. The CHoRUS
+    CHoRUSReports package lists OmopSketch as a dependency for generating data
+    characterisation reports on contributing sites' OMOP databases.
+  related_to:
+  - B2AI_STANDARD:243
+  - B2AI_STANDARD:833
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:76
+  - B2AI_ORG:298
+  url: https://ohdsi.github.io/OmopSketch/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.32614/CRAN.package.OmopSketch
+    ref_title: 'OmopSketch: Characterise Tables of an OMOP Common Data Model Instance'
+    ref_authors:
+    - Alcalde-Herraiz M
+    - Lopez-Guell K
+    - Rowlands E
+    - Campanile C
+    - Burn E
+    - Catala M
+    ref_publication_year: 2024
+    ref_journal: 'CRAN: Contributed Packages'
+- id: B2AI_STANDARD:1540
+  category: B2AI_STANDARD:SoftwareOrTool
+  concerns_data_topic:
+  - B2AI_TOPIC:14
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:29
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: PostGIS spatial database extension for PostgreSQL
+  formal_specification: https://github.com/postgis/postgis
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:300
+  is_open: true
+  name: PostGIS
+  purpose_detail: PostGIS is an open source extension to the PostgreSQL relational
+    database that adds geometry, geography, raster, and topology data types together with
+    spatial indexes and hundreds of SQL functions for storing, querying, and analysing
+    location data. It implements the Open Geospatial Consortium Simple Features for SQL
+    specification and supports coordinate reference system transformation through PROJ
+    and geometry operations through GEOS. PostGIS is a project of the Open Source
+    Geospatial Foundation (OSGeo), is released under the GNU General Public License
+    version 2, and is free to download without registration; the 3.x series is current,
+    with version 3.7.0 the latest listed. CHoRUS uses PostgreSQL with the PostGIS extension
+    (the postgis/postgis 16-3.4 container image) to support geocoding and linkage of
+    patient addresses to environmental exposure data.
+  related_to:
+  - B2AI_STANDARD:815
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:300
+  url: https://postgis.net/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1541
+  category: B2AI_STANDARD:SoftwareOrTool
+  concerns_data_topic:
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:32
+  - B2AI_TOPIC:53
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Apache Solr open source enterprise search platform
+  formal_specification: https://github.com/apache/solr
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:5
+  is_open: true
+  name: Apache Solr
+  purpose_detail: Apache Solr is an open source search platform built on the Apache
+    Lucene library and maintained by the Apache Software Foundation. It indexes structured
+    and unstructured documents and provides full-text, faceted, fuzzy, and vector search,
+    relevance ranking, and distributed indexing through SolrCloud, all exposed through
+    HTTP and JSON APIs. Solr is released under the Apache License 2.0 and can be downloaded
+    without registration; the 9.x and 10.x release lines are current as of late 2026, with
+    version 10.1.0 the latest listed. In biomedical informatics it is commonly used to
+    index terminology and concept tables for lookup and mapping suggestion. CHoRUS runs a
+    Solr 8.11.3 container as the search engine that proposes candidate OMOP concept
+    mappings for unmapped source terms uploaded by contributing sites.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:5
+  url: https://solr.apache.org/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1542
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:61
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: FastAPI Python web framework for building APIs
+  formal_specification: https://github.com/fastapi/fastapi
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:116
+  is_open: true
+  name: FastAPI
+  purpose_detail: FastAPI is an open source Python web framework for building HTTP APIs
+    from standard Python type hints. It is built on the Starlette ASGI toolkit and uses
+    Pydantic for request and response validation, and it automatically generates OpenAPI
+    descriptions and JSON Schema for each endpoint along with interactive documentation
+    pages. FastAPI was created by Sebastian Ramirez in 2018, is maintained in the fastapi
+    GitHub organization, and is released under the MIT License on PyPI without any
+    registration; releases are still numbered 0.x (0.167.0 in December 2026). CM4AI's
+    FAIRSCAPE metadata server implements its RESTful API with FastAPI, and the CHoRUS
+    container applications pin FastAPI 0.103.1 in the requirements of their ETL
+    service.
+  related_to:
+  - B2AI_STANDARD:358
+  requires_registration: false
+  url: https://fastapi.tiangolo.com/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1543
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - machinelearningframework
+  concerns_data_topic:
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: LightGBM gradient boosting decision tree framework
+  formal_specification: https://github.com/lightgbm-org/LightGBM
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:56
+  is_open: true
+  name: LightGBM
+  purpose_detail: LightGBM (Light Gradient Boosting Machine) is an open source gradient
+    boosting framework based on decision trees, used for classification, regression, and
+    ranking on tabular data. It uses histogram-based split finding, leaf-wise tree growth,
+    gradient-based one-side sampling, and exclusive feature bundling to reduce memory use
+    and training time, and supports parallel, distributed, and GPU training. LightGBM was
+    developed at Microsoft Research and first released in 2016; its repository is now
+    hosted by the lightgbm-org GitHub organization. It is written in C++ with Python, R,
+    and command-line interfaces, released under the MIT License, and installable from PyPI,
+    conda-forge, and CRAN without registration (version 4.7.0, July 2026). The CHoRUS
+    machine learning workbench Jupyter kernel installs LightGBM 4.5.0 alongside other
+    gradient boosting libraries.
+  requires_registration: false
+  url: https://lightgbm.readthedocs.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1544
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Pydantic data validation library for Python
+  formal_specification: https://github.com/pydantic/pydantic
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:116
+  - B2AI_ORG:117
+  is_open: true
+  name: Pydantic
+  purpose_detail: Pydantic is an open source Python library for data validation and
+    settings management in which data models are declared as classes with standard type
+    hints. Input data are parsed, coerced, and validated against those models, with
+    detailed error reporting, and models can be serialised to and from JSON and exported
+    as JSON Schema. Version 2, released in 2023, moved the validation core to a Rust
+    implementation (pydantic-core) for speed. Pydantic was created by Samuel Colvin in 2017,
+    is maintained by Pydantic Services Inc. and community contributors, and is released
+    under the MIT License on PyPI without registration (version 2.14.4, November 2026).
+    It is a dependency of CM4AI's fairscape-cli, of the CHoRUS container applications'
+    ETL service (version 1.10), and of the Bridge2AI-Voice senselab package.
+  requires_registration: false
+  url: https://docs.pydantic.dev/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1545
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - text
+  - machinelearningframework
+  concerns_data_topic:
+  - B2AI_TOPIC:32
+  - B2AI_TOPIC:58
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: spaCy open source library for natural language processing in Python
+  formal_specification: https://github.com/explosion/spaCy
+  has_relevant_organization:
+  - B2AI_ORG:115
+  - B2AI_ORG:301
+  is_open: true
+  name: spaCy
+  purpose_detail: spaCy is an open source Python library for natural language processing
+    that provides tokenization, part-of-speech tagging, dependency parsing, lemmatization,
+    sentence segmentation, named entity recognition, and text classification through
+    trainable processing pipelines, with support for transformer models. It is developed
+    by Explosion AI GmbH and released under the MIT License, with version 3.8 current as of
+    December 2026. Pretrained pipelines are distributed as separate packages, such as
+    en_core_web_lg, a large English pipeline trained on web text that includes word
+    vectors, a parser, and an entity recognizer. Library and models install from PyPI or
+    GitHub without registration. The CHoRUS imaging repository instructs users to download
+    the en_core_web_lg model as part of its setup.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:301
+  url: https://spacy.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1546
+  category: B2AI_STANDARD:Registry
+  concerns_data_topic:
+  - B2AI_TOPIC:29
+  - B2AI_TOPIC:6
+  - B2AI_TOPIC:14
+  - B2AI_TOPIC:68
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: CDC/ATSDR Social Vulnerability Index
+  formal_specification: https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html
+  has_relevant_organization:
+  - B2AI_ORG:12
+  - B2AI_ORG:115
+  is_open: true
+  name: SVI
+  purpose_detail: The CDC/ATSDR Social Vulnerability Index (SVI) is a place-based index
+    produced by the Geospatial Research, Analysis, and Services Program of the US Centers
+    for Disease Control and Prevention and the Agency for Toxic Substances and Disease
+    Registry. The current SVI ranks every US census tract and county on 16 variables from
+    the US Census Bureau American Community Survey, grouped into four themes
+    (socioeconomic status, household characteristics, racial and ethnic minority status,
+    and housing type and transportation), and combines them into an overall percentile
+    ranking of social vulnerability. Releases exist for 2000, 2010, 2014, 2016, 2018, 2020,
+    and 2022, with changes to the variable set in 2010, 2014, and 2020. Data, documentation,
+    and maps are free to download from the CDC website as CSV and shapefiles without
+    registration. CHoRUS links SVI with other social determinants of health indices (ADI,
+    AHRQ) through PostGIS in its GIS exposure data pipeline.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:12
+  url: https://www.atsdr.cdc.gov/place-health/php/svi/index.html
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.2202/1547-7355.1792
+    ref_title: A Social Vulnerability Index for Disaster Management
+    ref_authors:
+    - Flanagan BE
+    - Gregory EW
+    - Hallisey EJ
+    - Heitgerd JL
+    - Lewis B
+    ref_publication_year: 2011
+    ref_journal: Journal of Homeland Security and Emergency Management
+- id: B2AI_STANDARD:1547
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - diagnosticinstrument
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:48
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: International 10-20 system for EEG electrode placement
+  formal_specification: https://doi.org/10.1016/j.clinph.2017.06.254
+  has_relevant_organization:
+  - B2AI_ORG:218
+  - B2AI_ORG:217
+  - B2AI_ORG:115
+  is_open: true
+  name: 10-20 system
+  purpose_detail: The International 10-20 system is the standard method for placing and
+    naming scalp electrodes for electroencephalography (EEG). Electrodes are positioned at
+    10 percent or 20 percent intervals of the distances between the nasion, inion, and
+    preauricular points, and each site is labeled by a letter for the underlying region
+    (Fp, F, C, T, P, O) and a number for the hemisphere, with z for the midline (for example
+    Fp1, C3, Cz, O2). It was introduced by Herbert Jasper for the International Federation
+    of Clinical Neurophysiology (IFCN) in 1958, extended to the denser 10-10 and 10-5
+    systems, and its nomenclature was updated in the 2017 IFCN standardized electrode
+    array and in American Clinical Neurophysiology Society guidelines. The system is an
+    openly published convention with no license or registration. CHoRUS uses the 10-20
+    labels to standardize EEG signal names when converting bedside waveform data.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:218
+  url: https://doi.org/10.1016/j.clinph.2017.06.254
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1016/j.clinph.2017.06.254
+    ref_title: The standardized EEG electrode array of the IFCN
+    ref_authors:
+    - Seeck M
+    - Koessler L
+    - Bast T
+    - Leijten F
+    - Michel C
+    - Baumgartner C
+    - He B
+    - Beniczky S
+    ref_publication_year: 2017
+    ref_journal: Clinical Neurophysiology
+- id: B2AI_STANDARD:1548
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Orthanc lightweight open-source DICOM server
+  formal_specification: https://orthanc.uclouvain.be/hg/orthanc/
+  has_relevant_organization:
+  - B2AI_ORG:302
+  - B2AI_ORG:115
+  is_open: true
+  name: Orthanc
+  purpose_detail: Orthanc is a lightweight, standalone DICOM server for storing, querying,
+    and retrieving medical images, written in C++ by Sebastien Jodogne and now developed at
+    UCLouvain (ICTEAM) with Orthanc Team SRL. It acts as a mini-PACS that speaks the DICOM
+    network protocol (C-STORE, C-FIND, C-MOVE) and DICOMweb, keeps an index of studies,
+    series, and instances in SQLite or PostgreSQL, and exposes all functions through a
+    RESTful API that can be scripted in Lua or Python. A plugin system adds web viewers,
+    database back-ends, and cloud storage. The core is free software under the GNU GPL
+    version 3, distributed as source, binaries, and Docker images without registration,
+    and has been developed since 2012. In the CHoRUS IVe viewer, Orthanc serves as the
+    DICOM and PACS authority that the server accesses through its REST API.
+  related_to:
+  - B2AI_STANDARD:98
+  - B2AI_STANDARD:86
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:302
+  url: https://www.orthanc-server.com/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1007/s10278-018-0082-y
+    ref_title: The Orthanc Ecosystem for Medical Imaging
+    ref_authors:
+    - Jodogne S
+    ref_publication_year: 2018
+    ref_journal: Journal of Digital Imaging
+- id: B2AI_STANDARD:1549
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:77
+  - B2AI_TOPIC:66
+  - B2AI_TOPIC:15
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: RSNA Clinical Trial Processor
+  formal_specification: https://github.com/johnperry/CTP
+  has_relevant_organization:
+  - B2AI_ORG:85
+  - B2AI_ORG:115
+  is_open: true
+  name: CTP
+  purpose_detail: The Clinical Trial Processor (CTP) is a stand-alone Java application
+    from the Radiological Society of North America (RSNA) Medical Imaging Resource Center
+    (MIRC) project, written by John Perry, for acquiring, de-identifying, and transferring
+    medical images and related files in clinical trials and research. CTP runs
+    configurable pipelines of stages (import services, filters, a DICOM anonymizer driven
+    by editable scripts, storage services, and export services) and moves data over the
+    DICOM network protocol or HTTP and HTTPS, with a web interface for configuration and
+    monitoring. The anonymizer implements de-identification of DICOM header elements and
+    can also process pixel regions and other object types. CTP is distributed free of
+    charge as an installer and Java source on GitHub, with documentation on the RSNA MIRC
+    wiki, and needs no registration. CHoRUS bundles CTP in its imaging de-identification
+    package to de-identify the remaining DICOM header metadata locally at sites.
+  related_to:
+  - B2AI_STANDARD:83
+  - B2AI_STANDARD:98
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:85
+  url: https://mircwiki.rsna.org/index.php?title=CTP-The_RSNA_Clinical_Trial_Processor
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1550
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:10
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Biosignal Processing in Python
+  formal_specification: https://github.com/scientisst/BioSPPy
+  has_relevant_organization:
+  - B2AI_ORG:303
+  - B2AI_ORG:115
+  is_open: true
+  name: BioSPPy
+  purpose_detail: BioSPPy (Biosignal Processing in Python) is an open-source Python toolbox
+    for processing physiological signals, developed at the Instituto de Telecomunicacoes
+    in Lisbon and now maintained by the ScientIST team. It provides filtering, peak and
+    onset detection, feature extraction, quality assessment, and plotting for signals
+    including electrocardiogram (ECG), photoplethysmogram (PPG), electrodermal activity,
+    electromyogram, electroencephalogram, respiration, and accelerometry, plus
+    heart rate variability analysis, biometrics, clustering, and signal synthesis modules.
+    It is released under the BSD 3-clause license and installed from PyPI without
+    registration; the first PyPI release dates from 2015 and version 2.2.4 was released in
+    November 2025. A description was published in SoftwareX in 2024. CHoRUS installs
+    BioSPPy (version 2.2.3) in the Python kernel of its machine learning workspace
+    container for waveform analysis.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:303
+  url: https://biosppy.readthedocs.io/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.1016/j.softx.2024.101712
+    ref_title: 'BioSPPy: A Python toolbox for physiological signal processing'
+    ref_authors:
+    - Bota P
+    - Silva R
+    - Carreiras C
+    - Fred A
+    - da Silva HP
+    ref_publication_year: 2024
+    ref_journal: SoftwareX
+- id: B2AI_STANDARD:1551
+  category: B2AI_STANDARD:SoftwareOrTool
+  concerns_data_topic:
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:55
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Python interface to the HDF5 binary data format
+  formal_specification: https://github.com/h5py/h5py
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: h5py
+  purpose_detail: h5py is an open-source Python package that provides a Pythonic interface
+    to the HDF5 binary data format and library. It exposes HDF5 files, groups, and
+    datasets as dictionary-like objects and NumPy-compatible arrays, so large numerical
+    datasets can be stored on disk and sliced without loading them fully into memory, and
+    it also offers a low-level wrapper of most of the HDF5 C API. The project was started
+    by Andrew Collette in 2008 and is maintained by a community of volunteer developers,
+    with discussion hosted on the HDF Group forum. It is released under the BSD 3-clause
+    license and installed from PyPI or conda without registration; version 3.16.0 was
+    released in March 2026. CHoRUS lists h5py as a dependency of the Python scripts in its
+    IVe waveform viewer server and of its machine learning workspace Jupyter kernel.
+  related_to:
+  - B2AI_STANDARD:339
+  requires_registration: false
+  url: https://www.h5py.org/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1552
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:37
+  - B2AI_TOPIC:10
+  - B2AI_TOPIC:46
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: The Python Toolbox for Neurophysiological Signal Processing
+  formal_specification: https://github.com/neuropsychology/NeuroKit
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: NeuroKit2
+  purpose_detail: NeuroKit2 is an open-source Python toolbox for neurophysiological signal
+    processing, created by Dominique Makowski and maintained by a community of
+    contributors in the neuropsychology GitHub organization. It provides functions to
+    simulate, clean, and analyze electrocardiogram (ECG), photoplethysmogram (PPG),
+    electrodermal activity, respiration, electromyogram, electrooculogram, and
+    electroencephalogram signals, including R-peak detection, heart rate variability
+    indices, signal quality metrics, event-related and interval-related feature
+    extraction, and complexity measures. It is released under the MIT license and
+    installed from PyPI or conda without registration; the first release was in 2019 and
+    version 0.3.0 was released in November 2026. The toolbox was described in Behavior
+    Research Methods in 2021. CHoRUS installs NeuroKit2 (version 0.2.10) in the Python
+    kernel of its machine learning workspace container.
+  requires_registration: false
+  url: https://neuropsychology.github.io/NeuroKit/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: https://doi.org/10.3758/s13428-020-01516-y
+    ref_title: 'NeuroKit2: A Python toolbox for neurophysiological signal processing'
+    ref_authors:
+    - Makowski D
+    - Pham T
+    - Lau ZJ
+    - Brammer JC
+    - Lespinasse F
+    - Pham H
+    - Scholzel C
+    - Chen SHA
+    ref_publication_year: 2021
+    ref_journal: Behavior Research Methods
+- id: B2AI_STANDARD:1553
+  category: B2AI_STANDARD:SoftwareOrTool
+  concerns_data_topic:
+  - B2AI_TOPIC:65
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Python packaging of the Grassroots DICOM (GDCM) library
+  formal_specification: https://github.com/tfmoraes/python-gdcm
+  has_relevant_organization:
+  - B2AI_ORG:115
+  is_open: true
+  name: python-gdcm
+  purpose_detail: python-gdcm is a Python package that distributes prebuilt wheels of the
+    Grassroots DICOM (GDCM) C++ library and its SWIG-generated Python bindings, maintained
+    by Thiago Franco de Moraes. GDCM, developed by Mathieu Malaterre and contributors, reads,
+    writes, and manipulates DICOM files and supports many transfer syntaxes and
+    compressed pixel encodings, including JPEG, JPEG-LS, JPEG 2000, and RLE. Installing
+    python-gdcm from PyPI gives a pip-installable GDCM without compiling it, and pydicom
+    can use it as a pixel data handler to decode compressed DICOM images. The packaging
+    code is released under the Apache 2.0 license and GDCM itself under a BSD-style
+    license, with no registration required; version 3.2.6 was released in May 2026.
+    CHoRUS lists python-gdcm as a dependency of its imaging processing code.
+  related_to:
+  - B2AI_STANDARD:98
+  requires_registration: false
+  url: https://pypi.org/project/python-gdcm/
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1554
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - cloudplatform
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:61
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-10'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: HashiCorp Terraform infrastructure as code tool
+  formal_specification: https://github.com/hashicorp/terraform
+  has_relevant_organization:
+  - B2AI_ORG:304
+  - B2AI_ORG:104
+  - B2AI_ORG:115
+  is_open: false
+  name: Terraform
+  purpose_detail: Terraform is an infrastructure as code tool developed by HashiCorp (an
+    IBM company since 2025). Users describe cloud and on-premises resources such as
+    virtual machines, networks, storage, and managed services in declarative
+    configuration files written in the HashiCorp Configuration Language (HCL) or JSON,
+    and Terraform plans and applies the changes needed to reach that state through
+    provider plugins for Microsoft Azure, AWS, Google Cloud, and many other platforms,
+    tracking deployed resources in a state file. The command-line tool is free to
+    download without registration; it was released under the Mozilla Public License 2.0
+    from 2014 until 2023, when versions from 1.6 onward moved to the source-available
+    Business Source License 1.1 (the community fork OpenTofu continues the MPL code).
+    HCP Terraform is a separate hosted service. CHoRUS builds a container image from the
+    official Terraform image to deploy its Azure container apps.
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:304
+  url: https://developer.hashicorp.com/terraform
+  used_in_bridge2ai: true
+  publication:
+    ref_url: ''
