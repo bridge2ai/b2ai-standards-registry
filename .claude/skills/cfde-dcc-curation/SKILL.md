@@ -195,10 +195,12 @@ make -f project.Makefile sanitize-data
 ```
 
 `validate` must print `No issues found` for every file. `sanitize-data` normalizes
-typographic Unicode in the YAML. It turns a curly apostrophe into a straight one
-without escaping it, so a single-quoted title such as `'NCI’s Proteomic Data Commons:
-...'` stops parsing after sanitizing. Write straight apostrophes doubled (`''`) inside
-single-quoted strings before running it.
+typographic Unicode in the YAML. It knows YAML quoting: a curly apostrophe inside a
+single-quoted string becomes `''`, and a curly double quote inside a double-quoted
+string becomes `\"`. Before writing, it checks that the file still loads to the same
+data. If a replacement would break the file (for example a plain scalar that starts
+with a curly quote), it leaves that file untouched, prints `NOT MODIFIED`, and exits
+with status 2. Fix the quoting of that value by hand and run it again.
 
 `make -f project.Makefile all-data` is the intended way to rebuild
 `project/data/*.json` and `project/data/*.tsv`, and as of 2026-09-02 it fails from the
