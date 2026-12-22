@@ -46,8 +46,8 @@ def normalize_text(text: str) -> tuple[str, Counter[str]]:
 
 
 YAML_SUFFIXES = {".yaml", ".yml"}
-SINGLE_QUOTES = {"‘", "’"}
-DOUBLE_QUOTES = {"“", "”"}
+SINGLE_QUOTES = {"\u2018", "\u2019"}
+DOUBLE_QUOTES = {"\u201c", "\u201d"}
 
 
 class UnsafeNormalizationError(Exception):
@@ -140,7 +140,12 @@ def process_path(path: pathlib.Path, dry_run: bool) -> dict:
             if normalized != original:
                 check_yaml_normalization(original, normalized)
         except (yaml.YAMLError, UnsafeNormalizationError) as err:
-            error = str(err)
+            lines = [
+                str(number)
+                for number, line in enumerate(original.splitlines(), start=1)
+                if any(source in line for source in REPLACEMENTS)
+            ]
+            error = f"{err}; typographic characters on lines {', '.join(lines)}"
             normalized, replaced = original, collections.Counter()
     else:
         normalized, replaced = normalize_text(original)
