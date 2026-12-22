@@ -10900,7 +10900,8 @@
         "B2AI_TOPIC:28"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:141"
+        "B2AI_ORG:141",
+        "B2AI_ORG:346"
       ],
       "has_training_resource": [
         "B2AI_STANDARD:1083"
@@ -18661,7 +18662,8 @@
       ],
       "has_relevant_organization": [
         "B2AI_ORG:114",
-        "B2AI_ORG:117"
+        "B2AI_ORG:117",
+        "B2AI_ORG:346"
       ],
       "has_training_resource": [
         "B2AI_STANDARD:970"
@@ -55914,7 +55916,8 @@
         "B2AI_TOPIC:54"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:131"
+        "B2AI_ORG:131",
+        "B2AI_ORG:346"
       ],
       "purpose_detail": "LIF (Leica Image File Format) is the file format written by Leica Microsystems acquisition software, Leica Application Suite Advanced Fluorescence (LAS AF) and LAS X, with the extension .lif. Leica has issued specification documents at versions 1 (2006), 2 (2007), and 3.2 (2016), the last covering the related XLLF, XLEF, and LOF formats, and Bio-Formats holds them but cannot redistribute them. Bio-Formats lists Leica Application Suite X as freely available software. Bio-Formats reads LIF with its LIFReader, supports versions 1.0 and 2.0 officially, and rates it 5 of 5 for pixel and metadata support and 4 of 5 for openness. Bio-Formats versions before 5.3.3 computed physical pixel sizes from LIF files incorrectly. Commercial tools including Imaris, SVI Huygens, and Amira also read LIF, and MicroFile+ converts LIF to OME-TIFF or JPEG 2000 for SPARC submission.",
       "is_open": false,
@@ -55952,7 +55955,8 @@
         "B2AI_TOPIC:54"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:131"
+        "B2AI_ORG:131",
+        "B2AI_ORG:346"
       ],
       "purpose_detail": "ND2 is the file format written by Nikon NIS-Elements microscopy software, with the extension .nd2. There are two distinct versions, an older one that compresses images with JPEG 2000 and a newer one that is uncompressed or Zip-compressed, and Bio-Formats knows neither version number nor release date. No official specification document is available to Bio-Formats, which lists one as wanted and rates the format 2 of 5 for openness, 4 of 5 for pixel support, and 3 of 5 for metadata support. Nikon distributes the free NIS-Elements Viewer. Bio-Formats reads ND2 with its ND2Reader and uses the JAI Image I/O Tools library for the JPEG 2000 variant, and MicroFile+ converts ND2 to OME-TIFF or JPEG 2000 for SPARC submission.",
       "is_open": false,
@@ -55990,7 +55994,8 @@
         "B2AI_TOPIC:54"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:131"
+        "B2AI_ORG:131",
+        "B2AI_ORG:346"
       ],
       "purpose_detail": "NDPI is the whole slide image format of Hamamatsu slide scanners, with the extensions .ndpi and .ndpis. It is one of three Hamamatsu variants, next to the multi-file VMS and VMU formats. An NDPI file is a single TIFF-like file with custom TIFF tags and proprietary metadata that stores its images as JPEG, and because JPEG allows at most 65535 pixels on a side, NDPI packs large levels into one JPEG and sets the overflowed width and height fields to 0. Hamamatsu provides the free NDP.view2 viewer, and OpenSlide reads NDPI but only focal plane 0. Bio-Formats reads it with its NDPIReader and NDPISReader and rates it 3 of 5 for openness. MicroFile+ converts NDPI to OME-TIFF or JPEG 2000 for SPARC submission.",
       "is_open": false,
@@ -56066,7 +56071,8 @@
         "B2AI_TOPIC:54"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:131"
+        "B2AI_ORG:131",
+        "B2AI_ORG:346"
       ],
       "purpose_detail": "SVS is the whole slide image format of Aperio slide scanners, a product line now owned by Leica Biosystems, with the extension .svs. An SVS file is a single pyramidal tiled TIFF with non-standard metadata and compression. The first image is the full-resolution baseline, later images hold downsampled levels and the label and macro images, and the ImageDescription tag begins with Aperio and carries key-value pairs. Tiles may use two nonstandard TIFF compression codes, 33003 and 33005, which mark specific kinds of JPEG 2000 compression. Bio-Formats holds an SVS specification but cannot redistribute it, officially supports versions 8.0, 8.2, and 9.0, and rates the format 4 of 5 for openness. OpenSlide reads SVS, Bio-Formats points to Aperio ImageScope for viewing it, and MicroFile+ converts it to OME-TIFF or JPEG 2000 for SPARC submission.",
       "is_open": false,
@@ -75523,6 +75529,32 @@
       "contributor_github_name": "caufieldjh",
       "contributor_orcid": "ORCID:0000-0001-5705-7831",
       "contribution_date": "2026-12-21",
+      "has_application": [
+        {
+          "id": "B2AI_APP:661",
+          "category": "B2AI:Application",
+          "name": "Cell-type annotation of spatially resolved single-cell data with STELLAR",
+          "description": "STELLAR is a geometric deep learning method that assigns cell types to spatially resolved single cells using an annotated reference dataset, discovers novel cell types and states, transfers annotations across dissection regions, tissues, and donors, and learns cell representations that capture higher-order tissue structure. It was applied to CODEX multiplexed fluorescence imaging and multiplexed RNA imaging data, and within HuBMAP it annotated 2.6 million spatially resolved single cells with large time savings.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/s41592-022-01651-8",
+              "ref_title": "Annotation of spatially resolved single-cell data with STELLAR",
+              "ref_authors": [
+                "Brbić M",
+                "Cao K",
+                "Hickey JW",
+                "Tan Y",
+                "Snyder MP",
+                "Nolan GP",
+                "Leskovec J"
+              ],
+              "ref_publication_year": 2022,
+              "ref_journal": "Nature Methods"
+            }
+          ]
+        }
+      ],
       "collection": [
         "dataregistry",
         "cloudservice",
@@ -75540,6 +75572,9 @@
         "B2AI_TOPIC:62",
         "B2AI_TOPIC:64",
         "B2AI_TOPIC:71"
+      ],
+      "has_training_resource": [
+        "B2AI_STANDARD:1675"
       ],
       "purpose_detail": "The HuBMAP Data Portal is the public repository and analysis platform for the Human BioMolecular Atlas Program, which maps healthy human tissues at single-cell resolution. It holds sequencing, imaging, imaging mass spectrometry, mass spectrometry, and spatial transcriptomics data together with donor and tissue sample metadata and provenance. As of August 2026 the portal held 9,316 public datasets of 26 data types from 29 organ classes and 501 donors. The HIVE runs data-type-specific uniform processing pipelines, written in CWL and run in Docker containers, for the data types it prioritizes, and laboratories can also contribute their own derived results as EPIC datasets. The portal offers metadata and data-driven search, interactive Vitessce views of non-spatial, 2D, and 3D spatial data, and Workspaces, collaborative hosted JupyterLab and Appyter environments with access to high-performance compute. Every entity carries a human-readable HuBMAP ID of the form HBM123.ABCD.456, a 32-digit hexadecimal UUID used by software, and, for published datasets and collections, a DOI built from the HuBMAP ID. Behind the portal sit RESTful Entity, Search, UUID, Ingest, and Ontology APIs, several registered with SmartAPI, where the Ontology API serves the UBKG knowledge graph. Clients include the hubmap-sdk Python package, the HuBMAPR Bioconductor package, and a command-line transfer tool (hubmap-clt, whose original repository is archived and which continues as the X Atlas Consortia clt) that downloads files listed in a manifest through Globus. Public data are delivered through the Globus Transfer service. Raw sequence data are controlled-access, available to consortium members through Globus and to others through dbGaP and the Sequence Read Archive. HuBMAP submits C2M2 packages to the CFDE about once a quarter. The HIVE is also building tooling (the data-containers repository, under active development in late 2026) that writes an RO-Crate and a Croissant description for a dataset. On the imaging and spatial side the portal is the closest CFDE counterpart to the data the Bridge2AI Functional Genomics Grand Challenge (CM4AI) produces.",
       "is_open": true,
@@ -76529,6 +76564,9 @@
       "has_relevant_organization": [
         "B2AI_ORG:346"
       ],
+      "has_training_resource": [
+        "B2AI_STANDARD:1676"
+      ],
       "purpose_detail": "The Human Reference Atlas (HRA) is a three-dimensional, multiscale atlas of the healthy adult human body, built by HuBMAP's Indiana University Mapping Component (MC-IU) with experts from more than 25 consortia. It is published as a set of versioned digital objects linked to Uberon, FMA, the Cell Ontology, the Provisional Cell Ontology, and HGNC through the CCF Ontology. The digital object types released with DOIs (as of v2.5, ASCT+B tables, 3D reference objects, 2D functional tissue unit illustrations, organ mapping antibody panels, cell type annotation crosswalks, millitomes, and vascular geometry) make up the HRA collection. A new release appears every six months. The 12th release (v2.6, December 15, 2026) holds 37 ASCT+B tables with 4,798 anatomical structures, 1,358 cell types, and 2,160 biomarkers, 81 3D reference objects with 1,392 3D anatomical structures, 27 2D and 1 3D functional tissue unit illustrations, 43 organ mapping antibody panels with 1,053 antibody validation reports, 10 cell type annotation crosswalks, 7 vasculature common coordinate framework tables, and 12 crosswalk tables that tie the 3D objects, illustrations, and annotation crosswalks back to the ASCT+B tables. The 3D Reference Object Library is described here instead of in its own entry because it has no standalone publication and each organ is a versioned digital object of the atlas. Its organs are anatomically correct GLB models, initially built from the NLM Visible Human male and female datasets and approved by organ experts, with extraction site objects that guide tissue registration and drive automatic semantic annotation by collision detection. The ASCT+B tables, the CCF Ontology, the organ mapping antibody panels, and the knowledge graph that serves the atlas have their own entries. New experimental data are mapped into the atlas by cell type annotation tools such as Azimuth, by validated antibody panels, or by spatial registration with the Registration User Interface. Data are released under CC BY 4.0 and code under the MIT license. Atlas digital objects were first kept in the ccf-releases repository (up to v2.0) and are now built in hra-kg. For Bridge2AI, the atlas is the reference that HuBMAP imaging and spatial data are registered to, the counterpart to the cell maps of the Functional Genomics Grand Challenge (CM4AI).",
       "is_open": true,
       "requires_registration": false,
@@ -77286,6 +77324,472 @@
       "formal_specification": "http://purl.org/sig/ont/fma.owl",
       "responsible_organization": [
         "B2AI_ORG:349"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1669",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "HuBMAP Processing Pipelines",
+      "description": "Uniform data processing pipelines run by the HuBMAP infrastructure team (HIVE)",
+      "related_to": [
+        "B2AI_STANDARD:320",
+        "B2AI_STANDARD:1473",
+        "B2AI_STANDARD:247",
+        "B2AI_STANDARD:1652",
+        "B2AI_STANDARD:1654",
+        "B2AI_STANDARD:1656",
+        "B2AI_STANDARD:1670",
+        "B2AI_STANDARD:1671",
+        "B2AI_STANDARD:1673"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "has_application": [
+        {
+          "id": "B2AI_APP:659",
+          "category": "B2AI:Application",
+          "name": "Hacking the Human Body competition for functional tissue unit segmentation",
+          "description": "HuBMAP and the Human Protein Atlas hosted the Hacking the Human Body machine learning competition on Kaggle to segment functional tissue units across organs in support of the Human Reference Atlas. The competition dataset held 880 histology images with 12,901 segmented structures, and 1,175 teams from 78 countries took part. Teams handled tissue variation with color normalization and by combining vision transformers with convolutional models. The paper says the best model will be productized in the HuBMAP portal, and HuBMAP's kaggle-2-segmentation repository holds a segmentation pipeline based on code from this competition for kidney, large intestine, lung, prostate, and spleen.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/s41467-023-40291-0",
+              "ref_title": "Segmenting functional tissue units across human organs using community-driven development of generalizable machine learning algorithms",
+              "ref_authors": [
+                "Jain Y",
+                "Godwin LL",
+                "Joshi S",
+                "Mandarapu S",
+                "Le T",
+                "Lindskog C",
+                "Lundberg E",
+                "Börner K"
+              ],
+              "ref_publication_year": 2023,
+              "ref_journal": "Nature Communications"
+            }
+          ]
+        },
+        {
+          "id": "B2AI_APP:660",
+          "category": "B2AI:Application",
+          "name": "Segmentation of human functional tissue units with Kaggle-derived models",
+          "description": "A Kaggle competition designed and hosted by HuBMAP drew 1,200 teams from 60 countries to develop machine learning algorithms that segment functional tissue units in human tissue images. The study expanded the analysis of the winning algorithms to additional kidney and colon data and ran a pilot study of the spatial location and density of functional tissue units across the kidney. The top algorithm, Tom, a U-Net with a SE-ResNeXt101 encoder, outperformed the others while using fewer computational resources, and it was added to the HuBMAP infrastructure to run kidney functional tissue unit segmentation at scale (pas-ftu-segmentation-pipeline).",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/s42003-023-04848-5",
+              "ref_title": "Segmentation of human functional tissue units in support of a Human Reference Atlas",
+              "ref_authors": [
+                "Jain Y",
+                "Godwin LL",
+                "Ju Y",
+                "Sood N",
+                "Quardokus EM",
+                "Bueckle A",
+                "Longacre T",
+                "Horning A",
+                "Lin Y",
+                "Esplin ED",
+                "Hickey JW",
+                "Snyder MP",
+                "Patterson NH",
+                "Spraggins JM",
+                "Börner K"
+              ],
+              "ref_publication_year": 2023,
+              "ref_journal": "Communications Biology"
+            }
+          ]
+        }
+      ],
+      "collection": [
+        "toolkit",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:59"
+      ],
+      "purpose_detail": "The HuBMAP processing pipelines are the uniform workflows the HuBMAP infrastructure team (the HIVE) runs on data submitted by HuBMAP sites, chosen when a data type can be processed uniformly or is produced by several sites. Most are written in CWL and run command-line tools inside Docker containers, and each lives in its own repository in the hubmapconsortium GitHub organization, mostly under GPL-3.0 or MIT. The CODEX pipeline does illumination correction with BaSiC, stitching with BigStitcher, and tile preprocessing and nucleus and cell segmentation with Cytokit, writes OME-TIFF images and masks, and passes them to SPRM for downstream analysis. The single-cell RNA-seq pipeline uses Salmon for quantification against an index that includes GRCh38 as decoy sequences, then Scanpy and scVelo for secondary analysis, and an Azimuth workflow transfers cell type labels from annotated references. The scATAC-seq pipeline aligns with BWA to GRCh38 and analyzes with ArchR and chromVAR (the documentation page still names SnapTools and SnapATAC). Other repositories in the organization cover Cell DIVE, PhenoCycler, MIBI, IMC 3D segmentation, GeoMx, Visium, Visium HD, Xenium, multiome RNA and ATAC, 10x Flex, CITE-seq (last changed in 2023), and probe-based RNA-seq, as well as functional tissue unit segmentation models that came from Kaggle competitions. Processed single-cell results are published as AnnData-Zarr and MuData-Zarr stores that the portal displays with Vitessce. Labs can contribute their own processed results as EPIC datasets instead.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://docs.hubmapconsortium.org/pipelines",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/hubmapconsortium",
+      "responsible_organization": [
+        "B2AI_ORG:346"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1670",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "SPRM",
+      "description": "Spatial Process and Relationship Modeling, a package for image quality metrics, cell features, and spatial models from multiplexed tissue images",
+      "related_to": [
+        "B2AI_STANDARD:247",
+        "B2AI_STANDARD:1669"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "toolkit",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:78"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "SPRM (Spatial Process and Relationship Modeling) is a Python package from the Murphy lab at Carnegie Mellon University that computes image quality metrics, cell segmentation quality metrics, and many types of cell features from multichannel 2D or 3D tissue images such as CODEX or IMC. It takes two OME-TIFF files, a multichannel intensity image and an indexed segmentation image with channels for cells, nuclei, cell membranes, and nuclear membranes. Its seven modules cover preprocessing, segmentation evaluation, shape analysis, cell neighborhood graphs, pixel-level image analysis, cell intensity and texture features, and clustering, so cells can be grouped into candidate types through different feature sets and compared to expert annotations, and it builds a cell adjacency matrix to describe spatial distributions. SPRM was written for the HuBMAP image analysis pipelines and runs at the end of the CODEX pipeline, but it can be used on any spatial proteomics dataset with a cell segmentation. The GitHub README gives version 2.0.3 dated December 23, 2025, under GPL-3.0, while the newest release on PyPI is 0.7.1.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/hubmapconsortium/sprm",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/bioadv/vbag019",
+        "ref_title": "SPRM: spatial process and relationship modeling for multiplexed images",
+        "ref_authors": [
+          "Zhang T",
+          "Chen H",
+          "Lee YJ",
+          "Ruffalo M",
+          "Murphy RF"
+        ],
+        "ref_publication_year": 2026,
+        "ref_journal": "Bioinformatics Advances"
+      },
+      "formal_specification": "https://github.com/hubmapconsortium/sprm",
+      "responsible_organization": [
+        "B2AI_ORG:350"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1671",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Azimuth",
+      "description": "Toolkit for reference mapping and cell type annotation of single-cell data",
+      "related_to": [
+        "B2AI_STANDARD:899",
+        "B2AI_STANDARD:1659",
+        "B2AI_STANDARD:1669"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "scrnaseqanalysis",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:53",
+        "B2AI_TOPIC:58"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "Azimuth is a toolkit from the Satija lab (New York Genome Center and New York University) for mapping single-cell datasets onto annotated references to assign cell types and interpret the results. It started as a set of web applications, each tied to a tissue-specific reference. The HuBMAP Azimuth site now offers Pan-Human Azimuth, a neural network classifier for human single-cell and single-nucleus RNA-seq trained across 23 tissues and 380 high-resolution cell types, which returns hierarchical cell ontology annotations, confidence scores, and embeddings. It runs from R on Seurat objects through the CloudAzimuth interface or from Python on AnnData objects through the panhumanpy package. The site states that tissue-specific references are no longer created or updated and their web applications are no longer supported, although existing references can still be used for mapping in R through Seurat; its reference page lists 15 of them. HuBMAP maintains CWL workflows that run Azimuth annotation on its RNA-seq data, and the Human Reference Atlas names Azimuth as one of the cell type annotation tools for mapping new data into the atlas. The publication cited here is the Seurat v4 paper on which the original PBMC reference is based; no Pan-Human Azimuth paper was found.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://azimuth.hubmapconsortium.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.cell.2021.04.048",
+        "ref_title": "Integrated analysis of multimodal single-cell data",
+        "ref_authors": [
+          "Hao Y",
+          "Hao S",
+          "Andersen-Nissen E",
+          "Mauck WM",
+          "Zheng S",
+          "Butler A",
+          "Lee MJ",
+          "Wilk AJ",
+          "Darby C",
+          "Zager M",
+          "Hoffman P",
+          "Stoeckius M",
+          "Papalexi E",
+          "Mimitou EP",
+          "Jain J",
+          "Srivastava A",
+          "Stuart T",
+          "Fleming LM",
+          "Yeung B",
+          "Rogers AJ",
+          "McElrath JM",
+          "Blish CA",
+          "Gottardo R",
+          "Smibert P",
+          "Satija R"
+        ],
+        "ref_publication_year": 2021,
+        "ref_journal": "Cell"
+      },
+      "formal_specification": "https://github.com/satijalab/azimuth",
+      "responsible_organization": [
+        "B2AI_ORG:149"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1672",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "FUSION",
+      "description": "Functional Unit State Identification in Whole Slide Images, a web platform for spatial omics with histology",
+      "related_to": [
+        "B2AI_STANDARD:1652",
+        "B2AI_STANDARD:1659",
+        "B2AI_STANDARD:1669"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "datavisualization",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:71",
+        "B2AI_TOPIC:58"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "FUSION (Functional Unit State Identification in Whole Slide Images) is a web platform from the Sarder lab at the University of Florida for viewing and analyzing spatial omics data together with high-resolution histology. AI models segment functional tissue units, which are then linked to the gene expression or protein data measured over them, and the platform offers workflows for cell composition, quantitative morphometrics, and comparative tissue analysis. The 2025 paper demonstrates it on 10x Visium, Visium HD, Xenium, Cell DIVE, and PhenoCycler data from healthy and diseased kidney, small intestine, lung, and skin in HuBMAP, and reports over 50 paired datasets and tutorials hosted at the HuBMAP instance. It is built on fusion-tools, the Digital Slide Archive, and Dash, was developed with HuBMAP and the Kidney Precision Medicine Project, and is MIT licensed.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://fusion.hubmapconsortium.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41467-025-63050-9",
+        "ref_title": "FUSION: a web-based application for in-depth exploration of multi-omics data with brightfield histology",
+        "ref_authors": [
+          "Border SP",
+          "Ferreira RM",
+          "Lucarelli N",
+          "Kumar SKC",
+          "Paul AS",
+          "Manthey D",
+          "Barisoni L",
+          "Levites Strekalova YA",
+          "Ray J",
+          "Cheng YH",
+          "Rosenberg AZ",
+          "Tomaszewski JE",
+          "Mimar S",
+          "Hodgin JB",
+          "Hickey JW",
+          "Wei B",
+          "Ginty F",
+          "Karunamurthy A",
+          "Wang J",
+          "Raina M",
+          "Pryhuber GS",
+          "Purkerson J",
+          "HuBMAP consortium",
+          "El-Achkar TM",
+          "Jain S",
+          "Eadon MT",
+          "Sarder P"
+        ],
+        "ref_publication_year": 2025,
+        "ref_journal": "Nature Communications"
+      },
+      "formal_specification": "https://github.com/SarderLab/FUSION",
+      "responsible_organization": [
+        "B2AI_ORG:351"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1673",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "AnnData-Zarr",
+      "description": "Zarr storage of AnnData annotated data matrices",
+      "related_to": [
+        "B2AI_STANDARD:394",
+        "B2AI_STANDARD:899",
+        "B2AI_STANDARD:1559",
+        "B2AI_STANDARD:1656",
+        "B2AI_STANDARD:1658"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:5",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:34"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "AnnData-Zarr is the Zarr form of the on-disk format of AnnData, the annotated data matrix used across the scverse ecosystem for single-cell data. AnnData objects can be written to HDF5 (as h5ad files) or to Zarr stores with largely the same layout of elements (X, layers, obs, var, obsm, varm, obsp, varp, and uns), each tagged with encoding-type and encoding-version attributes, and the anndata documentation describes both. Because a Zarr store is a set of chunked arrays, it can be read in pieces over HTTP or from cloud object storage, which suits web viewers. The HuBMAP Data Portal publishes processed single-cell RNA-seq results as AnnData-Zarr stores (and multimodal results as MuData-Zarr) for display in Vitessce.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://anndata.readthedocs.io/en/stable/fileformat-prose.html",
+      "publication": {
+        "ref_url": "https://doi.org/10.21105/joss.04371",
+        "ref_title": "anndata: Access and store annotated data matrices",
+        "ref_authors": [
+          "Virshup I",
+          "Rybakov S",
+          "Theis FJ",
+          "Angerer P",
+          "Wolf FA"
+        ],
+        "ref_publication_year": 2024,
+        "ref_journal": "Journal of Open Source Software"
+      },
+      "formal_specification": "https://anndata.readthedocs.io/en/stable/fileformat-prose.html",
+      "responsible_organization": [
+        "B2AI_ORG:306"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1674",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "SmartAPI",
+      "description": "SmartAPI, a registry and metadata specification for FAIR web APIs",
+      "related_to": [
+        "B2AI_STANDARD:358",
+        "B2AI_STANDARD:1652"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "softwareregistry",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:5",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:64"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346",
+        "B2AI_ORG:70"
+      ],
+      "purpose_detail": "SmartAPI aims to make web APIs findable, accessible, interoperable, and reusable. It defines an OpenAPI-based metadata specification, with extensions and JSON-LD semantic annotation of API inputs and outputs, and runs a public registry where publishers register API descriptions that are indexed, searched, and visualized, with metadata extensions for projects such as BioThings Explorer. The registry held 280 APIs on December 22, 2026, and a search of it for HuBMAP returned seven HuBMAP APIs (Entity, Search, Spatial, User Templates, User Workspaces, UKV, and the HuBMAP/SenNet Ontology API) as well as the SenNet Search API and the CCF RUI/EUI API. The project began in 2015 with a BD2K supplementary grant to Michel Dumontier and Chunlei Wu, is now supported by the NCATS Biomedical Data Translator program, and is maintained by the Wu and Su labs at Scripps Research. The code is MIT licensed.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://smart-api.info/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1007/978-3-319-58451-5_11",
+        "ref_title": "smartAPI: Towards a More Intelligent Network of Web APIs",
+        "ref_authors": [
+          "Zaveri A",
+          "Dastgheib S",
+          "Wu C",
+          "Whetzel T",
+          "Verborgh R",
+          "Avillach P",
+          "Korodi G",
+          "Terryn R",
+          "Jagodnik K",
+          "Assis P",
+          "Dumontier M"
+        ],
+        "ref_publication_year": 2017,
+        "ref_journal": "Lecture Notes in Computer Science"
+      },
+      "formal_specification": "https://github.com/SmartAPI/smartAPI",
+      "responsible_organization": [
+        "B2AI_ORG:329"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1675",
+      "category": "B2AI_STANDARD:TrainingProgram",
+      "name": "HuBMAP Training Modules",
+      "description": "Self-paced HuBMAP training modules and workshops",
+      "related_to": [
+        "B2AI_STANDARD:899",
+        "B2AI_STANDARD:1652"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:52"
+      ],
+      "purpose_detail": "HuBMAP's training page offers self-paced modules for faculty and students at institutions without local expertise in single-cell and spatial data. The modules are Jupyter notebooks from the March 2024 data exploration workshop on the Bridges-2 system, run on a HuBMAP single-cell RNA-seq dataset (HBM538.PHSC.677). They cover loading HuBMAP processed data into an AnnData object with Scanpy, filtering, normalization, clustering, UMAP, and marker genes, then comparing cluster markers with Venn diagrams, building protein interaction networks with the STRING database, and running Gene Ontology enrichment with goatools. The page also lists hackathons that use HuBMAP Workspaces and in-person workshops, including a January 2026 HuBMAP workshop. The notebook repository has had no changes since March 2024 and carries no license file, and on December 22, 2026 the training page linked the Venn diagram module to the Gene Ontology notebook.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://hubmapconsortium.org/training/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/hubmapconsortium/hubmap-data-exploration-workshop",
+      "responsible_organization": [
+        "B2AI_ORG:346"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1676",
+      "category": "B2AI_STANDARD:TrainingProgram",
+      "name": "HRA Notebooks",
+      "description": "Python notebooks that use the Human Reference Atlas",
+      "related_to": [
+        "B2AI_STANDARD:1659",
+        "B2AI_STANDARD:1660",
+        "B2AI_STANDARD:1662",
+        "B2AI_STANDARD:1671"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:52",
+        "B2AI_TOPIC:71",
+        "B2AI_TOPIC:75"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "The HRA notebooks repository collects Python notebooks, each runnable in Google Colab, that show how to use the Human Reference Atlas. Its own notebooks compare the HuBMAP Cells API with the HRA API through their Python clients, retrieve ASCT+B table data, walk through the HRA API, annotate hierarchical tissue units, use the HRA user interfaces as Jupyter widgets, work with HuBMAP Azimuth datasets, predict spatial origin with the Cells API and HRA API, and draw layered cell neighborhood views in the Cell Distance Explorer. It also links notebooks kept elsewhere, including the HRA API documentation, the HRA Jupyter widgets, and a HuBMAP and Kidney Precision Medicine Project integration study. The repository is MIT licensed.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/x-atlas-consortia/hra-notebooks",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/x-atlas-consortia/hra-notebooks",
+      "responsible_organization": [
+        "B2AI_ORG:347"
       ]
     }
   ],
