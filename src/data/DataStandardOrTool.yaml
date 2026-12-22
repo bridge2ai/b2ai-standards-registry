@@ -24281,6 +24281,7 @@ data_standardortools_collection:
   - B2AI_ORG:144
   - B2AI_ORG:158
   - B2AI_ORG:114
+  - B2AI_ORG:346
   has_training_resource:
   - B2AI_STANDARD:957
   is_open: true
@@ -26338,6 +26339,7 @@ data_standardortools_collection:
   description: Resource Description Framework
   has_relevant_organization:
   - B2AI_ORG:99
+  - B2AI_ORG:346
   has_training_resource:
   - B2AI_STANDARD:992
   - B2AI_STANDARD:1015
@@ -27259,6 +27261,7 @@ data_standardortools_collection:
   description: Web Ontology Language
   has_relevant_organization:
   - B2AI_ORG:99
+  - B2AI_ORG:346
   has_training_resource:
   - B2AI_STANDARD:1025
   - B2AI_STANDARD:1027
@@ -37139,6 +37142,7 @@ data_standardortools_collection:
   formal_specification: https://github.com/obophenotype/provisional_cell_ontology
   has_relevant_organization:
   - B2AI_ORG:29
+  - B2AI_ORG:346
   is_open: true
   name: PCL
   purpose_detail: The Provisional Cell Ontology (PCL) is an OBO Foundry ontology of
@@ -86928,6 +86932,7 @@ data_standardortools_collection:
   has_relevant_organization:
   - B2AI_ORG:116
   - B2AI_ORG:29
+  - B2AI_ORG:346
   is_open: true
   name: HGNC
   purpose_detail: The HUGO Gene Nomenclature Committee (HGNC) is the body responsible
@@ -92017,3 +92022,853 @@ data_standardortools_collection:
     - Stegle O
     ref_publication_year: 2025
     ref_journal: Nature Methods
+- id: B2AI_STANDARD:1659
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - datamodel
+  - multimodal
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:19
+  - B2AI_TOPIC:26
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:71
+  - B2AI_TOPIC:75
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Human Reference Atlas, a 3D multiscale reference atlas of the healthy adult human body
+  formal_specification: https://github.com/hubmapconsortium/hra-kg
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: HRA
+  purpose_detail: The Human Reference Atlas (HRA) is a three-dimensional, multiscale
+    atlas of the healthy adult human body, built by HuBMAP's Indiana University Mapping
+    Component (MC-IU) with experts from more than 25 consortia. It is published as a set
+    of versioned digital objects linked to Uberon, FMA, the Cell Ontology, the
+    Provisional Cell Ontology, and HGNC through the CCF Ontology. The digital object
+    types released with DOIs (as of v2.5, ASCT+B tables, 3D reference objects, 2D
+    functional tissue unit illustrations, organ mapping antibody panels, cell type
+    annotation crosswalks, millitomes, and vascular geometry) make up the HRA
+    collection. A new release appears every six months. The 12th release (v2.6, December
+    15, 2026) holds 37 ASCT+B tables with 4,798 anatomical structures, 1,358 cell types,
+    and 2,160 biomarkers, 81 3D reference objects with 1,392 3D anatomical structures,
+    27 2D and 1 3D functional tissue unit illustrations, 43 organ mapping antibody
+    panels with 1,053 antibody validation reports, 10 cell type annotation crosswalks, 7
+    vasculature common coordinate framework tables, and 12 crosswalk tables that tie the
+    3D objects, illustrations, and annotation crosswalks back to the ASCT+B tables. The
+    3D Reference Object Library is described here instead of in its own entry because it
+    has no standalone publication and each organ is a versioned digital object of the
+    atlas. Its organs are anatomically correct GLB models, initially built from the NLM
+    Visible Human male and female datasets and approved by organ experts, with
+    extraction site objects that guide tissue registration and drive automatic semantic
+    annotation by collision detection. The ASCT+B tables, the CCF Ontology, the organ
+    mapping antibody panels, and the knowledge graph that serves the atlas have their
+    own entries. New experimental data are mapped into the atlas by cell type annotation
+    tools such as Azimuth, by validated antibody panels, or by spatial registration with
+    the Registration User Interface. Data are released under CC BY 4.0 and code under
+    the MIT license. Atlas digital objects were first kept in the ccf-releases
+    repository (up to v2.0) and are now built in hra-kg. For Bridge2AI, the atlas is the
+    reference that HuBMAP imaging and spatial data are registered to, the counterpart to
+    the cell maps of the Functional Genomics Grand Challenge (CM4AI).
+  related_to:
+  - B2AI_STANDARD:416
+  - B2AI_STANDARD:563
+  - B2AI_STANDARD:539
+  - B2AI_STANDARD:1570
+  - B2AI_STANDARD:1660
+  - B2AI_STANDARD:1661
+  - B2AI_STANDARD:1662
+  - B2AI_STANDARD:1663
+  - B2AI_STANDARD:1667
+  - B2AI_STANDARD:1668
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:347
+  url: https://humanatlas.io/
+  publication:
+    ref_url: https://doi.org/10.1038/s41592-024-02563-5
+    ref_title: 'Human BioMolecular Atlas Program (HuBMAP): 3D Human Reference Atlas construction and usage'
+    ref_authors:
+    - Börner K
+    - Blood PD
+    - Silverstein JC
+    - Ruffalo M
+    - Satija R
+    - Teichmann SA
+    - Pryhuber GJ
+    - Misra RS
+    - Purkerson JM
+    - Fan J
+    - Hickey JW
+    - Molla G
+    - Xu C
+    - Zhang Y
+    - Weber GM
+    - Jain Y
+    - Qaurooni D
+    - Kong Y
+    - HRA Team
+    - Abramson J
+    - Anderson D
+    - Ardlie K
+    - Arends MJ
+    - Aronow BJ
+    - Bajema R
+    - Baldock RA
+    - Barnowski R
+    - Barwinska D
+    - Bernard A
+    - Betancur D
+    - Bidanta S
+    - Björklund F
+    - Bolin A
+    - Boppana A
+    - Boulter L
+    - Browne K
+    - Brusko MA
+    - Burger A
+    - Campbell-Thompson M
+    - Cao-Berg I
+    - Caron AR
+    - Carroll M
+    - Chadwick C
+    - Chen H
+    - Chen L
+    - de Bono B
+    - Deutsch G
+    - Ding SL
+    - Donahue S
+    - El-Achkar TM
+    - Eskaros A
+    - Falo L
+    - Farrow M
+    - Ferkowicz MJ
+    - Fisher SA
+    - Gee JC
+    - Germain RN
+    - Ginda M
+    - Ginty F
+    - Gitomer SA
+    - Goldstone MB
+    - Gustilo KS
+    - Hagood JS
+    - Halushka MK
+    - Haniffa MA
+    - Hanna P
+    - Hardi J
+    - He YO
+    - Honick BJ
+    - Houghton D
+    - Itkin M
+    - Jain S
+    - Jardine L
+    - Jiang ZG
+    - Ju Y
+    - Karunamurthy A
+    - Kelleher NL
+    - Kendall TJ
+    - Kruse ARS
+    - Laronda MM
+    - Laurent LC
+    - Laurenti E
+    - Lee S
+    - Lein E
+    - Li C
+    - Li Z
+    - Lin S
+    - Lin Y
+    - Lindsay SA
+    - Longacre TA
+    - Lundberg E
+    - Maier L
+    - Malhotra R
+    - Martinez Casals A
+    - Masci AM
+    - Mathews CE
+    - McDonough E
+    - McLaughlin JA
+    - Menon R
+    - Menon V
+    - Miller JA
+    - Morgan R
+    - Müller W
+    - Murphy RF
+    - Musen MA
+    - Nakshatri H
+    - Nawijn MC
+    - Neumann EK
+    - Nigra DJ
+    - O'Neill K
+    - Parast MM
+    - Patel U
+    - Pei L
+    - Phatnani H
+    - Phillips GA
+    - Pouch AM
+    - Powers AC
+    - Puerto JF
+    - Puig-Barbe A
+    - Quardokus EM
+    - Radtke AJ
+    - Rajbhandari P
+    - Record EG
+    - Roberts DJ
+    - Ropelewski AJ
+    - Rowe D
+    - Ruschman NL
+    - Saunders DC
+    - Scheuermann RH
+    - Schey KL
+    - Schilling B
+    - Schlehlein H
+    - Schwenk M
+    - Scibek R
+    - Seifert RP
+    - Shirey B
+    - Shivkumar K
+    - Siletti K
+    - Simmons JA
+    - Singhal D
+    - Snyder M
+    - Spraggins JM
+    - Stanley V
+    - Strand DW
+    - Sunshine JC
+    - Surrette C
+    - Suzuki A
+    - Tata PR
+    - Taylor DM
+    - Theriault T
+    - Theriault T
+    - Thomas JE
+    - Tsui EL
+    - Uranic J
+    - Valerius MT
+    - Van Valen D
+    - Vezina CM
+    - Vlachos IS
+    - Wang F
+    - Wang X
+    - Wasserfall CH
+    - Welling JS
+    - Werlein C
+    - Winfree S
+    - Wright DM
+    - Yao L
+    - Yuan Z
+    - Zhang T
+    - Bueckle A
+    - Herr BW
+    ref_publication_year: 2025
+    ref_journal: Nature Methods
+- id: B2AI_STANDARD:1660
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - datamodel
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:26
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Anatomical Structures, Cell Types, and Biomarkers tables of the Human Reference Atlas
+  formal_specification: https://github.com/hubmapconsortium/hra-do-processor/blob/main/schemas/src/digital-objects/asct-b.yaml
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: ASCT+B Tables
+  purpose_detail: Anatomical Structures, Cell Types, and Biomarkers (ASCT+B) tables
+    record, organ by organ, the nested part_of hierarchy of anatomical structures, the
+    cell types located in each structure, and the biomarkers (genes, proteins, lipids,
+    metabolites, and proteoforms) used to identify each cell type, with references to
+    supporting publications. Each row is one cell type in one anatomical structure
+    together with its markers. Entities are linked to Uberon or FMA for anatomy, to the
+    Cell Ontology or the Provisional Cell Ontology for cell types, and to HGNC for gene
+    markers, and relationships are checked against Uberon and CL through Ubergraph. The
+    tables are written and reviewed by anatomists, pathologists, and other experts in
+    templated Google Sheets following a published standard operating procedure (Zenodo,
+    DOI 10.5281/zenodo.5746152). The format grew out of tables the Kidney Precision
+    Medicine Project published in 2019, and the first 11 HRA tables were described in
+    2021. In HRA v2.6 (December 2026) there are 37 tables covering 4,798 anatomical
+    structures, 1,358 cell types, and 2,160 biomarkers. Each table is a versioned HRA
+    digital object, converted to RDF for the HRA Knowledge Graph against a LinkML schema
+    in the hra-do-processor repository. The tables can be viewed, compared, and
+    validated in the ASCT+B Reporter.
+  related_to:
+  - B2AI_STANDARD:416
+  - B2AI_STANDARD:539
+  - B2AI_STANDARD:563
+  - B2AI_STANDARD:1570
+  - B2AI_STANDARD:1659
+  - B2AI_STANDARD:1661
+  - B2AI_STANDARD:1666
+  - B2AI_STANDARD:1668
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:347
+  url: https://humanatlas.io/asctb-tables
+  publication:
+    ref_url: https://doi.org/10.1038/s41556-021-00788-6
+    ref_title: Anatomical structures, cell types and biomarkers of the Human Reference Atlas
+    ref_authors:
+    - Börner K
+    - Teichmann SA
+    - Quardokus EM
+    - Gee JC
+    - Browne K
+    - Osumi-Sutherland D
+    - Herr BW
+    - Bueckle A
+    - Paul H
+    - Haniffa M
+    - Jardine L
+    - Bernard A
+    - Ding SL
+    - Miller JA
+    - Lin S
+    - Halushka MK
+    - Boppana A
+    - Longacre TA
+    - Hickey J
+    - Lin Y
+    - Valerius MT
+    - He Y
+    - Pryhuber G
+    - Sun X
+    - Jorgensen M
+    - Radtke AJ
+    - Wasserfall C
+    - Ginty F
+    - Ho J
+    - Sunshine J
+    - Beuschel RT
+    - Brusko M
+    - Lee S
+    - Malhotra R
+    - Jain S
+    - Weber G
+    ref_publication_year: 2021
+    ref_journal: Nature Cell Biology
+- id: B2AI_STANDARD:1661
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:67
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Human Reference Atlas Common Coordinate Framework Ontology
+  formal_specification: https://github.com/hubmapconsortium/hra-kg/tree/main/digital-objects/vocab/ccf
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: CCF Ontology
+  purpose_detail: The Common Coordinate Framework (CCF) Ontology is an application
+    ontology that gives the Human Reference Atlas its vocabulary. It has three parts.
+    The biological structure part covers anatomical structures, cell types, and
+    biomarkers and their relationships as recorded in ASCT+B tables, mapped to Uberon or
+    FMA, CL, and HGNC. The spatial part describes the shape, size, position, and
+    rotation of tissue blocks and of the structures in the 3D reference objects. The
+    specimen part records donor sex, age, and other properties of the tissue used to
+    build the atlas. CCF Ontology v2.0.1 was described in 2023, and versions up to
+    v2.3.0 (December 2023) embedded the atlas data in the ontology. Since HRA v2.1 (June
+    2024), CCF Ontology v3.0 carries only the vocabulary, and atlas content lives in
+    separate digital objects of the HRA Knowledge Graph. The v3.0.0 vocabulary is built
+    in the hra-kg repository and published under CC BY 4.0 as an HRA digital object on
+    cdn.humanatlas.io, and it is browsable on OLS and BioPortal. The older PURL
+    purl.org/ccf/ccf.owl still resolves to the v2.3.0 release. The older ccf-ontology
+    repository, made with the Ontology Development Kit, holds the v2.x line. The CCF
+    here is unrelated to the Allen Mouse Brain Common Coordinate Framework.
+  related_to:
+  - B2AI_STANDARD:388
+  - B2AI_STANDARD:416
+  - B2AI_STANDARD:563
+  - B2AI_STANDARD:1570
+  - B2AI_STANDARD:1659
+  - B2AI_STANDARD:1660
+  - B2AI_STANDARD:1662
+  - B2AI_STANDARD:1668
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:347
+  url: https://humanatlas.io/ccf-ontology
+  publication:
+    ref_url: https://doi.org/10.1038/s41597-023-01993-8
+    ref_title: Specimen, biological structure, and spatial ontologies in support of a Human Reference Atlas
+    ref_authors:
+    - Herr BW
+    - Hardi J
+    - Quardokus EM
+    - Bueckle A
+    - Chen L
+    - Wang F
+    - Caron AR
+    - Osumi-Sutherland D
+    - Musen MA
+    - Börner K
+    ref_publication_year: 2023
+    ref_journal: Scientific Data
+- id: B2AI_STANDARD:1662
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - graphdataplatform
+  - datamodel
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:71
+  - B2AI_TOPIC:75
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Human Reference Atlas Knowledge Graph, served as Linked Open Data
+  formal_specification: https://github.com/hubmapconsortium/hra-do-processor
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: HRA KG
+  purpose_detail: The Human Reference Atlas Knowledge Graph (HRA KG) is the central data
+    resource of the Human Reference Atlas. It holds every HRA digital object (ASCT+B
+    tables, 3D reference objects, functional tissue unit illustrations, organ mapping
+    antibody panels, cell type annotation crosswalks, vascular geometry, and dataset
+    graphs) as RDF named graphs described with the CCF Ontology, and it mirrors
+    reference ontologies such as Uberon and CL so they can be queried together. The 2025
+    paper describes KG v2.2 (May 2025), covering 71 organs with 5,800 anatomical
+    structures, 2,268 cell types, and 2,531 biomarkers in 10,064,033 nodes and
+    171,250,177 edges (125.84 GB). The graph is served as Linked Open Data from
+    lod.humanatlas.io with a SPARQL endpoint, and the HRA API (OpenAPI-described, with
+    JavaScript, TypeScript, Angular, and Python clients) and grlc query APIs sit on top
+    of it. Digital objects are defined by LinkML schemas and built by the
+    hra-do-processor, which runs under Docker or CWL. The hra-kg repository keeps the
+    digital object sources, with large raw files in a public AWS Open Data bucket. Code
+    is MIT licensed and data CC BY 4.0. The HRA Cell Type Populations graph (hra-pop) in
+    the KG links about 10,000 experimental datasets to the atlas.
+  related_to:
+  - B2AI_STANDARD:347
+  - B2AI_STANDARD:373
+  - B2AI_STANDARD:1659
+  - B2AI_STANDARD:1660
+  - B2AI_STANDARD:1661
+  - B2AI_STANDARD:1663
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:347
+  url: https://lod.humanatlas.io
+  publication:
+    ref_url: https://doi.org/10.1038/s41597-025-05183-6
+    ref_title: Construction, Deployment, and Usage of the Human Reference Atlas Knowledge Graph
+    ref_authors:
+    - Bueckle A
+    - Herr BW
+    - Hardi J
+    - Quardokus EM
+    - Musen MA
+    - Börner K
+    ref_publication_year: 2025
+    ref_journal: Scientific Data
+- id: B2AI_STANDARD:1663
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - guidelines
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:19
+  - B2AI_TOPIC:26
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Organ Mapping Antibody Panels, community-validated antibody panels for multiplexed tissue imaging
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: OMAP
+  purpose_detail: Organ Mapping Antibody Panels (OMAPs) are community-validated
+    collections of antibodies for mapping the anatomical structures and cell types of an
+    organ with multiplexed antibody-based imaging such as CODEX/PhenoCycler, COMET, and
+    immunofluorescence or 4i. Modeled on the Optimized Multicolor Immunofluorescence
+    Panels (OMIPs) of flow cytometry, each OMAP records not only the antibodies but also
+    the details needed to make a panel work in a single tissue section, including tissue
+    preservation, imaging method, antigen retrieval, and antibody cycling order.
+    Antibody validation reports (AVRs) document the individual antibodies. OMAPs are
+    authored and reviewed by experts in pathology, tissue biology, and multiplexed
+    imaging, published as versioned HRA digital objects with DOIs, and designed for
+    integration with the ASCT+B Reporter. HRA v2.6 (December 2026) holds 43 OMAPs and
+    1,053 AVRs, among them panels for large intestine, lung, skin, and a mouse spleen
+    and thymus panel. Authors are encouraged to include blood endothelial markers to
+    support the vasculature common coordinate framework.
+  related_to:
+  - B2AI_STANDARD:1659
+  - B2AI_STANDARD:1660
+  - B2AI_STANDARD:1666
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:347
+  url: https://humanatlas.io/omap
+  publication:
+    ref_url: https://doi.org/10.1038/s41592-023-01846-7
+    ref_title: 'Organ Mapping Antibody Panels: a community resource for standardized multiplexed tissue imaging'
+    ref_authors:
+    - Quardokus EM
+    - Saunders DC
+    - McDonough E
+    - Hickey JW
+    - Werlein C
+    - Surrette C
+    - Rajbhandari P
+    - Casals AM
+    - Tian H
+    - Lowery L
+    - Neumann EK
+    - Björklund F
+    - Neelakantan TV
+    - Croteau J
+    - Wiblin AE
+    - Fisher J
+    - Livengood AJ
+    - Dowell KG
+    - Silverstein JC
+    - Spraggins JM
+    - Pryhuber GS
+    - Deutsch G
+    - Ginty F
+    - Nolan GP
+    - Melov S
+    - Jonigk D
+    - Caldwell MA
+    - Vlachos IS
+    - Muller W
+    - Gehlenborg N
+    - Stockwell BR
+    - Lundberg E
+    - Snyder MP
+    - Germain RN
+    - Camarillo JM
+    - Kelleher NL
+    - Börner K
+    - Radtke AJ
+    ref_publication_year: 2023
+    ref_journal: Nature Methods
+- id: B2AI_STANDARD:1664
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - datavisualization
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:67
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Human Reference Atlas Registration User Interface for spatial and semantic registration of tissue blocks
+  formal_specification: https://github.com/hubmapconsortium/hra-ui
+  has_relevant_organization:
+  - B2AI_ORG:346
+  - B2AI_ORG:131
+  is_open: true
+  name: HRA RUI
+  purpose_detail: The Registration User Interface (RUI) is a web application for
+    registering human tissue blocks to the 3D reference organs of the Human Reference
+    Atlas. A user enters provenance details, selects an organ and an extraction site,
+    sizes the block in three dimensions, enters section thickness, and positions and
+    rotates the block to match where it was cut. Anatomical structure tags are assigned
+    by collision detection against the reference organ and by manual annotation with
+    ASCT+B terms, and the result is saved as a JSON registration file for upload to
+    REDCap or other tracking systems. The RUI is embedded in the HuBMAP ingestion
+    portal, where registrations are saved with the tissue block, and also runs
+    standalone. By April 2022 it had been used to register 5,909 tissue blocks from
+    HuBMAP, SPARC, the Human Cell Atlas, the Kidney Precision Medicine Project, and
+    GTEx. Standard operating procedures for the standalone and embedded versions are on
+    Zenodo. The code moved from the ccf-ui repository to the hra-ui monorepo under the
+    MIT license. Registered blocks can be explored in the Exploration User Interface.
+  related_to:
+  - B2AI_STANDARD:821
+  - B2AI_STANDARD:1659
+  - B2AI_STANDARD:1660
+  - B2AI_STANDARD:1661
+  - B2AI_STANDARD:1665
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:347
+  url: https://apps.humanatlas.io/rui/
+  publication:
+    ref_url: https://doi.org/10.1038/s42003-022-03644-x
+    ref_title: Tissue registration and exploration user interfaces in support of a human reference atlas
+    ref_authors:
+    - Börner K
+    - Bueckle A
+    - Herr BW
+    - Cross LE
+    - Quardokus EM
+    - Record EG
+    - Ju Y
+    - Silverstein JC
+    - Browne KM
+    - Jain S
+    - Wasserfall CH
+    - Jorgensen ML
+    - Spraggins JM
+    - Patterson NH
+    - Weber GM
+    ref_publication_year: 2022
+    ref_journal: Communications Biology
+- id: B2AI_STANDARD:1665
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - datavisualization
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:67
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Human Reference Atlas Exploration User Interface for spatially registered tissue data
+  formal_specification: https://github.com/hubmapconsortium/hra-ui
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: HRA EUI
+  purpose_detail: The Exploration User Interface (EUI) is a web application for
+    exploring tissue blocks and datasets that have been spatially registered to the
+    Human Reference Atlas. Users browse anatomical structures, cell types, and
+    biomarkers in nested lists, filter by donor sex, assay type, and other properties,
+    run spatial searches with a probing sphere inside a chosen organ, and follow result
+    cards back to the source data, with images opening in Vitessce. Consortia use it to
+    check data quality and registration accuracy and to guide data collection. It runs
+    standalone and inside data portals. The HuBMAP page of the CFDE portal links a CFDE
+    build of it, and HRA tutorials show it in use on the GTEx Portal. The code moved
+    from the ccf-ui repository to the hra-ui monorepo under the MIT license.
+    Registrations come from the Registration User Interface.
+  related_to:
+  - B2AI_STANDARD:1656
+  - B2AI_STANDARD:1659
+  - B2AI_STANDARD:1662
+  - B2AI_STANDARD:1664
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:347
+  url: https://apps.humanatlas.io/eui/
+  publication:
+    ref_url: https://doi.org/10.1038/s42003-022-03644-x
+    ref_title: Tissue registration and exploration user interfaces in support of a human reference atlas
+    ref_authors:
+    - Börner K
+    - Bueckle A
+    - Herr BW
+    - Cross LE
+    - Quardokus EM
+    - Record EG
+    - Ju Y
+    - Silverstein JC
+    - Browne KM
+    - Jain S
+    - Wasserfall CH
+    - Jorgensen ML
+    - Spraggins JM
+    - Patterson NH
+    - Weber GM
+    ref_publication_year: 2022
+    ref_journal: Communications Biology
+- id: B2AI_STANDARD:1666
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - datavisualization
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Visualization and validation tool for ASCT+B tables of the Human Reference Atlas
+  formal_specification: https://github.com/hubmapconsortium/hra-ui
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: ASCT+B Reporter
+  purpose_detail: The ASCT+B Reporter is a web application for viewing, comparing, and
+    validating ASCT+B tables. It draws the anatomical structure partonomy as a tree and
+    extends it with a network from anatomical structures to cell types to biomarkers,
+    and it offers search, filtering, an indented list view, a downloadable report of
+    table metadata, and a log of problems found in a table. Table authors and reviewers
+    can load their own tables, built from the ASCT+B template, and compare them with the
+    official HRA tables, and organ mapping antibody panels are designed for integration
+    with it. A backend ASCT+B API serves the tables. The Human Reference Atlas site
+    links the copy at apps.humanatlas.io, and the code is in the hra-ui monorepo, whose
+    README still names the GitHub Pages site of the original ccf-asct-reporter
+    repository as production. That repository still receives maintenance commits.
+  related_to:
+  - B2AI_STANDARD:1659
+  - B2AI_STANDARD:1660
+  - B2AI_STANDARD:1663
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:347
+  url: https://apps.humanatlas.io/asctb-reporter/
+  publication:
+    ref_url: https://doi.org/10.1038/s41556-021-00788-6
+    ref_title: Anatomical structures, cell types and biomarkers of the Human Reference Atlas
+    ref_authors:
+    - Börner K
+    - Teichmann SA
+    - Quardokus EM
+    - Gee JC
+    - Browne K
+    - Osumi-Sutherland D
+    - Herr BW
+    - Bueckle A
+    - Paul H
+    - Haniffa M
+    - Jardine L
+    - Bernard A
+    - Ding SL
+    - Miller JA
+    - Lin S
+    - Halushka MK
+    - Boppana A
+    - Longacre TA
+    - Hickey J
+    - Lin Y
+    - Valerius MT
+    - He Y
+    - Pryhuber G
+    - Sun X
+    - Jorgensen M
+    - Radtke AJ
+    - Wasserfall C
+    - Ginty F
+    - Ho J
+    - Sunshine J
+    - Beuschel RT
+    - Brusko M
+    - Lee S
+    - Malhotra R
+    - Jain S
+    - Weber G
+    ref_publication_year: 2021
+    ref_journal: Nature Cell Biology
+- id: B2AI_STANDARD:1667
+  category: B2AI_STANDARD:DataStandard
+  collection:
+  - fileformat
+  - standards_process_maturity_final
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:5
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: GL Transmission Format, a royalty-free format for 3D scenes and models, with GLB as its binary container
+  formal_specification: https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: glTF
+  purpose_detail: glTF (GL Transmission Format) is a royalty-free specification from the
+    Khronos Group for transmitting and loading 3D scenes and models efficiently. A glTF
+    asset is a JSON file that describes scenes, nodes, cameras, meshes, materials,
+    textures, skins, and animations, with geometry and images held in binary buffers.
+    GLB is the single-file binary form that packs the JSON and buffers together. glTF
+    2.0 was published as the international standard ISO/IEC 12113 in 2022, and a glTF
+    2.1 draft is developed on GitHub, with features added through registered extensions.
+    Browsers can display glTF and GLB files through libraries such as Babylon.js. In
+    biomedicine the 3D reference organs of the Human Reference Atlas are distributed as
+    GLB files, with each modeled structure tagged with an Uberon or FMA identifier.
+  related_to:
+  - B2AI_STANDARD:381
+  - B2AI_STANDARD:1659
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:348
+  url: https://www.khronos.org/gltf/
+  publication:
+    ref_url: ''
+- id: B2AI_STANDARD:1668
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - obofoundry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-22'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Foundational Model of Anatomy Ontology, a reference ontology of human anatomy
+  formal_specification: http://purl.org/sig/ont/fma.owl
+  has_relevant_organization:
+  - B2AI_ORG:346
+  is_open: true
+  name: FMA
+  purpose_detail: The Foundational Model of Anatomy Ontology (FMA) is a reference
+    ontology of human anatomy from the Structural Informatics Group at the University of
+    Washington. It represents the classes and relationships needed to describe the
+    structure of the human body, arranged in a structural is_a taxonomy with partonomy
+    and other relationships. The group describes it as about 75,000 classes and over
+    120,000 terms linked by over 2.1 million relationship instances of more than 168
+    relationship types. The FMA was authored in Protege as a frame based model and is
+    distributed in OWL. The OWL file at the release site carries version 5.1.0, and the
+    group's project page says there have been no new releases since 2019. It is listed
+    in the OBO Foundry with the prefix FMA and a custom license, and the release page
+    links a draft open source license from 2006. The Human Reference Atlas uses FMA
+    identifiers alongside Uberon for anatomical structures in ASCT+B tables and 3D
+    reference objects.
+  related_to:
+  - B2AI_STANDARD:388
+  - B2AI_STANDARD:563
+  - B2AI_STANDARD:1660
+  - B2AI_STANDARD:1661
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:349
+  url: http://si.washington.edu/projects/fma
+  publication:
+    ref_url: https://doi.org/10.1016/j.jbi.2003.11.007
+    ref_title: 'A reference ontology for biomedical informatics: the Foundational Model of Anatomy'
+    ref_authors:
+    - Rosse C
+    - Mejino JLV
+    ref_publication_year: 2003
+    ref_journal: Journal of Biomedical Informatics
