@@ -77791,6 +77791,149 @@
       "responsible_organization": [
         "B2AI_ORG:347"
       ]
+    },
+    {
+      "id": "B2AI_STANDARD:1677",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Akoya QPTIFF",
+      "description": "Akoya QPTIFF multiplexed microscopy image file format, a TIFF variant",
+      "related_to": [
+        "B2AI_STANDARD:247",
+        "B2AI_STANDARD:383"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "QPTIFF is a TIFF-based multiplexed image format from Akoya Biosciences imaging systems, which Quanterix now sells under the Akoya name, with the extensions .qptiff and .tif. Bio-Formats calls it Vectra QPTIFF, lists Akoya Biosciences as its owner and PerkinElmer as its former owner, and reads it with its VectraReader, which is built on its TIFF reader. Bio-Formats support was added in partnership with PerkinElmer and updated in partnership with Akoya. Bio-Formats holds a specification document for the format and rates it 4 of 5 for pixel support and 5 of 5 for metadata support and openness. HuBMAP directory schemas accept QPTIFF as the final image file of PhenoCycler-Fusion datasets and as a raw microscope file for autofluorescence and histology datasets, and PhenoCycler datasets add a CSV file with one row per QPTIFF channel.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://bio-formats.readthedocs.io/en/latest/formats/vectra-qptiff.html",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:352"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1678",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "IMC MCD",
+      "description": "MCD imaging mass cytometry file format from Hyperion instruments",
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "MCD is the proprietary file format written by the Hyperion series of imaging mass cytometry (IMC) instruments from Standard BioTools, formerly Fluidigm, with the extension .mcd. According to the HuBMAP imaging mass cytometry directory schema, an MCD file holds pixel intensity values by x, y, z, and channel, panorama images taken before and after laser ablation, and acquisition metadata, and no public schema for it is available. The schema names two readers, the open-source readimc Python package from the Bodenmiller group and MCDViewer from Standard BioTools. readimc finds the metadata as an XML document (MCDSchema) encoded in UTF-16, taking the last one when a file holds several, and reads each acquisition as 32-bit floating-point records of pixel coordinates followed by channel values. It also reads IMC text exports and extracts slide images, panoramas, acquisitions, and before and after ablation images. HuBMAP accepts MCD as the raw image file of two-dimensional IMC datasets.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://bodenmillergroup.github.io/readimc/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:353"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1679",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Olympus VSI",
+      "description": "Olympus cellSens VSI microscopy and slide image file format",
+      "related_to": [
+        "B2AI_STANDARD:1284",
+        "B2AI_STANDARD:1286",
+        "B2AI_STANDARD:1680"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "VSI is the image format of Olympus cellSens software, with the extension .vsi. Olympus sold its scientific solutions business, now Evident, to Bain Capital, and Bio-Formats lists Olympus as the developer and the Evident OlyVIA viewer as freely available software for the format. A .vsi file comes with .ets files, raw pixel stacks that hold the full-resolution image data for the overview and label images in the .vsi file. Bio-Formats reads VSI with its CellSensReader, which can be set to fail when an .ets file is missing. Bio-Formats holds VSI specification documents at versions 1.3 (February 2010) and 1.6 (November 2012) but cannot redistribute them, and rates the format 2 of 5 for pixel support, 4 of 5 for metadata support, and 3 of 5 for openness. HuBMAP directory schemas accept VSI as raw image data for CyCIF, histology, and Visium without probes datasets, with optional .ets files in the CyCIF and histology schemas.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://bio-formats.readthedocs.io/en/latest/formats/cellsens-vsi.html",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:354"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1680",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Leica SCN",
+      "description": "Leica SCN whole slide image file format, a pyramidal tiled BigTIFF variant",
+      "related_to": [
+        "B2AI_STANDARD:383",
+        "B2AI_STANDARD:1284",
+        "B2AI_STANDARD:1286",
+        "B2AI_STANDARD:1679"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-22",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "SCN is a Leica whole slide image format with the extension .scn. An SCN file is a single pyramidal tiled BigTIFF with non-standard metadata, and the ImageDescription tag of its first TIFF directory holds an XML document, in one of two Leica namespaces dated 2010-03-10 and 2010-10-01, that defines the slide as a collection of images, each with several resolution levels and a position measured in nanometers. Brightfield slides have a low-resolution macro image and one or more main images, and fluorescence slides store each channel in its own TIFF directory. OpenSlide reads SCN but rejects fluorescence images, ignores focal planes other than plane 0, and refuses slides whose main images have inconsistent resolutions. Bio-Formats lists Leica Microsystems as the developer, officially supports version 2012-03-10, reads the format with its LeicaSCNReader, rates it 3 of 5 for pixel support, metadata support, and openness, and would like an official specification document. HuBMAP directory schemas accept SCN as raw image data for histology and Visium without probes datasets.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://openslide.org/formats/leica/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:170"
+      ]
     }
   ],
   "@type": "DataStandardOrToolContainer"
