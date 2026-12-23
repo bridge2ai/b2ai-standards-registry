@@ -72499,7 +72499,8 @@
       ],
       "has_relevant_organization": [
         "B2AI_ORG:116",
-        "B2AI_ORG:321"
+        "B2AI_ORG:321",
+        "B2AI_ORG:346"
       ],
       "purpose_detail": "Cell Ranger is a set of analysis pipelines from 10x Genomics for processing sequencing data from Chromium single cell assays, including gene expression, feature barcoding (such as CRISPR guide capture and cell surface protein), and immune profiling. Pipelines such as cellranger count, multi, vdj, and aggr align reads to a reference genome, assign reads to cell barcodes and UMIs, and output filtered feature-barcode matrices, BAM files, summary metrics, and Loupe browser files. Source code is published on GitHub, but the 10x Genomics license limits use to data generated with 10x Genomics products and forbids redistribution. Versions are numbered by release (10.1.0 was released in August 2026). CM4AI aligned its Chromium FASTQ files to human genome GRCh38 and its CRISPR library with Cell Ranger 7.1.0 and used cellranger count and cellranger aggr to build count matrices.",
       "is_open": false,
@@ -77933,6 +77934,551 @@
       },
       "responsible_organization": [
         "B2AI_ORG:170"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1681",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Salmon",
+      "description": "Salmon transcript-level quantification of RNA-seq reads",
+      "related_to": [
+        "B2AI_STANDARD:1669",
+        "B2AI_STANDARD:1682",
+        "B2AI_STANDARD:1683"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:33",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "Salmon quantifies RNA-seq reads at the transcript level. salmon index builds an index from a transcriptome FASTA, optionally with genome decoy sequences, and salmon quant maps FASTQ reads by selective alignment (or, in Salmon 2.x, an alignment-free sketch mode) or takes an unsorted transcriptome BAM, then estimates abundances with EM or VBEM over equivalence classes. Its quant.sf output is read directly by tximport, tximeta, fishpond, and swish, and bootstrap or Gibbs inferential replicates can be written alongside. Salmon 2.x, released in June 2026, is a rewrite in Rust under the BSD-3-Clause license with a new index format, and version 2.14.0 was released in December 2026. The older C++ line (1.x) is GPL-3.0, and its single-cell mode, alevin, was removed after version 1.10.2 in favor of the separate alevin-fry tool. Salmon is developed by the COMBINE-lab, part of the Department of Computer Science at the University of Maryland. HuBMAP's scRNA-seq pipeline (salmon-rnaseq), which is also reused by its Visium and multiome pipelines, runs a custom build of Salmon 1.3.0 and quantifies single-cell data with alevin.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://combine-lab.github.io/salmon",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/nmeth.4197",
+        "ref_title": "Salmon provides fast and bias-aware quantification of transcript expression",
+        "ref_authors": [
+          "Patro R",
+          "Duggal G",
+          "Love MI",
+          "Irizarry RA",
+          "Kingsford C"
+        ],
+        "ref_publication_year": 2017,
+        "ref_journal": "Nature Methods"
+      },
+      "formal_specification": "https://github.com/COMBINE-lab/salmon",
+      "responsible_organization": [
+        "B2AI_ORG:355"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1682",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Scanpy",
+      "description": "Scanpy Python toolkit for single-cell gene expression analysis",
+      "related_to": [
+        "B2AI_STANDARD:899",
+        "B2AI_STANDARD:1669",
+        "B2AI_STANDARD:1673",
+        "B2AI_STANDARD:1683",
+        "B2AI_STANDARD:1684"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "scrnaseqanalysis",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "Scanpy is a Python toolkit for analyzing single-cell gene expression data, built on the AnnData data structure. It covers preprocessing, visualization, clustering (Leiden and Louvain), embeddings (UMAP, t-SNE, diffusion maps), trajectory inference with diffusion pseudotime and PAGA, and differential expression with rank_genes_groups, and it reads h5ad, 10x HDF5 and MEX, loom, CSV, and other formats. Version 1.13.0 (November 2026) added native Harmony and BBKNN integration, and 1.13.1 followed in December 2026. Scanpy moved from the Theis lab GitHub organization to scverse and is BSD-3-Clause licensed, and two of its listed maintainers use Helmholtz Munich addresses. HuBMAP runs Scanpy as a CWL step in its scRNA-seq, Visium, and Xenium pipelines, uses it in the downstream step of its multiome pipeline, and its current Pan-Human Azimuth annotation step combines the panhumanpy package with Scanpy and Squidpy.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://scanpy.scverse.org",
+      "publication": {
+        "ref_url": "https://doi.org/10.1186/s13059-017-1382-0",
+        "ref_title": "SCANPY: large-scale single-cell gene expression data analysis",
+        "ref_authors": [
+          "Wolf FA",
+          "Angerer P",
+          "Theis FJ"
+        ],
+        "ref_publication_year": 2018,
+        "ref_journal": "Genome Biology"
+      },
+      "formal_specification": "https://github.com/scverse/scanpy",
+      "responsible_organization": [
+        "B2AI_ORG:306"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1683",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "scVelo",
+      "description": "scVelo RNA velocity estimation for single-cell data",
+      "related_to": [
+        "B2AI_STANDARD:1669",
+        "B2AI_STANDARD:1681",
+        "B2AI_STANDARD:1682"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "scrnaseqanalysis",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "scVelo estimates RNA velocity in single cells from spliced and unspliced counts held in AnnData layers, which can be merged in from loom files. Its velocity function has deterministic (steady-state), stochastic (the default), and dynamical modes, and the dynamical mode is a likelihood-based EM model that first needs recover_dynamics. It also computes a velocity graph from cosine similarities, projects velocities onto embeddings, and estimates latent time and velocity pseudotime, ranks driver genes, and tests for differential kinetics. scVelo stays in the Theis lab GitHub organization at Helmholtz Munich rather than scverse, is BSD-3-Clause licensed, and released version 0.3.4 in February 2026. The HuBMAP scRNA-seq pipeline runs scVelo as a CWL step and writes an scVelo-annotated h5ad file with cell RNA velocity.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://scvelo.org",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41587-020-0591-3",
+        "ref_title": "Generalizing RNA velocity to transient cell states through dynamical modeling",
+        "ref_authors": [
+          "Bergen V",
+          "Lange M",
+          "Peidli S",
+          "Wolf FA",
+          "Theis FJ"
+        ],
+        "ref_publication_year": 2020,
+        "ref_journal": "Nature Biotechnology"
+      },
+      "formal_specification": "https://github.com/theislab/scvelo",
+      "responsible_organization": [
+        "B2AI_ORG:307"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1684",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Squidpy",
+      "description": "Squidpy Python framework for spatial omics analysis",
+      "related_to": [
+        "B2AI_STANDARD:1658",
+        "B2AI_STANDARD:1669",
+        "B2AI_STANDARD:1682"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "Squidpy analyzes spatial molecular data on top of Scanpy and AnnData. It builds spatial neighbor graphs (k nearest neighbors, radius, Delaunay, or grid) for Visium, Slide-seq, Xenium, and other assays, and computes neighborhood enrichment, co-occurrence, centrality, interaction matrices, Ripley's statistics, Moran's I, Sepal, and ligand-receptor interactions, along with niche methods such as UTAG and CellCharter. Its ImageContainer holds tissue images as an xarray Dataset saved to Zarr, supports segmentation and image feature extraction, and it reads Visium, Vizgen, and NanoString data. Squidpy moved from the Theis lab to scverse, is BSD-3-Clause licensed, and released version 1.8.5 in December 2026. HuBMAP runs Squidpy as a CWL step in its scRNA-seq, Visium, and Xenium pipelines.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://squidpy.scverse.org",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41592-021-01358-2",
+        "ref_title": "Squidpy: a scalable framework for spatial omics analysis",
+        "ref_authors": [
+          "Palla G",
+          "Spitzer H",
+          "Klein M",
+          "Fischer D",
+          "Schaar AC",
+          "Kuemmerle LB",
+          "Rybakov S",
+          "Ibarra IL",
+          "Holmberg O",
+          "Virshup I",
+          "Lotfollahi M",
+          "Richter S",
+          "Theis FJ"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Nature Methods"
+      },
+      "formal_specification": "https://github.com/scverse/squidpy",
+      "responsible_organization": [
+        "B2AI_ORG:306"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1685",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "ArchR",
+      "description": "ArchR R package for single-cell chromatin accessibility analysis",
+      "related_to": [
+        "B2AI_STANDARD:1669",
+        "B2AI_STANDARD:1686",
+        "B2AI_STANDARD:1588"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:20",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "ArchR (Analysis of Regulatory Chromatin in R) processes and analyzes single-cell ATAC-seq data. It reads tabix-indexed fragment files, such as those from Cell Ranger, or BAM files, and stores each sample in an Arrow file, an on-disk HDF5 file with metadata, fragments, and matrices that an ArchRProject links together. Its methods include per-cell quality control (TSS enrichment and fragment sizes), doublet inference, iterative LSI, Harmony batch correction, clustering, peak calling, chromVAR motif deviations, trajectories, and integration with paired single-cell RNA-seq, and it exports SummarizedExperiment objects and bigWig files. ArchR is MIT licensed, installs from GitHub rather than CRAN or Bioconductor, and released version 1.0.3 in November 2024; its README still calls it beta. The repository sits in the Greenleaf Lab organization at Stanford, and its package description names Ryan Corces at the Gladstone Institutes as maintainer. The HuBMAP scATAC-seq pipeline is built on ArchR and chromVAR, and the HuBMAP multiome pipeline reuses its ArchR clustering step.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.archrproject.com",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41588-021-00790-6",
+        "ref_title": "ArchR is a scalable software package for integrative single-cell chromatin accessibility analysis",
+        "ref_authors": [
+          "Granja JM",
+          "Corces MR",
+          "Pierce SE",
+          "Bagdatli ST",
+          "Choudhry H",
+          "Chang HY",
+          "Greenleaf WJ"
+        ],
+        "ref_publication_year": 2021,
+        "ref_journal": "Nature Genetics"
+      },
+      "formal_specification": "https://github.com/GreenleafLab/ArchR",
+      "responsible_organization": [
+        "B2AI_ORG:186"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1686",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "chromVAR",
+      "description": "chromVAR R package for transcription factor associated chromatin accessibility",
+      "related_to": [
+        "B2AI_STANDARD:1669",
+        "B2AI_STANDARD:1685"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:20",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "chromVAR (Chromatin Variation Across Regions) is an R package that finds motifs or other genomic annotations associated with variability in chromatin accessibility between cells or samples, from sparse single-cell or bulk ATAC-seq or DNase-seq data. It reads peaks from a BED file and fragment counts from BAM files, corrects for GC bias using a BSgenome, filters samples and peaks, matches motifs such as JASPAR motifs with motifmatchr, and computes bias-corrected accessibility deviations per annotation per cell. It is distributed through Bioconductor, where release 3.24 carries version 1.36.0, under the MIT license with Stanford University as copyright holder, and its README recommends it mainly for annotating transcription factor motif usage rather than clustering. The HuBMAP scATAC-seq pipeline uses chromVAR for motif and transcription factor analysis after ArchR, and ArchR itself depends on chromVAR.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://greenleaflab.github.io/chromVAR/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/nmeth.4401",
+        "ref_title": "chromVAR: inferring transcription-factor-associated accessibility from single-cell epigenomic data",
+        "ref_authors": [
+          "Schep AN",
+          "Wu B",
+          "Buenrostro JD",
+          "Greenleaf WJ"
+        ],
+        "ref_publication_year": 2017,
+        "ref_journal": "Nature Methods"
+      },
+      "formal_specification": "https://github.com/GreenleafLab/chromVAR",
+      "responsible_organization": [
+        "B2AI_ORG:186"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1687",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Cytokit",
+      "description": "Cytokit toolkit for multiplexed fluorescence microscopy image cytometry",
+      "related_to": [
+        "B2AI_STANDARD:247",
+        "B2AI_STANDARD:1669",
+        "B2AI_STANDARD:1670"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "Cytokit quantifies single-cell properties in large multiplexed fluorescence microscopy datasets such as CODEX. It runs a GPU-accelerated image processing pipeline built on TensorFlow, including deconvolution and nucleus and cell segmentation, driven by YAML experiment configurations through command line tools (processor, operator, and analysis). It takes TIFF input only and writes processed 5D tiles, extracts, and montages viewable in ImageJ, single-cell data as CSV and FCS, and optional CellProfiler 3.1.8 measurements, and it ships as a Docker image that needs nvidia-docker. Cytokit was developed in the Hammer Lab at the Medical University of South Carolina, is Apache-2.0 licensed, and released version 0.1.1 in April 2019; the repository has had no commits since February 2020 and appears unmaintained, though it is not archived. The HuBMAP CODEX pipeline still uses Cytokit, building a Cytokit configuration from dataset metadata, running its processor command for tile preprocessing and segmentation and its operator command to extract antigen images, and converting the results to OME-TIFF.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/hammerlab/cytokit",
+      "publication": {
+        "ref_url": "https://doi.org/10.1186/s12859-019-3055-3",
+        "ref_title": "Cytokit: a single-cell analysis toolkit for high dimensional fluorescent microscopy imaging",
+        "ref_authors": [
+          "Czech E",
+          "Aksoy BA",
+          "Aksoy P",
+          "Hammerbacher J"
+        ],
+        "ref_publication_year": 2019,
+        "ref_journal": "BMC Bioinformatics"
+      },
+      "formal_specification": "https://github.com/hammerlab/cytokit",
+      "responsible_organization": [
+        "B2AI_ORG:356"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1688",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Seurat",
+      "description": "Seurat R toolkit for single-cell genomics",
+      "related_to": [
+        "B2AI_STANDARD:1671",
+        "B2AI_STANDARD:1682"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "scrnaseqanalysis",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "Seurat is an R toolkit for quality control, analysis, and exploration of single-cell RNA-seq data and for integrating diverse single-cell data types, developed and maintained by the Satija Lab at the New York Genome Center. Data live in Seurat objects defined by the SeuratObject package, and Seurat reads 10x HDF5 and MEX data and loads Visium, Xenium, Akoya CODEX, NanoString, and Slide-seq data. Its methods include normalization with SCTransform, PCA and UMAP, graph-based clustering, marker detection, data integration, reference mapping, weighted nearest neighbor multimodal analysis, and sketch-based and on-disk (BPCells) analysis of large datasets. Version 6.0.1 was published on CRAN in November 2026 under the MIT license, and Seurat 6 adds sample-level analysis, perturbation analysis, and Pan-Human Azimuth annotation, and the project asks users to cite a separate paper for each major version. Azimuth is built on Seurat, and HuBMAP's original Azimuth annotation step (azimuth-annotate) ran it in R with Seurat; the current HuBMAP ingest workflows call a newer Pan-Human Azimuth step written in Python with panhumanpy and Scanpy instead.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://satijalab.org/seurat",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.cell.2026.10.018",
+        "ref_title": "Reconstructing developmental and disease progression with sample-level embeddings",
+        "ref_authors": [
+          "Jiang L",
+          "Tan ZC",
+          "Grabski IN",
+          "Hao Y",
+          "Nakatsuka N",
+          "Sarkar S",
+          "Shenoy A",
+          "Satija R"
+        ],
+        "ref_publication_year": 2026,
+        "ref_journal": "Cell"
+      },
+      "formal_specification": "https://github.com/satijalab/seurat",
+      "responsible_organization": [
+        "B2AI_ORG:149"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1689",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Xenium Output Bundle",
+      "description": "Xenium Onboard Analysis output bundle for 10x Genomics Xenium in situ data",
+      "related_to": [
+        "B2AI_STANDARD:247",
+        "B2AI_STANDARD:359",
+        "B2AI_STANDARD:394",
+        "B2AI_STANDARD:1653",
+        "B2AI_STANDARD:1658",
+        "B2AI_STANDARD:1690"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:19",
+        "B2AI_TOPIC:34"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "The Xenium output bundle is the set of files that Xenium Onboard Analysis writes for each region of a 10x Genomics Xenium In Situ run. The experiment.xenium file is a JSON manifest with experiment metadata and relative paths to the other files, which Xenium Explorer opens. transcripts.parquet holds one row per decoded transcript with its cell, gene, x, y, and z position in micrometers, and quality value, cells.parquet holds one row per cell with centroid, counts, and areas, and cell_boundaries.parquet and nucleus_boundaries.parquet hold polygon vertices. The cell-feature matrix comes as HDF5, MEX, and zipped Zarr and counts only transcripts that pass Q20 and are assigned to cells, cells.zarr.zip holds the segmentation masks, and morphology images are pyramidal tiled OME-TIFF files. Xenium Ranger reanalyzes these bundles off the instrument by relabeling transcripts, resegmenting cells, or importing other segmentations. 10x documents the bundle on its support site, and spatialdata-io reads it. HuBMAP's Xenium directory schema requires a lab_processed xenium_bundle directory with experiment.xenium, the Parquet tables, cell_feature_matrix.h5, and cells.zarr.zip, and the HuBMAP Xenium pipeline converts the bundle with spatialdata-io before Scanpy and Squidpy analysis.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://www.10xgenomics.com/support/software/xenium-onboard-analysis/latest/analysis/xoa-output-understanding-outputs",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:321"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1690",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "Space Ranger Outputs",
+      "description": "Space Ranger output files for 10x Genomics Visium and Visium HD spatial gene expression",
+      "related_to": [
+        "B2AI_STANDARD:359",
+        "B2AI_STANDARD:1588",
+        "B2AI_STANDARD:1653",
+        "B2AI_STANDARD:1658",
+        "B2AI_STANDARD:1689"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:34"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "Space Ranger is the 10x Genomics pipeline that processes Visium and Visium HD spatial gene expression data, and this entry describes the files it writes to its outs directory. Feature-barcode matrices come as HDF5 (filtered_feature_bc_matrix.h5 for tissue-associated barcodes and raw_feature_bc_matrix.h5 for all barcodes) and as MEX folders. The spatial folder holds tissue_positions (CSV, or Parquet for Visium HD) mapping each barcode to array and full-resolution pixel coordinates, scalefactors_json.json, and downscaled tissue images. Visium HD output adds binned outputs at 2, 8, and 16 micrometers, a feature_slice.h5 file, barcode_mappings.parquet, and segmented cell outputs with GeoJSON boundaries. Space Ranger takes slide layout files (.gpr for Visium and .vlf for Visium HD) and Loupe Browser alignment JSON files as inputs. Version 4.1.0 was released in April 2026, and source for version 4.0.1 is on GitHub under a 10x license that limits use to data from 10x products and forbids redistribution. The HuBMAP Visium HD directory schema requires Space Ranger output in a lab_processed spaceranger directory along with the layout file and Loupe alignment JSON, the Visium with probes schema accepts that directory as optional, and the HuBMAP Visium pipeline quantifies the FASTQ files itself with Salmon.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://www.10xgenomics.com/support/software/space-ranger/latest/analysis/outputs/output-overview",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/10XGenomics/spaceranger",
+      "responsible_organization": [
+        "B2AI_ORG:321"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1691",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "CosMx Flat Files",
+      "description": "CosMx Spatial Molecular Imager flat file export from AtoMx",
+      "related_to": [
+        "B2AI_STANDARD:1653",
+        "B2AI_STANDARD:1658",
+        "B2AI_STANDARD:1692"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:34"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "CosMx flat files are the CSV tables that the AtoMx Spatial Informatics Platform exports for CosMx Spatial Molecular Imager runs, named with the slide or run followed by a suffix. exprMat_file.csv holds counts per cell and target with negative probe and system control columns (for protein assays the values are mean fluorescence intensities), metadata_file.csv holds per-cell area, shape, positions, and morphology stain intensities, fov_positions_file.csv holds field of view positions, and tx_file.csv holds one row per transcript with cell, local and global positions, z, target, and cell compartment. Newer exports add a polygons file of convex-hull cell outlines, while per-pixel cell label TIFFs sit in the raw data. The vendor biostatistics team documents the AtoMx v1.3.2 flat files against the legacy layout, and spatialdata-io reads them. CosMx, AtoMx, and GeoMx came from NanoString Technologies, whose business Bruker bought in an asset deal that closed in May 2024; the product lines now sit under Bruker Spatial Biology. HuBMAP CosMx transcriptomics and proteomics directory schemas require the expression matrix, metadata, and FOV positions files (plus the transcript file for RNA), and the HuBMAP Xenium pipeline also converts CosMx data with spatialdata-io.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/flat-file-exports/flat-files-compare.html",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:305"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1692",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "GeoMx DCC and PKC Files",
+      "description": "GeoMx Digital Spatial Profiler DCC count files and PKC probe configuration files",
+      "related_to": [
+        "B2AI_STANDARD:1653",
+        "B2AI_STANDARD:1691"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:15",
+        "B2AI_TOPIC:34"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "GeoMx Digital Spatial Profiler sequencing readout produces two file types. A DCC (Digital Count Conversion) file is a text file of probe counts for one area of illumination, written by the GeoMx NGS Pipeline from FASTQ files after adapter trimming, read stitching, alignment to readout tag barcodes, and UMI deduplication. It has tagged sections for the header (file and pipeline versions), scan attributes (sample ID, plate, and well), processing attributes (read counts at each step), and a code summary of RTS_ID and count pairs. A PKC file is a JSON configuration file that maps assay targets to probe barcodes, with each target's display name, code class, and probes (probe ID, RTS_ID, and gene ID); the vendor says these files are required to associate GeoMx RNA and protein targets with their barcodes. The Bioconductor package GeomxTools reads DCC and PKC files together. GeoMx came from NanoString Technologies, whose business Bruker bought in an asset deal that closed in May 2024; the product lines now sit under Bruker Spatial Biology. The HuBMAP GeoMx NGS directory schema requires PKC files and a lab_processed dcc directory of DCC files, and the HuBMAP GeoMx pipeline parses both to build a sample by gene matrix.",
+      "is_open": false,
+      "requires_registration": false,
+      "url": "https://brukerspatialbiology.com/products/geomx-digital-spatial-profiler/geomx-dsp-configuration-files/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:305"
       ]
     }
   ],
