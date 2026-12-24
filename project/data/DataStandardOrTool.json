@@ -78525,12 +78525,117 @@
         "B2AI_STANDARD:1665",
         "B2AI_STANDARD:1694",
         "B2AI_STANDARD:1699",
-        "B2AI_STANDARD:1700"
+        "B2AI_STANDARD:1700",
+        "B2AI_STANDARD:1701",
+        "B2AI_STANDARD:1703"
       ],
       "contributor_name": "Harry Caufield",
       "contributor_github_name": "caufieldjh",
       "contributor_orcid": "ORCID:0000-0001-5705-7831",
       "contribution_date": "2026-12-23",
+      "has_application": [
+        {
+          "id": "B2AI_APP:662",
+          "category": "B2AI:Application",
+          "name": "PrediXcan gene-level association from predicted expression",
+          "description": "PrediXcan imputes the genetically regulated part of gene expression from genotypes with elastic net models fit on reference transcriptomes, then tests the imputed expression for association with traits to give gene-level GWAS results. The paper describes building its PredictDB models from DGN, GEUVADIS, and GTEx, but the experiments it reports train on 922 DGN whole blood samples and use GEUVADIS and the nine largest GTEx pilot tissues as held-out test sets, where prediction beat the null expectation in each of the nine tissues.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/ng.3367",
+              "ref_title": "A gene-based association method for mapping traits using reference transcriptome data",
+              "ref_authors": [
+                "Gamazon ER",
+                "Wheeler HE",
+                "Shah KP",
+                "Mozaffari SV",
+                "Aquino-Michaels K",
+                "Carroll RJ",
+                "Eyler AE",
+                "Denny JC",
+                "GTEx Consortium",
+                "Nicolae DL",
+                "Cox NJ",
+                "Im HK"
+              ],
+              "ref_publication_year": 2015,
+              "ref_journal": "Nature Genetics"
+            }
+          ]
+        },
+        {
+          "id": "B2AI_APP:663",
+          "category": "B2AI:Application",
+          "name": "ExPecto sequence-based expression and variant effect prediction",
+          "description": "ExPecto predicts tissue-specific gene expression and the expression effects of variants from DNA sequence alone, using a deep convolutional network trained on 2,002 ENCODE and Roadmap epigenomic profiles followed by per-tissue regularized linear models over a 40 kb window. GTEx was training data for the expression models, whose 218 tissue profiles came from GTEx, Roadmap, and ENCODE (the model list in the ExPecto repository has 53 GTEx tissue models), and evaluation data, since among GTEx v6 eQTL variants ExPecto predicted the direction of expression change for 92% of the 500 with the strongest predicted effects.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/s41588-018-0160-6",
+              "ref_title": "Deep learning sequence-based ab initio prediction of variant effects on expression and disease risk",
+              "ref_authors": [
+                "Zhou J",
+                "Theesfeld CL",
+                "Yao K",
+                "Chen KM",
+                "Wong AK",
+                "Troyanskaya OG"
+              ],
+              "ref_publication_year": 2018,
+              "ref_journal": "Nature Genetics"
+            }
+          ]
+        },
+        {
+          "id": "B2AI_APP:664",
+          "category": "B2AI:Application",
+          "name": "Enformer long-range sequence-to-expression model",
+          "description": "Enformer is a transformer-based model that reads 196,608 bp of DNA sequence and predicts 5,313 human and 1,643 mouse genomic tracks, trained on the Basenji2 set of CAGE, DNase-seq, ATAC-seq, and ChIP-seq tracks, which includes no RNA-seq. GTEx served for evaluation. In SLDP regression against GTEx v7a eQTL summary statistics from 48 tissues, the best-matching tissue Z-score rose over Basenji2 for 59.4% of CAGE datasets, and random forest classifiers built on Enformer features separated SuSiE fine-mapped GTEx v8 eQTLs from matched negatives better than Basenji2 features in 47 of 48 tissues (mean auROC 0.747 against 0.729).",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/s41592-021-01252-x",
+              "ref_title": "Effective gene expression prediction from sequence by integrating long-range interactions",
+              "ref_authors": [
+                "Avsec Ž",
+                "Agarwal V",
+                "Visentin D",
+                "Ledsam JR",
+                "Grabska-Barwinska A",
+                "Taylor KR",
+                "Assael Y",
+                "Jumper J",
+                "Kohli P",
+                "Kelley DR"
+              ],
+              "ref_publication_year": 2021,
+              "ref_journal": "Nature Methods"
+            }
+          ]
+        },
+        {
+          "id": "B2AI_APP:665",
+          "category": "B2AI:Application",
+          "name": "Borzoi RNA-seq coverage prediction from sequence",
+          "description": "Borzoi predicts RNA-seq coverage at 32 bp resolution from 524 kb of DNA sequence, modeling transcription, splicing, and polyadenylation in one model. Its training data added 89 GTEx v8 whole-tissue RNA-seq tracks, processed by recount3 and chosen as two to three samples per recount3 meta-tissue, to ENCODE RNA-seq and the Enformer training tracks. GTEx was also evaluation data. Borzoi separated SuSiE fine-mapped GTEx v8 eQTLs (PIP of at least 0.9) from distance-matched negatives in 49 tissues with a mean AUROC of 0.794 against 0.747 for Enformer, and was tested on fine-mapped splicing and polyadenylation QTLs taken from the eQTL Catalogue.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/s41588-024-02053-6",
+              "ref_title": "Predicting RNA-seq coverage from DNA sequence as a unifying model of gene regulation",
+              "ref_authors": [
+                "Linder J",
+                "Srivastava D",
+                "Yuan H",
+                "Agarwal V",
+                "Kelley DR"
+              ],
+              "ref_publication_year": 2025,
+              "ref_journal": "Nature Genetics"
+            }
+          ]
+        }
+      ],
       "collection": [
         "dataregistry",
         "datavisualization",
@@ -78546,6 +78651,9 @@
         "B2AI_TOPIC:62",
         "B2AI_TOPIC:67",
         "B2AI_TOPIC:71"
+      ],
+      "has_training_resource": [
+        "B2AI_STANDARD:1704"
       ],
       "purpose_detail": "The GTEx Portal is the public home of the Genotype-Tissue Expression project, a postmortem resource that links human genetic variation to gene expression across tissues. It is run by the GTEx Laboratory, Data Analysis and Coordinating Center (LDACC) at the Broad Institute. GTEx was a Common Fund program from 2010 to 2019, and releases have continued since, although the Common Fund page still calls V8 the final data set. Adult GTEx V11, out on 2026-01-16, has no new samples or donors compared with V10 but is re-annotated to GENCODE release 47; the portal API lists 946 subjects, 54 tissue sites, and 19,788 RNA-seq samples for it, with eQTLs from 943 subjects in 50 tissues and variants named with dbSNP build 155. As of the January 2026 announcement the portal visualizations still showed V10 while V11 was integrated. Open-access files sit in public Google Cloud buckets (adult-gtex, egtex, developmental-gtex, and nhp-dgtex). On 2026-12-23 the adult bucket listed 765 files, 355 of them GCT matrices, alongside Parquet expression tables, cis-eQTL, sQTL, and apaQTL results with SuSiE fine-mapping, collapsed GENCODE gene models in GTF, a variant lookup table, snRNA-seq h5ad files for eight tissues, long-read RNA-seq quantifications, and the de-identified sample attribute (SampleAttributesDS) and subject phenotype (SubjectPhenotypesDS) tables with their Excel data dictionaries. The same portal serves Enhanced GTEx (methylation, proteomics, and telomere data), Developmental GTEx (dGTEx V1, 379 samples from 40 subjects, released 2026-05-05), and non-human primate dGTEx (V1, macaque and marmoset), which are separate projects; dGTEx is funded by NHGRI and NICHD rather than the Common Fund. Individual-level adult data (genotypes, sequence files, and full phenotypes) are controlled-access through dbGaP study phs000424 (v11.p2 as of December 2026, a version number unrelated to the V11 data release) and are analyzed on AnVIL; dGTEx protected data use phs003838, while NHP-dGTEx raw data sit in a public AnVIL workspace. Open data come with a portal license that asks users to cite the portal or the dbGaP accession and to keep redistributed copies current. The GTEx Portal API v2 is an OpenAPI-described REST service for expression, QTL, sample, histology, biobank, and reference data. GTEx built and submitted seven C2M2 packages to the CFDE between 2021-03-17 and 2025-01-15; the current package, dated 2026-10-28, was built by the CFDE Data Resource Center and is not marked as GTEx-approved. Histology slide images are viewable on the portal and are also a collection in the NCI Imaging Data Commons. The GTEx Biobank publishes a nightly inventory, and researchers request tissue by emailing their list of chosen samples with a completed request form; the portal also posts the project material transfer agreement. The portal embeds the HRA Exploration User Interface, showing GTEx samples from 16 tissue sites mapped to the HuBMAP common coordinate framework, and its visualizations are open source in the gtex-viz repository, which has seen no commits since 2021. A GA4GH RNAget service launched in March 2022 has been discontinued. GTEx is among the most reused data sets in genomic machine learning. Models draw on both layers, the open expression and QTL summaries and the controlled individual-level genotypes and expression, and the second route always runs through a dbGaP data access request.",
       "is_open": true,
@@ -79002,7 +79110,8 @@
       "related_to": [
         "B2AI_STANDARD:136",
         "B2AI_STANDARD:1693",
-        "B2AI_STANDARD:1694"
+        "B2AI_STANDARD:1694",
+        "B2AI_STANDARD:1702"
       ],
       "contributor_name": "Harry Caufield",
       "contributor_github_name": "caufieldjh",
@@ -79146,6 +79255,190 @@
       "formal_specification": "https://www.gencodegenes.org/pages/data_format.html",
       "responsible_organization": [
         "B2AI_ORG:29"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1701",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "GTEx cis-QTL result files",
+      "description": "GTEx cis-QTL result file layouts (eGenes, significant pairs, all pairs, SuSiE)",
+      "related_to": [
+        "B2AI_STANDARD:36",
+        "B2AI_STANDARD:359",
+        "B2AI_STANDARD:1693",
+        "B2AI_STANDARD:1694",
+        "B2AI_STANDARD:1696",
+        "B2AI_STANDARD:1697",
+        "B2AI_STANDARD:1698",
+        "B2AI_STANDARD:1700"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:35",
+        "B2AI_TOPIC:74"
+      ],
+      "purpose_detail": "GTEx publishes its cis-QTL results as per-tissue tab-delimited and Parquet tables whose columns are defined in a README shipped with each release. For V10 and V11, whose READMEs are identical apart from the release number, the eQTL, sQTL, and apaQTL results include eGenes, sGenes, or apaGenes tables (*.eGenes.txt.gz and similar) with one row per gene giving the top variant, the beta-approximated permutation p-value with its fitted shape parameters, a Storey q-value, the per-gene nominal p-value threshold, and the allelic fold change; significant variant-gene pairs in *.signif_pairs.parquet; and SuSiE fine-mapping summaries (*.SuSiE_summary.parquet) with posterior inclusion probabilities and credible set ids. The README also defines an all-pairs table (*.allpairs.txt.gz) of every variant-gene test. Variant ids take the form chr_pos_ref_alt_b38 on GRCh38 with a dbSNP build 155 rsID column, and genes are named by GENCODE or Ensembl ids, or by RNAcentral ids for small RNAs. V8 used other file names (*.egenes.txt.gz and *.signif_variant_gene_pairs.txt.gz) and some other columns, including a dbSNP 151 rsID column and log2 aFC values with confidence bounds. In the open-access listing on 2026-12-23 the V8, V10, and V11 results come as tar archives, next to the covariates and the normalized phenotype matrices in BED format used for mapping; V8 adds European-ancestry and conditionally independent archives, and its phenotype matrices were FastQTL input, while V10 and V11 expression matrices were tensorQTL input and their splicing and polyadenylation matrices FastQTL input. The V11 eQTL archive holds *.eGenes.txt.gz and *.eQTLs.signif_pairs.parquet files for 50 tissues, although the portal's description of it still gives the V8 file names. Per-tissue all-pairs downloads in that listing cover V6, V6p, and V7 eQTLs and V8 RNA editing QTLs.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v11/single-tissue-cis-qtl/README_eQTL_v11.txt",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v11/single-tissue-cis-qtl/README_eQTL_v11.txt",
+      "responsible_organization": [
+        "B2AI_ORG:357"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1702",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "GCTx",
+      "description": "GCTx, an HDF5-based binary form of the GCT annotated matrix format",
+      "related_to": [
+        "B2AI_STANDARD:339",
+        "B2AI_STANDARD:1699"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "collection": [
+        "fileformat",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:55"
+      ],
+      "purpose_detail": "GCTx is a binary, HDF5-based container for annotated data matrices, developed by the Connectivity Map group at the Broad Institute to hold the same content as a text GCT file in compressed, hierarchically structured form. A valid file carries version and source attributes, a data matrix at /0/DATA/0/matrix, and row and column metadata groups at /0/META/ROW and /0/META/COL, each with a required id dataset of unique identifiers whose order sets the order of matrix rows and columns, plus optional named metadata fields. Because it is HDF5, readers can pull a subset of rows or columns with hyperslab selection instead of loading the whole matrix, which matters for the LINCS L1000 releases in GEO; GSE92742, for example, distributes its level 2 to level 5 matrices, the largest with about 1.3 million profiles, as .gctx files. The Broad provides libraries for MATLAB, Python, and R that read and write both GCTx and GCT, among them cmapPy (BSD-3, latest release 4.0.1 from 2019) and cmapR (Bioconductor, version 1.26.0 on 2026-12-23). The clue.io specification page was last modified in May 2019. GTEx distributes its expression matrices as text GCT, not GCTx.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://clue.io/connectopedia/gctx_format",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/bioinformatics/bty784",
+        "ref_title": "The GCTx format and cmap{Py, R, M, J} packages: resources for optimized storage and integrated traversal of annotated dense matrices",
+        "ref_authors": [
+          "Enache OM",
+          "Lahr DL",
+          "Natoli TE",
+          "Litichevskiy L",
+          "Wadden D",
+          "Flynn C",
+          "Gould J",
+          "Asiedu JK",
+          "Narayan R",
+          "Subramanian A"
+        ],
+        "ref_publication_year": 2019,
+        "ref_journal": "Bioinformatics"
+      },
+      "formal_specification": "https://clue.io/connectopedia/gctx_format",
+      "responsible_organization": [
+        "B2AI_ORG:147"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1703",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "RNAget",
+      "description": "GA4GH RNAget API for retrieving slices of expression and signal matrices",
+      "related_to": [
+        "B2AI_STANDARD:333",
+        "B2AI_STANDARD:339",
+        "B2AI_STANDARD:751",
+        "B2AI_STANDARD:819",
+        "B2AI_STANDARD:899",
+        "B2AI_STANDARD:1693"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:77"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:357"
+      ],
+      "purpose_detail": "RNAget is a Global Alliance for Genomics and Health (GA4GH) API specification for searching and retrieving processed quantification matrices, such as RNA-seq expression tables, and continuous signal over genomic ranges from assays such as ChIP-seq. Its OpenAPI definition has endpoints for projects, studies, expressions, and continuous data, each with filters that slice a matrix by feature, sample, or region before transfer so that clients download only the subset they need, and it leaves the server's storage backend to the implementer. The paper names loom, AnnData, HDF5, and Matrix Market as suitable transport formats. Since version 1.1.0 servers expose the GA4GH service-info endpoint, and controlled-access servers take OAuth 2.0 bearer tokens over HTTPS. Releases 1.0.0 (January 2020), 1.1.0 (September 2020), and 1.2.0 (August 2021) are in the Apache-2.0 schema repository, which has had no commits since April 2023, and a separate compliance suite tests server implementations. The 2023 paper lists ENCODE, GTEx, the Canadian Distributed Infrastructure for Genomics, and IHEC as early implementers, the GTEx service being a FastAPI application over loom files. On 2026-12-23 the GTEx RNAget address returned the portal's notice that its V1 API is discontinued, and the ENCODE RNAget server did not respond.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://ga4gh-rnaseq.github.io/schema/docs/index.html",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/bioinformatics/btad126",
+        "ref_title": "RNAget: an API to securely retrieve RNA quantifications",
+        "ref_authors": [
+          "Upchurch S",
+          "Palumbo E",
+          "Adams J",
+          "Bujold D",
+          "Bourque G",
+          "Nedzel J",
+          "Graham K",
+          "Kagda MS",
+          "Assis P",
+          "Hitz B",
+          "Righi E",
+          "Guigó R",
+          "Wold BJ",
+          "GA4GH RNA-Seq Task Team"
+        ],
+        "ref_publication_year": 2023,
+        "ref_journal": "Bioinformatics"
+      },
+      "formal_specification": "https://raw.githubusercontent.com/ga4gh-rnaseq/schema/master/rnaget-openapi.yaml",
+      "responsible_organization": [
+        "B2AI_ORG:34"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1704",
+      "category": "B2AI_STANDARD:TrainingProgram",
+      "name": "GTEx Portal Video Tutorials",
+      "description": "Video tutorials on the GTEx Portal",
+      "related_to": [
+        "B2AI_STANDARD:1665",
+        "B2AI_STANDARD:1693"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-23",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:52",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:346"
+      ],
+      "purpose_detail": "The GTEx Portal's video page collects six short tutorials embedded from YouTube. Five are on the Broad Institute channel and cover an introduction to the GTEx project, downloading open-access files from the portal, visualizing bulk RNA-seq gene expression, accessing single-cell gene expression data (a 2022 recording), and retrieving gene expression data through the GTEx API. The sixth, on the HuBMAP Consortium channel, shows how to use the HRA Exploration User Interface embedded in the portal, which places GTEx samples in the Human Reference Atlas. The videos need no registration.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://gtexportal.org/home/videos",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:357",
+        "B2AI_ORG:147"
       ]
     }
   ],
