@@ -64395,31 +64395,36 @@ data_standardortools_collection:
   formal_specification: https://github.com/metabolomicsworkbench/OpenAPI
   has_relevant_organization:
   - B2AI_ORG:141
+  has_training_resource:
+  - B2AI_STANDARD:1732
+  - B2AI_STANDARD:1733
   is_open: true
   name: Metabolomics Workbench
   purpose_detail: The Metabolomics Workbench is the public portal of the NIH Common Fund
     Metabolomics Program's National Metabolomics Data Repository (NMDR), housed at the
     San Diego Supercomputer Center at UC San Diego. It archives mass spectrometry and
     NMR metabolomics studies with their raw data, processed results, and study and
-    sample metadata, assigns DOIs, and offers browse, search, and online
-    analysis over the deposited studies. Alongside the repository it carries the RefMet
-    metabolite nomenclature, a metabolite structure database, a human metabolome gene
-    and protein database, protocols, and tutorials, and exposes a REST service for
-    programmatic access. Deposition requires an account and public data are open.
-    MoTrPAC deposits its untargeted and targeted metabolomics raw and results files here
-    under project PR001020, and the MoTrPAC BIC validates metabolite names against
-    RefMet through the Workbench API. Projects, studies, and analyses carry PR, ST, and
-    AN accessions, and DataCite DOIs under prefix 10.21228 are registered for projects
-    and studies (6,191 titled with a project id and 2,648 with a study id on
-    2026-12-26). On 2026-12-26 the home page counted 5,466 processed studies, 4,823 of
-    them public. Deposited analyses are served as mwTab files, and raw data are
-    requested in open formats (mzML, mzXML, or CDF) where possible. The REST API is at
-    version 1.2 (2025-07-22), with study, compound, RefMet, MetStat, gene, protein, and
-    m/z contexts, and accepts PubChem, InChIKey, LIPID MAPS, HMDB, KEGG, ChEBI, MetaCyc,
-    and UniProt identifiers among others. An OpenAPI 3.0.3 description of it was
-    published on GitHub in December 2026. The data sharing policy says public data are
-    in the public domain after embargo, while the REST study summaries checked
-    (ST000001, ST001000, ST002500, ST003800) report a CC BY-NC-ND license.
+    sample metadata, assigns DOIs, and offers browse, search, and online analysis over
+    the deposited studies. Alongside the repository it carries the RefMet metabolite
+    nomenclature, a metabolite structure database, a human metabolome gene and protein
+    database, protocols, and tutorials, and exposes a REST service for programmatic
+    access. Deposition requires an account and public data are open. MoTrPAC deposits
+    its untargeted and targeted metabolomics raw and results files here under project
+    PR001020, and the MoTrPAC BIC validates metabolite names against RefMet through the
+    Workbench API. Projects, studies, and analyses carry PR, ST, and AN accessions, and
+    DataCite DOIs under prefix 10.21228 are registered for projects and studies (6,191
+    titled with a project id and 2,648 with a study id on 2026-12-26). On 2026-12-26 the
+    home page counted 5,466 processed studies, 4,823 of them public. Deposited analyses
+    are served as mwTab files, and raw data are requested in open formats (mzML, mzXML,
+    or CDF) where possible. The REST API is at version 1.2 (2025-07-22), with study,
+    compound, RefMet, MetStat, gene, protein, and m/z contexts, and accepts PubChem,
+    InChIKey, LIPID MAPS, HMDB, KEGG, ChEBI, MetaCyc, and UniProt identifiers among
+    others. An OpenAPI 3.0.3 description of it was published on GitHub in December 2026.
+    The data sharing policy says public data are in the public domain after embargo,
+    while the REST study summaries checked (ST000001, ST001000, ST002500, ST003800)
+    report a CC BY-NC-ND license. On 2026-12-26 the Metabolite Database held 175,798
+    entries collected from public sources, which the databases page lists as LIPID MAPS,
+    ChEBI, HMDB, BMRB, PubChem, NP Atlas, EPA CompTox, and KEGG.
   related_to:
   - B2AI_STANDARD:221
   - B2AI_STANDARD:1184
@@ -64430,10 +64435,83 @@ data_standardortools_collection:
   - B2AI_STANDARD:1723
   - B2AI_STANDARD:1724
   - B2AI_STANDARD:1725
+  - B2AI_STANDARD:1726
+  - B2AI_STANDARD:1727
+  - B2AI_STANDARD:1728
+  - B2AI_STANDARD:1730
+  - B2AI_STANDARD:1731
   requires_registration: true
   responsible_organization:
   - B2AI_ORG:142
   url: https://www.metabolomicsworkbench.org/
+  has_application:
+  - id: B2AI_APP:670
+    category: B2AI:Application
+    name: Variational autoencoder imputation across Metabolomics Workbench studies
+    description: This deep learning method combines heterogeneous metabolomics datasets,
+      which measure different sets of metabolites, and imputes the missing values with
+      variational autoencoders, merging datasets either by iterative similarity or by
+      model-guided agglomeration. The authors retrieved all 490 human studies on the
+      Metabolomics Workbench as of January 2024, kept the 437 with at least 50
+      metabolites and 50 patients, and used them for training and evaluation under
+      10-fold cross-validation, with missing values simulated on held-out test splits.
+      Model-guided agglomerative merging reached a median within-dataset Spearman
+      correlation of 0.72 on unseen data, while iterative similarity-based merging
+      trained about ten times faster and reached 0.69.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1186/s12859-026-06560-7
+      ref_title: A deep learning architecture for combining and imputing heterogeneous metabolomics datasets
+      ref_authors:
+      - Celik S
+      - Can B
+      - Erdogan MA
+      - Cakmak A
+      ref_publication_year: 2026
+      ref_journal: BMC Bioinformatics
+  - id: B2AI_APP:671
+    category: B2AI:Application
+    name: Matched-sample harmonization for cross-cohort NMR metabolomics classifiers
+    description: This study tests how matched samples help harmonize NMR metabolomics
+      data across cohorts before machine learning classification. Its main models use
+      Estonian Biobank data, and pairs of independently generated Metabolomics Workbench
+      studies serve as further validation. Training on ST001948 and testing on ST003671,
+      the best balanced accuracy across the classifiers tried rose from 0.63 on raw data
+      to 0.71 after harmonization, and training on ST000075 and testing on ST001253, it
+      rose from 0.67 to 0.92.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1007/s11306-026-02543-0
+      ref_title: Impact of matched samples on domain harmonization in cross-cohort NMR metabolomics
+      ref_authors:
+      - Ottas A
+      - Goldoni L
+      - Armirotti A
+      - Decherchi S
+      ref_publication_year: 2026
+      ref_journal: Metabolomics
+  - id: B2AI_APP:672
+    category: B2AI:Application
+    name: mFLIP machine learning prediction of metabolic flux intervals
+    description: mFLIP is a fast alternative to flux variability analysis, which
+      computes reaction flux intervals on genome-scale metabolic models by linear
+      programming, using supervised models trained on flux intervals derived from that
+      analysis. The training data pool 150 public studies from the Metabolomics
+      Workbench and MetaboLights, a set the paper describes both as over 22,000 samples
+      and as 183,000 samples. Random forest, XGBoost, CNN, GNN, VAE, and FT-Transformer
+      models were compared, random forest did best under 10-fold cross-validation (RMSE
+      50.35), and the models were validated on six independent cancer datasets, cutting
+      inference time to under a second.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1186/s12859-026-06500-5
+      ref_title: 'mFLIP: metabolic flux interval prediction'
+      ref_authors:
+      - Can B
+      - Celik S
+      - Cakmak A
+      ref_publication_year: 2026
+      ref_journal: BMC Bioinformatics
   publication:
     ref_url: https://doi.org/10.1093/nar/gkv1042
     ref_title: 'Metabolomics Workbench: An international repository for metabolomics data and metadata, metabolite standards, protocols, tutorials and training, and analysis tools'
@@ -64491,6 +64569,8 @@ data_standardortools_collection:
   related_to:
   - B2AI_STANDARD:1188
   - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1726
+  - B2AI_STANDARD:1729
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:142
@@ -96640,3 +96720,461 @@ data_standardortools_collection:
     - Viant MR
     ref_publication_year: 2007
     ref_journal: Metabolomics
+
+- id: B2AI_STANDARD:1726
+  category: B2AI_STANDARD:DataStandardOrTool
+  collection:
+  - codesystem
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:3
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:64
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: LIPID MAPS lipid classification, nomenclature, structure database, and tools
+  has_relevant_organization:
+  - B2AI_ORG:142
+  - B2AI_ORG:154
+  - B2AI_ORG:28
+  is_open: true
+  name: LIPID MAPS
+  purpose_detail: LIPID MAPS is a set of databases, tools, and educational resources for
+    lipids, built around the LIPID MAPS classification and nomenclature, which its 2024
+    update paper calls the accepted community standard. The paper says LIPID MAPS moved
+    to the UK in 2017 under a Wellcome Trust grant led from Cardiff University and run
+    with UC San Diego, the Babraham Institute, and Swansea University, became an
+    ELIXIR-UK data resource in 2020, and is funded by the Medical Research Council from
+    2024 to 2029 with the University of Edinburgh added. Its core is the LIPID MAPS
+    Structure Database (LMSD), which then held more than 48,000 lipid structures. The
+    paper says LMSD identifiers are indexed by identifiers.org and no longer change when
+    a lipid is reclassified, that the whole of LMSD can be downloaded with structures in
+    molfile format, that a REST API serves LMSD and the LIPID MAPS Proteome Database
+    (LMPD), and that a SPARQL endpoint supports federated queries. RefMet is built into
+    the site for name standardization. The Metabolomics Workbench names LIPID MAPS as a
+    source of its Metabolite Database, its REST API accepts LIPID MAPS identifiers, and
+    RefMet classifies names with a combination of LIPID MAPS and ClassyFire methods. The
+    paper says all LIPID MAPS databases are licensed under a Creative Commons
+    Attribution 4.0 International License. lipidmaps.org refused automated requests on
+    2026-12-26, so the live site was not checked.
+  related_to:
+  - B2AI_STANDARD:285
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1190
+  - B2AI_STANDARD:1727
+  - B2AI_STANDARD:1729
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:367
+  url: https://www.lipidmaps.org/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gkad896
+    ref_title: 'LIPID MAPS: update to databases and tools for the lipidomics community'
+    ref_authors:
+    - Conroy MJ
+    - Andrews RM
+    - Andrews S
+    - Cockayne L
+    - Dennis EA
+    - Fahy E
+    - Gaud C
+    - Griffiths WJ
+    - Jukes G
+    - Kolchin M
+    - Mendivelso K
+    - Lopez-Clavijo AF
+    - Ready C
+    - Subramaniam S
+    - O'Donnell VB
+    ref_publication_year: 2024
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1727
+  category: B2AI_STANDARD:DataStandardOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:3
+  - B2AI_TOPIC:7
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Human Metabolome Database (HMDB) of small molecule metabolites in the human body
+  has_relevant_organization:
+  - B2AI_ORG:142
+  is_open: true
+  name: HMDB
+  purpose_detail: The Human Metabolome Database (HMDB) is a curated database of the
+    small molecule metabolites found in the human body, from the Wishart laboratory at
+    the University of Alberta. Each metabolite has a MetaboCard with its structure,
+    names and identifiers, description, ClassyFire chemical taxonomy, biological roles,
+    concentrations, tissue and biofluid locations, disease and genetic associations,
+    pathways, and reference MS/MS, GC-MS, and NMR spectra. The HMDB 5.0 paper (2022)
+    reports 217,920 annotated metabolite entries, up from 114,100 in version 4.0, plus
+    1,581,537 unannotated derivatized entries for GC-MS and more than 9 million
+    predicted spectra and other predicted values. MS spectra download as m/z and
+    intensity lists or as mzML, and NMR spectra as peak lists with nmrML and JCAMP-DX
+    files. The same paper says the data are released under a Creative Commons
+    Attribution-NonCommercial 4.0 International License and are freely available from
+    the website. The Metabolomics Workbench names HMDB as a source of its Metabolite
+    Database, and its REST API accepts HMDB identifiers. The hmdb.ca site refused
+    automated requests on 2026-12-26, so nothing here was checked against the live site,
+    and no paper newer than HMDB 5.0 was found.
+  related_to:
+  - B2AI_STANDARD:182
+  - B2AI_STANDARD:221
+  - B2AI_STANDARD:241
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1726
+  - B2AI_STANDARD:1729
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:366
+  url: https://hmdb.ca/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gkab1062
+    ref_title: 'HMDB 5.0: the Human Metabolome Database for 2022'
+    ref_authors:
+    - Wishart DS
+    - Guo A
+    - Oler E
+    - Wang F
+    - Anjum A
+    - Peters H
+    - Dizon R
+    - Sayeeda Z
+    - Tian S
+    - Lee BL
+    - Berjanskii M
+    - Mah R
+    - Yamamoto M
+    - Jovel J
+    - Torres-Calzada C
+    - Hiebert-Giesbrecht M
+    - Lui VW
+    - Varshavi D
+    - Varshavi D
+    - Allen D
+    - Arndt D
+    - Khetarpal N
+    - Sivakumaran A
+    - Harford K
+    - Sanford S
+    - Yee K
+    - Cao X
+    - Budinski Z
+    - Liigand J
+    - Zhang L
+    - Zheng J
+    - Mandal R
+    - Karu N
+    - Dambrova M
+    - Schiöth HB
+    - Greiner R
+    - Gautam V
+    ref_publication_year: 2022
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1728
+  category: B2AI_STANDARD:DataStandardOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:21
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: KEGG (Kyoto Encyclopedia of Genes and Genomes) database of pathways, genes, compounds, and reactions
+  has_relevant_organization:
+  - B2AI_ORG:142
+  is_open: false
+  name: KEGG
+  purpose_detail: KEGG (Kyoto Encyclopedia of Genes and Genomes) is a database resource
+    that organizes knowledge of molecular, cellular, and organism-level functions as
+    pathway maps, BRITE hierarchies, modules, and KEGG Orthology (KO) groups, linked to
+    genes, genomes, chemical compounds, reactions, drugs, and diseases. Its newest
+    paper, published online in October 2026 for the Nucleic Acids Research 2027 database
+    issue, describes using sets of KOs and modules to characterize organisms,
+    microbiomes, viruses, and host relationships. Pathway maps are exchanged as KGML.
+    The KEGG legal page (last updated 1 October 2024) says KEGG is copyright Kanehisa
+    Laboratories and that academic users may use the website freely, while academic
+    service providers are asked to obtain a license included in the KEGG FTP academic
+    subscription. It also says KEGG is not a public database, so non-academic use needs
+    a commercial license through Pathway Solutions. The Metabolomics Workbench names
+    KEGG as a source of its Metabolite Database, its REST API accepts KEGG identifiers,
+    and the NMDR tools MetGENE and MetENP reach KEGG through its REST API.
+  related_to:
+  - B2AI_STANDARD:185
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1723
+  - B2AI_STANDARD:1724
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:52
+  url: https://www.kegg.jp/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gkag1042
+    ref_title: KEGG for characterizing genomes and pathways in the biosphere
+    ref_authors:
+    - Kanehisa M
+    - Furumichi M
+    - Sato Y
+    - Matsuura Y
+    - Ishiguro-Watanabe M
+    ref_publication_year: 2026
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1729
+  category: B2AI_STANDARD:SoftwareOrTool
+  concerns_data_topic:
+  - B2AI_TOPIC:3
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: ClassyFire automated chemical classification with the ChemOnt taxonomy
+  has_relevant_organization:
+  - B2AI_ORG:142
+  is_open: true
+  name: ClassyFire
+  purpose_detail: ClassyFire is a web server and program that assigns chemical compounds
+    to classes in ChemOnt, a structure-based chemical taxonomy, using only chemical
+    structures and structural features. The 2016 paper describes a taxonomy of more than
+    4,800 categories in hierarchical levels such as superclass, class, and subclass, and
+    reports more than 77 million classified compounds, among them molecules from
+    DrugBank, LIPID MAPS, HMDB, ChEBI, and PubChem. It was developed in the Wishart
+    laboratory at the University of Alberta with co-authors at EMBL-EBI, NCBI, and UC
+    San Diego, including Eoin Fahy of the Metabolomics Workbench. On 2026-12-26 the home
+    page said ChemOnt covers 4,825 classes, that the server is freely accessible to the
+    public, and that commercial use or redistribution of its data needs the authors'
+    permission, and it credited support from The Metabolomics Innovation Centre (TMIC).
+    The server answered over http but not https. RefMet classifies names with a
+    combination of LIPID MAPS and ClassyFire methods, and HMDB MetaboCards carry
+    ClassyFire taxonomy.
+  related_to:
+  - B2AI_STANDARD:1190
+  - B2AI_STANDARD:1726
+  - B2AI_STANDARD:1727
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:366
+  url: http://classyfire.wishartlab.com/
+  publication:
+    ref_url: https://doi.org/10.1186/s13321-016-0174-y
+    ref_title: 'ClassyFire: automated chemical classification with a comprehensive, computable taxonomy'
+    ref_authors:
+    - Djoumbou Feunang Y
+    - Eisner R
+    - Knox C
+    - Chepelev L
+    - Hastings J
+    - Owen G
+    - Fahy E
+    - Steinbeck C
+    - Subramanian S
+    - Bolton E
+    - Greiner R
+    - Wishart DS
+    ref_publication_year: 2016
+    ref_journal: Journal of Cheminformatics
+
+- id: B2AI_STANDARD:1730
+  category: B2AI_STANDARD:DataStandardOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:3
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:69
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Natural Products Atlas database of microbially derived natural products
+  has_relevant_organization:
+  - B2AI_ORG:142
+  is_open: true
+  name: Natural Products Atlas
+  purpose_detail: The Natural Products Atlas (NP Atlas) is a database of microbially
+    derived natural products, with structures, producing organism taxonomy, biosynthetic
+    and chemical ontology classifications, compound class groupings, and links to other
+    natural product resources. It is built and maintained by the Linington research
+    group in the Department of Chemistry at Simon Fraser University and curated by an
+    international team of contributors. The 3.0 release paper (2025) reports 1,347 newly
+    curated papers, 36,545 compounds, and 590 corrections to existing entries, and
+    describes forms for depositing missing compounds and reporting corrections. On
+    2026-12-26 the terms page licensed downloaded data under a Creative Commons
+    Attribution-Noncommercial 4.0 International License. The Metabolomics Workbench
+    names NP Atlas as a source of its Metabolite Database.
+  related_to:
+  - B2AI_STANDARD:1189
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:189
+  url: https://www.npatlas.org/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gkae1093
+    ref_title: 'The Natural Products Atlas 3.0: extending the database of microbially derived natural products'
+    ref_authors:
+    - Poynton EF
+    - van Santen JA
+    - Pin M
+    - Contreras MM
+    - McMann E
+    - Parra J
+    - Showalter B
+    - Zaroubi L
+    - Duncan KR
+    - Linington RG
+    ref_publication_year: 2025
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1731
+  category: B2AI_STANDARD:DataStandardOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:26
+  - B2AI_TOPIC:27
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Biological Magnetic Resonance Data Bank (BMRB) archive of biomolecular and metabolite NMR data
+  has_relevant_organization:
+  - B2AI_ORG:142
+  is_open: true
+  name: BMRB
+  purpose_detail: The Biological Magnetic Resonance Data Bank (BMRB) archives and
+    distributes NMR data on biological macromolecules and metabolites, including
+    chemical shifts, restraints, relaxation data, peak lists, and raw time-domain data.
+    The 2023 paper says it was founded at the University of Wisconsin in 1988, has been
+    a core archive of the Worldwide Protein Data Bank (wwPDB) since 2006, moved to UConn
+    Health in 2020, and has a satellite site, BMRBj, at Osaka University. Data are
+    deposited, archived, and distributed in NMR-STAR format. Macromolecular structure
+    depositions go through the wwPDB OneDep system, which accepts NMR-STAR or NEF, and
+    small molecule data have their own deposition routes. The paper reports more than 11
+    million chemical shifts, and experimental time-domain data and reference spectra for
+    more than 1,200 common small molecule metabolites, whose entries carry ALATIS atom
+    identifiers. Data are served through the website, an API, and rsync and Globus bulk
+    endpoints. On 2026-12-26 the home page credited NIGMS award R24GM150793 and
+    announced a beta MCP server for AI assistants. The Metabolomics Workbench names BMRB
+    as a source of its Metabolite Database.
+  related_to:
+  - B2AI_STANDARD:240
+  - B2AI_STANDARD:1189
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:9
+  - B2AI_ORG:368
+  url: https://bmrb.io/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gkac1050
+    ref_title: Biological Magnetic Resonance Data Bank
+    ref_authors:
+    - Hoch JC
+    - Baskaran K
+    - Burr H
+    - Chin J
+    - Eghbalnia HR
+    - Fujiwara T
+    - Gryk MR
+    - Iwata T
+    - Kojima C
+    - Kurisu G
+    - Maziuk D
+    - Miyanoiri Y
+    - Wedell JR
+    - Wilburn C
+    - Yao H
+    - Yokochi M
+    ref_publication_year: 2023
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1732
+  category: B2AI_STANDARD:TrainingProgram
+  concerns_data_topic:
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:52
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Metabolomics Workbench tutorials and documentation PDFs
+  is_open: true
+  name: Metabolomics Workbench Tutorials and Documentation
+  purpose_detail: The Metabolomics Workbench tutorials and documentation page links ten
+    PDF documents. Eight are guides, covering NMDR study submission (with a separate
+    detailed tutorial for Metabolon data), an overview of the Workbench and its
+    infrastructure, browsing and searching the repository, the RefMet nomenclature and
+    Metabolite Database, the REST service, the MetStat summary tool, and the NMDR
+    analysis tools. The other two are specifications, for the mwTab file format (version
+    1.7) and the REST API (version 1.2). Server dates checked on 2026-12-26 put the
+    guides between February 2022 and February 2024. The PDFs need no registration.
+  related_to:
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1190
+  - B2AI_STANDARD:1720
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:142
+  url: https://www.metabolomicsworkbench.org/data/tutorials.php
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1733
+  category: B2AI_STANDARD:TrainingProgram
+  concerns_data_topic:
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:52
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:74
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Metabolomics Workbench Jupyter notebook examples for data analysis and the REST API
+  is_open: true
+  name: Metabolomics Workbench Jupyter Notebook Examples
+  purpose_detail: The metabolomicsworkbench jupyter-notebooks repository on GitHub holds
+    17 Jupyter notebooks and a helper module showing how to analyze Workbench data and
+    use its REST API. The analysis notebooks cover data normalization, relative log
+    abundance, clustered heat maps, volcano plots, principal component analysis, linear
+    discriminant analysis, partial least squares discriminant analysis, and random
+    forest classification, and the REST notebooks retrieve study, compound, RefMet,
+    gene, protein, exact mass, and m/z data. The README links Binder environments and
+    instructions for running the notebooks on the Metabolomics Workbench Cloud. The
+    repository declares no license and was last pushed on 2023-10-30.
+  related_to:
+  - B2AI_STANDARD:779
+  - B2AI_STANDARD:1189
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:142
+  url: https://github.com/metabolomicsworkbench/jupyter-notebooks
+  publication:
+    ref_url: ''
