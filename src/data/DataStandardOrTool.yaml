@@ -24068,6 +24068,7 @@ data_standardortools_collection:
   formal_specification: https://github.com/ISA-tools/ISAdatasets
   has_relevant_organization:
   - B2AI_ORG:47
+  - B2AI_ORG:359
   has_training_resource:
   - B2AI_STANDARD:1014
   - B2AI_STANDARD:1015
@@ -41126,6 +41127,8 @@ data_standardortools_collection:
     interfaces for interactive data analysis while preserving compatibility with
     standard notebook execution.
   requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:360
   url: https://appyters.maayanlab.cloud/
 - id: B2AI_STANDARD:730
   category: B2AI_STANDARD:SoftwareOrTool
@@ -95363,6 +95366,8 @@ data_standardortools_collection:
   formal_specification: https://clue.io/connectopedia/data_levels
   has_relevant_organization:
   - B2AI_ORG:359
+  has_training_resource:
+  - B2AI_STANDARD:1718
   is_open: true
   name: L1000
   purpose_detail: L1000 is the Broad Institute Connectivity Map assay used for most
@@ -95392,6 +95397,101 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:147
   url: https://clue.io/connectopedia/what_is_l1000
+  has_application:
+  - id: B2AI_APP:666
+    category: B2AI:Application
+    name: DeepCE prediction of compound-induced gene expression
+    description: DeepCE predicts the differential gene expression profile that a new
+      chemical would induce, using a graph neural network over chemical substructures
+      and multi-head attention to model substructure-gene and gene-gene associations.
+      L1000 was its training and evaluation data. The authors used Level 5 signatures
+      from a Bayesian peak-deconvolution reprocessing of LINCS L1000 (the L1000-bayesian
+      dataset), kept the 7 most frequent cell lines and 6 most frequent doses, and added
+      a data augmentation step that recovers reliable Level 4 replicates from
+      experiments judged unreliable at Level 5. Predicted profiles for DrugBank
+      compounds were then compared with COVID-19 patient expression data to propose
+      repurposing candidates.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1038/s42256-020-00285-9
+      ref_title: A deep learning framework for high-throughput mechanism-driven phenotype compound screening and its application to COVID-19 drug repurposing
+      ref_authors:
+      - Pham TH
+      - Qiu Y
+      - Zeng J
+      - Xie L
+      - Zhang P
+      ref_publication_year: 2021
+      ref_journal: Nature Machine Intelligence
+  - id: B2AI_APP:667
+    category: B2AI:Application
+    name: Deep learning transformation of L1000 profiles to RNA-seq-like profiles
+    description: A two-step model from the Ma'ayan Laboratory converts L1000 profiles
+      into RNA-seq-like profiles. A modified CycleGAN first maps the 978 measured
+      landmark genes to RNA-seq-like values, trained on unpaired data (50,000 profiles
+      drawn from GEO GSE92742 and 50,000 human RNA-seq samples from ARCHS4), and a fully
+      connected network then extrapolates to 23,614 genes. Tested on 2,929 paired L1000
+      and RNA-seq samples from the LINCS and GTEx programs, the model reached a Pearson
+      correlation of 0.914. The RNA-seq-like profiles and their Level 5 signatures are
+      downloadable from SigCom LINCS, and an Appyter searches them by gene.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1186/s12859-022-04895-5
+      ref_title: Transforming L1000 profiles to RNA-seq-like profiles with deep learning
+      ref_authors:
+      - Jeon M
+      - Xie Z
+      - Evangelista JE
+      - Wojciechowicz ML
+      - Clarke DJB
+      - Ma'ayan A
+      ref_publication_year: 2022
+      ref_journal: BMC Bioinformatics
+  - id: B2AI_APP:668
+    category: B2AI:Application
+    name: Deep neural network prediction of drug-induced liver injury from L1000
+    description: An eight-layer deep neural network predicts drug-induced liver injury
+      (DILI) from LINCS L1000 transcriptomic profiles. The authors mapped Level 5
+      moderated z-score signatures from GEO GSE92742 (473,647 profiles over the 978
+      landmark genes) to the FDA DILIst classification of 1,279 drugs through the
+      PubChem Identifier Exchange Service, giving 23,791 profiles across 69 cell lines
+      for training and validation. The model reached an AUC of 0.802 in training and
+      0.798 on an independent validation set, ahead of k-nearest neighbors, support
+      vector machine, and random forest baselines.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.3389/fbioe.2020.562677
+      ref_title: Deep Learning on High-Throughput Transcriptomics to Predict Drug-Induced Liver Injury
+      ref_authors:
+      - Li T
+      - Tong W
+      - Roberts R
+      - Liu Z
+      - Thakkar S
+      ref_publication_year: 2020
+      ref_journal: Frontiers in Bioengineering and Biotechnology
+  - id: B2AI_APP:669
+    category: B2AI:Application
+    name: Deep learning drug-target interaction prediction from L1000 profiles
+    description: This framework casts drug-target interaction prediction as binary
+      classification over L1000 data. It pairs Level 4 landmark-gene z-score profiles of
+      480 FDA-approved drugs with those of 4,363 gene perturbations (the paper calls
+      them both knockdown and knockout) in the PC3 cell line, labels pairs with 918
+      known interactions from DrugBank 5 matched by PubChem id, and trains a deep neural
+      network on them. The paper reports over 98% training accuracy and checks predicted
+      interactions against CTD, DGIdb, and STITCH.
+    used_in_bridge2ai: false
+    references:
+    - ref_url: https://doi.org/10.1186/s12864-018-5031-0
+      ref_title: Deep learning-based transcriptome data classification for drug-target interaction prediction
+      ref_authors:
+      - Xie L
+      - He S
+      - Song X
+      - Bo X
+      - Zhang Z
+      ref_publication_year: 2018
+      ref_journal: BMC Genomics
   publication:
     ref_url: https://doi.org/10.1016/j.cell.2017.10.049
     ref_title: 'A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles'
@@ -95689,6 +95789,8 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: iLINCS integrative portal for analysis of LINCS and other omics signatures
   formal_specification: https://www.ilincs.org/ilincs/swagger.json
+  has_training_resource:
+  - B2AI_STANDARD:1719
   is_open: true
   name: iLINCS
   purpose_detail: iLINCS is an integrative web platform from the University of
@@ -95850,3 +95952,352 @@ data_standardortools_collection:
     - Ma'ayan A
     ref_publication_year: 2025
     ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1713
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:8
+  - B2AI_TOPIC:23
+  - B2AI_TOPIC:26
+  - B2AI_TOPIC:28
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: HMS LINCS Database of Harvard Medical School LINCS Center datasets and reagent metadata
+  formal_specification: https://github.com/hmslincs/hmslincs
+  is_open: true
+  name: HMS LINCS Database
+  purpose_detail: The HMS LINCS Database holds the public datasets of the Harvard
+    Medical School LINCS Center, one of the LINCS Data and Signature Generation Centers,
+    with metadata on the reagents and the experimental and analysis protocols behind
+    them. It was built by the ICCB-Longwood Screening Facility, the Sorger Lab, and the
+    Laboratory of Systems Pharmacology. On 2026-12-26 the database pages served a fixed
+    content snapshot dated 2020-06-24. It lists reagent files (small molecules and salts
+    as SDF, and cells, primary cells, stem cells, antibodies, proteins, and batch
+    records as Excel) and dataset files named by HMS screen number, among them
+    KINOMEscan and KiNativ kinase profiling, dose response and GR metric tables, RPPA,
+    cyclic immunofluorescence, proteomics, and mRNA-seq. The files downloaded without
+    registration. Other database paths such as /db/sm/ and /db/datasets/ returned the
+    same snapshot page and the /db/api/ path returned a server error, and the GitHub
+    code repository is archived with its last change in August 2020. HMS LINCS also
+    describes its own tabular formats (MIDAS and DataPflex), a three-digit salt code
+    used in its compound ids, and an ISA-Tab packaging of a breast cancer
+    cue-signal-response dataset.
+  related_to:
+  - B2AI_STANDARD:341
+  - B2AI_STANDARD:1705
+  - B2AI_STANDARD:1714
+  - B2AI_STANDARD:1717
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:164
+  - B2AI_ORG:359
+  url: https://lincs.hms.harvard.edu/db/
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1714
+  category: B2AI_STANDARD:DataStandard
+  concerns_data_topic:
+  - B2AI_TOPIC:2
+  - B2AI_TOPIC:8
+  - B2AI_TOPIC:74
+  - B2AI_TOPIC:81
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Growth rate inhibition (GR) metrics for cell-based drug response
+  formal_specification: https://github.com/datarail/gr_metrics
+  is_open: true
+  name: GR Metrics
+  purpose_detail: Growth rate inhibition (GR) metrics measure drug sensitivity in
+    dividing cells in a way that does not depend on how many divisions occur during the
+    assay, which skews IC50 and Emax. A GR value compares the log growth of treated
+    cells with that of untreated controls, using cell counts at the time of treatment,
+    after treatment, and in control wells. A sigmoidal fit over concentrations then
+    gives GR50, GRmax, GRinf, GEC50, the Hill coefficient, and the area over the curve
+    (GRAOC). The metrics were defined at the HMS LINCS Center (Hafner and colleagues,
+    2016). The datarail gr_metrics repository holds the reference scripts and input
+    layout, the GRmetrics Bioconductor package (version 1.40.0, GPL-3) computes them in
+    R, and the GR Calculator web application (described in a 2017 BMC Cancer paper) was
+    built by the HMS LINCS Center with the University of Cincinnati group of the LINCS
+    Data Coordination and Integration Center for computing metrics and browsing LINCS
+    dose response datasets. The HMS LINCS Database publishes GR value and GR metric
+    tables for several of its datasets.
+  related_to:
+  - B2AI_STANDARD:705
+  - B2AI_STANDARD:1713
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:164
+  - B2AI_ORG:361
+  - B2AI_ORG:359
+  url: http://www.grcalculator.org/
+  publication:
+    ref_url: https://doi.org/10.1038/nmeth.3853
+    ref_title: Growth rate inhibition metrics correct for confounders in measuring sensitivity to cancer drugs
+    ref_authors:
+    - Hafner M
+    - Niepel M
+    - Chung M
+    - Sorger PK
+    ref_publication_year: 2016
+    ref_journal: Nature Methods
+
+- id: B2AI_STANDARD:1715
+  category: B2AI_STANDARD:DataStandardOrTool
+  collection:
+  - dataregistry
+  - drugdata
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:3
+  - B2AI_TOPIC:8
+  - B2AI_TOPIC:26
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:64
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: PubChem public chemical database of the National Center for Biotechnology Information
+  has_relevant_organization:
+  - B2AI_ORG:359
+  is_open: true
+  name: PubChem
+  purpose_detail: PubChem is the NCBI public database of chemical substances, the
+    compounds derived from them, and their biological activities. The 2025 update paper
+    reports more than 1,000 data sources, 119 million compounds, 322 million substances,
+    and 295 million bioactivities, along with literature and patent knowledge panels and
+    PubChemRDF for semantic web access. The LINCS small molecule metadata standard makes
+    the PubChem CID a required field and warns against confusing it with the substance
+    id. Third-party machine learning studies on L1000 data also use PubChem ids to join
+    L1000 signatures to outside drug annotations. The website, PUG REST programmatic
+    interface, and downloads need no registration (on 2026-12-26 a PUG REST request
+    answered without a key).
+  related_to:
+  - B2AI_STANDARD:276
+  - B2AI_STANDARD:418
+  - B2AI_STANDARD:1292
+  - B2AI_STANDARD:1705
+  - B2AI_STANDARD:1716
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:120
+  url: https://pubchem.ncbi.nlm.nih.gov/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gkae1059
+    ref_title: PubChem 2025 update
+    ref_authors:
+    - Kim S
+    - Chen J
+    - Cheng T
+    - Gindulyte A
+    - He J
+    - He S
+    - Li Q
+    - Shoemaker BA
+    - Thiessen PA
+    - Yu B
+    - Zaslavsky L
+    - Zhang J
+    - Bolton EE
+    ref_publication_year: 2025
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1716
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - codesystem
+  concerns_data_topic:
+  - B2AI_TOPIC:3
+  - B2AI_TOPIC:8
+  - B2AI_TOPIC:64
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: IUPAC International Chemical Identifier (InChI) and its hashed InChIKey
+  formal_specification: https://github.com/IUPAC-InChI/InChI
+  has_relevant_organization:
+  - B2AI_ORG:359
+  is_open: true
+  name: InChI
+  purpose_detail: InChI, the IUPAC International Chemical Identifier, is an open,
+    non-proprietary text identifier computed from a chemical structure. It is built from
+    layers for atoms and bond connectivity, tautomers, isotopes, stereochemistry, and
+    charge, and its 27-character hashed form, the InChIKey, serves for database lookup
+    and web search. InChI is developed by IUPAC and the InChI Trust, a membership
+    charity that coordinates the code with IUPAC-overseen working groups. The reference
+    implementation is MIT-licensed on GitHub, where the latest stable release on
+    2026-12-26 was v1.07.5 (2026-02-17) and a beta for molecular inorganics
+    (v2027.1-molecular_inorganics_beta1) was published 2026-12-03. The LINCS small
+    molecule metadata standard records InChI and InChIKey for both the parent compound
+    and the batch, alongside PubChem CID, ChEBI, and SMILES.
+  related_to:
+  - B2AI_STANDARD:276
+  - B2AI_STANDARD:418
+  - B2AI_STANDARD:1705
+  - B2AI_STANDARD:1715
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:51
+  - B2AI_ORG:362
+  url: https://github.com/IUPAC-InChI/InChI
+  publication:
+    ref_url: https://doi.org/10.1186/s13321-015-0068-4
+    ref_title: InChI, the IUPAC International Chemical Identifier
+    ref_authors:
+    - Heller SR
+    - McNaught A
+    - Pletnev I
+    - Stein S
+    - Tchekhovskoi D
+    ref_publication_year: 2015
+    ref_journal: Journal of Cheminformatics
+
+- id: B2AI_STANDARD:1717
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:19
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OMERO client-server platform for managing and analyzing microscopy image data
+  formal_specification: https://github.com/ome/openmicroscopy
+  has_relevant_organization:
+  - B2AI_ORG:359
+  has_training_resource:
+  - B2AI_STANDARD:1088
+  is_open: true
+  name: OMERO
+  purpose_detail: OMERO is the Open Microscopy Environment client-server software for
+    storing, viewing, organizing, annotating, analyzing, and sharing microscopy images
+    in a central repository. Its website says it imports more than 150 image file
+    formats and is used through a desktop client, the web, a command line interface, or
+    third-party software, and on 2026-12-26 offered OMERO 5.6 for download. The HMS
+    LINCS Center lists OMERO among its data annotation and storage software and says the
+    Sorger Lab and the Laboratory of Systems Pharmacology contribute custom tools for
+    high-throughput annotation and presentation. OMERO is not named in the LINCS
+    metadata standards.
+  related_to:
+  - B2AI_STANDARD:247
+  - B2AI_STANDARD:248
+  - B2AI_STANDARD:1657
+  - B2AI_STANDARD:1713
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:77
+  url: https://www.openmicroscopy.org/omero/
+  publication:
+    ref_url: https://doi.org/10.1038/nmeth.1896
+    ref_title: 'OMERO: flexible, model-driven data management for experimental biology'
+    ref_authors:
+    - Allan C
+    - Burel JM
+    - Moore J
+    - Blackburn C
+    - Linkert M
+    - Loynton S
+    - MacDonald D
+    - Moore WJ
+    - Neves C
+    - Patterson A
+    - Porter M
+    - Tarkowska A
+    - Loranger B
+    - Avondo J
+    - Lagerstedt I
+    - Lianas L
+    - Leo S
+    - Hands K
+    - Hay RT
+    - Patwardhan A
+    - Best C
+    - Kleywegt GJ
+    - Zanetti G
+    - Swedlow JR
+    ref_publication_year: 2012
+    ref_journal: Nature Methods
+
+- id: B2AI_STANDARD:1718
+  category: B2AI_STANDARD:TrainingProgram
+  concerns_data_topic:
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:23
+  - B2AI_TOPIC:34
+  - B2AI_TOPIC:52
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:58
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Coursera course on big data science with the BD2K-LINCS Data Coordination and Integration Center
+  is_open: true
+  name: Big Data Science with the BD2K-LINCS Data Coordination and Integration Center
+  purpose_detail: This Coursera course from the Icahn School of Medicine at Mount Sinai,
+    taught by Avi Ma'ayan, introduces the LINCS program from the side of its Data
+    Coordination and Integration Center (DCIC). Its 14 modules, about nine hours in all,
+    cover the Connectivity Map concept and the LINCS Data and Signature Generation
+    Centers, getting started with L1000 data, metadata and ontologies, serving data
+    through RESTful APIs (with an exercise on the Harmonizome API), data processing and
+    normalization, and methods such as dimensionality reduction, clustering, gene set
+    enrichment, interactive visualization, and supervised learning, ending with
+    crowdsourced signature extraction. Enrolment needs a Coursera account, and the
+    course page lists it under the paid Coursera Plus subscription and offers a
+    certificate.
+  related_to:
+  - B2AI_STANDARD:1705
+  - B2AI_STANDARD:1706
+  - B2AI_STANDARD:1711
+  - B2AI_STANDARD:1712
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:360
+  - B2AI_ORG:359
+  url: https://www.coursera.org/learn/bd2k-lincs
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1719
+  category: B2AI_STANDARD:TrainingProgram
+  concerns_data_topic:
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:34
+  - B2AI_TOPIC:52
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-26'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: iLINCS workshop and seminar videos
+  is_open: true
+  name: iLINCS Workshop and Seminar Videos
+  purpose_detail: The iLINCS help site's workshops and seminars page, last updated 25
+    April 2024, links recorded training on the iLINCS portal. It points to the iLINCS
+    workshop at the LINCS Symposium of November 2020, a seminar on adverse outcome
+    pathways with iLINCS, and the iLINCS Video Portal channel on YouTube. The videos
+    need no registration.
+  related_to:
+  - B2AI_STANDARD:1710
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:361
+  - B2AI_ORG:359
+  url: https://www.ilincs.org/help/tutorialVideos/workshops-and-seminars
+  publication:
+    ref_url: ''
