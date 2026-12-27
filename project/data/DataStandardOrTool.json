@@ -3377,7 +3377,8 @@
         "B2AI_ORG:117",
         "B2AI_ORG:346",
         "B2AI_ORG:357",
-        "B2AI_ORG:359"
+        "B2AI_ORG:359",
+        "B2AI_ORG:142"
       ],
       "has_training_resource": [
         "B2AI_STANDARD:930",
@@ -10912,7 +10913,8 @@
       ],
       "has_relevant_organization": [
         "B2AI_ORG:141",
-        "B2AI_ORG:346"
+        "B2AI_ORG:346",
+        "B2AI_ORG:142"
       ],
       "has_training_resource": [
         "B2AI_STANDARD:1083"
@@ -10974,6 +10976,9 @@
       ],
       "concerns_data_topic": [
         "B2AI_TOPIC:28"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:142"
       ],
       "purpose_detail": "mzXML was a pioneering open, generic XML (extensible markup language) representation specifically developed for mass spectrometry (MS) data exchange and storage in proteomics research. As one of the first standardized formats for MS data, mzXML provided a vendor-neutral way to represent complex mass spectrometry information including mass-to-charge ratios, intensity values, scan parameters, and instrument metadata in a structured, machine-readable format. The format supported both profile and centroid data representation modes and could accommodate various types of MS experiments including MS/MS fragmentation spectra. Despite its historical significance in establishing data standardization practices in proteomics, mzXML is now deprecated and has been superseded by the more comprehensive mzML format, which offers enhanced features, better compression, controlled vocabularies, and broader community support. While legacy systems may still encounter mzXML files, current best practices recommend migration to mzML for new data processing workflows and long-term data preservation in mass spectrometry applications.",
       "is_open": true,
@@ -15126,7 +15131,8 @@
       ],
       "has_relevant_organization": [
         "B2AI_ORG:116",
-        "B2AI_ORG:359"
+        "B2AI_ORG:359",
+        "B2AI_ORG:142"
       ],
       "has_training_resource": [
         "B2AI_STANDARD:1071"
@@ -15586,6 +15592,9 @@
       "concerns_data_topic": [
         "B2AI_TOPIC:27",
         "B2AI_TOPIC:3"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:142"
       ],
       "purpose_detail": "SDF (Structure-Data File) is a widely adopted chemical file format developed by Molecular Design Limited (MDL, now part of BIOVIA/Dassault Systèmes) for storing and exchanging molecular structure information along with associated chemical, biological, and pharmaceutical data in a single text-based file. The format extends the MDL Molfile specification by wrapping individual molecular structures with delimited data fields, enabling storage of multiple compounds with their properties, experimental measurements, and metadata in a concatenated format suitable for chemical databases and compound libraries. Each SDF record begins with a Molfile block containing the connection table representation of a molecule including atom coordinates (2D or 3D), bond connectivity, atom types, bond orders, stereochemistry (wedge/dash bonds, chiral centers), and charge states, followed by a data block with tagged fields containing arbitrary properties such as chemical names, CAS registry numbers, molecular weights, melting points, solubility measurements, biological activity values (IC50, EC50, Ki), ADMET properties, patent identifiers, or custom annotations. The format uses delimiter lines ($$$$) to separate individual compound records, allowing files to contain from single molecules to millions of structures in vendor catalogs, virtual screening libraries, or high-throughput screening datasets. SDF supports representation of organic and inorganic molecules, polymers, organometallics, and molecular complexes with features including isotopic labels, radical species, multi-component systems (salts, mixtures), and query structures with variable attachment points or R-groups for combinatorial libraries. The text-based format ensures human readability and cross-platform compatibility, though binary variants exist for improved storage efficiency. SDF files are extensively used in cheminformatics workflows for compound registration systems storing chemical inventory with associated metadata, structure-activity relationship (SAR) databases linking molecular structures to biological screening results, virtual screening campaigns where docking scores and predicted properties are stored alongside structures, chemical vendor catalogs (ChemBridge, Enamine, ZINC database) distributing purchasable compounds, patent chemistry databases documenting novel chemical matter, and chemical property prediction where computed descriptors (logP, TPSA, hydrogen bond donors/acceptors) are appended to structures. Machine learning applications in drug discovery rely heavily on SDF format for training datasets where molecular structures are converted to fingerprints, graph representations, or SMILES strings while associated SDF data fields provide activity labels, potency values, or ADMET endpoints for supervised learning models predicting bioactivity, toxicity, or pharmacokinetic properties. SDF readers and writers are implemented in all major cheminformatics toolkits including RDKit (Python), Open Babel, ChemAxon, CDK (Chemistry Development Kit), OEChem (OpenEye), and commercial platforms (Pipeline Pilot, KNIME, Schrodinger Suite), ensuring interoperability across drug discovery informatics pipelines. Limitations include lack of formal standardization for data field naming conventions leading to inconsistent property tags across different data sources, limited support for complex molecular features like polymers or biologics compared to newer formats, and verbosity for large datasets where binary or compressed formats may be preferred. Despite these limitations, SDF remains a standard for molecular structure exchange in pharmaceutical research, academic chemistry, and commercial chemical databases due to its simplicity, extensibility, widespread tool support, and ability to bundle molecular structures with rich experimental and computed data in a single portable file format.",
       "is_open": true,
@@ -18220,7 +18229,8 @@
         "B2AI_TOPIC:55"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:8"
+        "B2AI_ORG:8",
+        "B2AI_ORG:142"
       ],
       "purpose_detail": "Network Common Data Form (netCDF) is a self-describing, portable binary file format for storing multidimensional scientific data including arrays, variables, dimensions, and attributes, enabling efficient data storage, sharing, and analysis across platforms and scientific domains. Originally developed for climate and weather data, netCDF supports structured representation of gridded data (latitude, longitude, time, depth), irregular/scattered data, and hierarchical data structures. netCDF includes self-describing metadata describing data dimensions, variable names and types, units, fill values, and coordinate systems enabling automated interpretation without external documentation. The format provides efficient compression and chunked storage enabling fast access to subsets of large multidimensional arrays. Applications in biomedical data science and AI/ML include time series physiological data where netCDF efficiently stores longitudinal recordings from patient monitoring systems; medical imaging where netCDF represents 3D/4D volumetric and temporal image sequences; chromatography and spectrometry where netCDF standardizes analytical measurement data and detector outputs; genomics where netCDF stores sequence alignment data and genomic coordinate information; environmental health monitoring where netCDF integrates spatial/temporal environmental exposure data; bioinformatics pipelines where netCDF serves as exchange format between analysis tools; data harmonization in multi-site studies where netCDF standardization enables integration of datasets from diverse instruments and protocols; and machine learning where self-describing netCDF metadata improves automated data loading and feature engineering. netCDF libraries available in R (ncdf4), Python (netCDF4, h5netcdf), MATLAB, and other scientific languages enable programmatic data access and processing. netCDF adoption in climate, weather, oceanography, and remote sensing communities demonstrates its effectiveness for scientific data archiving and sharing. Real-world biomedical applications benefit from netCDF's efficiency in storing and accessing large multidimensional datasets characteristic of modern biomedical measurement technologies.",
       "is_open": true,
@@ -18512,7 +18522,8 @@
         "B2AI_TOPIC:60"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:346"
+        "B2AI_ORG:346",
+        "B2AI_ORG:142"
       ],
       "has_training_resource": [
         "B2AI_STANDARD:1017"
@@ -21412,7 +21423,8 @@
       "has_relevant_organization": [
         "B2AI_ORG:29",
         "B2AI_ORG:116",
-        "B2AI_ORG:359"
+        "B2AI_ORG:359",
+        "B2AI_ORG:142"
       ],
       "has_training_resource": [
         "B2AI_STANDARD:1052"
@@ -29970,7 +29982,8 @@
         "B2AI_TOPIC:60"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:141"
+        "B2AI_ORG:141",
+        "B2AI_ORG:142"
       ],
       "purpose_detail": "Bioconductor is an open-source ecosystem providing software packages, workflows, and educational resources for analyzing genomic and biomedical data using the R programming language. Built around standardized data structures (ExpressionSet, SummarizedExperiment, GRanges) and common workflows, Bioconductor enables reproducible analysis of microarray, RNA-seq, whole-genome sequencing, mass spectrometry proteomics, flow cytometry, and imaging data. The project maintains over 2,000 peer-reviewed packages addressing sequence processing, statistical analysis, network inference, and visualization across all major genomic assay types. Bioconductor packages integrate seamlessly with computational biology standards including BAM/SAM (sequence alignment), VCF (variant calls), GFF/GTF (gene annotations), and CDF (microarray data). In machine learning contexts, Bioconductor provides integrated packages for feature selection, normalization, batch effect correction, and preparation of data suitable for training predictive models. Packages like caret, mlbench, and SuperLearner facilitate model evaluation and ensemble methods. The standardized data structures enable reproducible pipelines where biological domain expertise drives feature engineering and quality control steps prior to machine learning model development. Bioconductor's approach emphasizes statistical rigor, incorporating appropriate error models for sequencing depth, technical variability, and biological replication. Integration with Python through interfaces and format standards enables interoperability with scikit-learn, TensorFlow, and PyTorch-based analyses. The project conducts regular workflows and workshops establishing best practices for current and emerging assay types, supporting researchers in developing rigorous, interpretable machine learning models grounded in biological methodology standards.",
       "is_open": true,
@@ -50723,7 +50736,12 @@
         "B2AI_STANDARD:221",
         "B2AI_STANDARD:1184",
         "B2AI_STANDARD:1188",
-        "B2AI_STANDARD:1190"
+        "B2AI_STANDARD:1190",
+        "B2AI_STANDARD:1720",
+        "B2AI_STANDARD:1722",
+        "B2AI_STANDARD:1723",
+        "B2AI_STANDARD:1724",
+        "B2AI_STANDARD:1725"
       ],
       "contributor_name": "Harry Caufield",
       "contributor_github_name": "caufieldjh",
@@ -50743,7 +50761,7 @@
       "has_relevant_organization": [
         "B2AI_ORG:141"
       ],
-      "purpose_detail": "The Metabolomics Workbench is the public portal of the NIH Common Fund Metabolomics Program's National Metabolomics Data Repository (NMDR), housed at the San Diego Supercomputer Center at UC San Diego. It archives mass spectrometry and NMR metabolomics studies with their raw data, processed results, and study and sample metadata, assigns each study a DOI, and offers browse, search, and online analysis over the deposited studies. Alongside the repository it carries the RefMet metabolite nomenclature, a metabolite structure database, a human metabolome gene and protein database, protocols, and tutorials, and exposes a REST service for programmatic access. Deposition requires an account and public data are open. MoTrPAC deposits its untargeted and targeted metabolomics raw and results files here under project PR001020, and the MoTrPAC BIC validates metabolite names against RefMet through the Workbench API.",
+      "purpose_detail": "The Metabolomics Workbench is the public portal of the NIH Common Fund Metabolomics Program's National Metabolomics Data Repository (NMDR), housed at the San Diego Supercomputer Center at UC San Diego. It archives mass spectrometry and NMR metabolomics studies with their raw data, processed results, and study and sample metadata, assigns DOIs, and offers browse, search, and online analysis over the deposited studies. Alongside the repository it carries the RefMet metabolite nomenclature, a metabolite structure database, a human metabolome gene and protein database, protocols, and tutorials, and exposes a REST service for programmatic access. Deposition requires an account and public data are open. MoTrPAC deposits its untargeted and targeted metabolomics raw and results files here under project PR001020, and the MoTrPAC BIC validates metabolite names against RefMet through the Workbench API. Projects, studies, and analyses carry PR, ST, and AN accessions, and DataCite DOIs under prefix 10.21228 are registered for projects and studies (6,191 titled with a project id and 2,648 with a study id on 2026-12-26). On 2026-12-26 the home page counted 5,466 processed studies, 4,823 of them public. Deposited analyses are served as mwTab files, and raw data are requested in open formats (mzML, mzXML, or CDF) where possible. The REST API is at version 1.2 (2025-07-22), with study, compound, RefMet, MetStat, gene, protein, and m/z contexts, and accepts PubChem, InChIKey, LIPID MAPS, HMDB, KEGG, ChEBI, MetaCyc, and UniProt identifiers among others. An OpenAPI 3.0.3 description of it was published on GitHub in December 2026. The data sharing policy says public data are in the public domain after embargo, while the REST study summaries checked (ST000001, ST001000, ST002500, ST003800) report a CC BY-NC-ND license.",
       "is_open": true,
       "requires_registration": true,
       "url": "https://www.metabolomicsworkbench.org/",
@@ -50767,7 +50785,7 @@
         "ref_publication_year": 2016,
         "ref_journal": "Nucleic Acids Research"
       },
-      "formal_specification": "https://github.com/MetabolomicsWorkbench",
+      "formal_specification": "https://github.com/metabolomicsworkbench/OpenAPI",
       "responsible_organization": [
         "B2AI_ORG:142"
       ]
@@ -72394,7 +72412,8 @@
         "B2AI_ORG:29",
         "B2AI_ORG:310",
         "B2AI_ORG:320",
-        "B2AI_ORG:359"
+        "B2AI_ORG:359",
+        "B2AI_ORG:142"
       ],
       "purpose_detail": "UniProt (Universal Protein Resource) is the central knowledge resource for protein sequences and functional annotation, maintained by the UniProt Consortium of EMBL-EBI, the SIB Swiss Institute of Bioinformatics, and the Protein Information Resource (PIR). Its main component, UniProtKB, combines manually reviewed Swiss-Prot entries with automatically annotated TrEMBL entries, each identified by a stable accession (for example Q13315). UniProt also provides UniRef sequence clusters, the UniParc sequence archive, and reference proteomes for thousands of organisms. Data are released several times a year under a Creative Commons Attribution 4.0 license and are available through the website, REST APIs, a SPARQL endpoint, and FTP downloads, with no registration required. CM4AI identifies prey proteins in its AP-MS data by UniProt accession and searched mass spectra against the UniProt human proteome.",
       "is_open": true,
@@ -77746,7 +77765,8 @@
       ],
       "has_relevant_organization": [
         "B2AI_ORG:346",
-        "B2AI_ORG:70"
+        "B2AI_ORG:70",
+        "B2AI_ORG:142"
       ],
       "purpose_detail": "SmartAPI aims to make web APIs findable, accessible, interoperable, and reusable. It defines an OpenAPI-based metadata specification, with extensions and JSON-LD semantic annotation of API inputs and outputs, and runs a public registry where publishers register API descriptions that are indexed, searched, and visualized, with metadata extensions for projects such as BioThings Explorer. The registry held 280 APIs on December 22, 2026, and a search of it for HuBMAP returned seven HuBMAP APIs (Entity, Search, Spatial, User Templates, User Workspaces, UKV, and the HuBMAP/SenNet Ontology API) as well as the SenNet Search API and the CCF RUI/EUI API. The project began in 2015 with a BD2K supplementary grant to Michel Dumontier and Chunlei Wu, is now supported by the NCATS Biomedical Data Translator program, and is maintained by the Wu and Su labs at Scripps Research. The code is MIT licensed.",
       "is_open": true,
@@ -80231,7 +80251,8 @@
         "B2AI_TOPIC:64"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:359"
+        "B2AI_ORG:359",
+        "B2AI_ORG:142"
       ],
       "purpose_detail": "PubChem is the NCBI public database of chemical substances, the compounds derived from them, and their biological activities. The 2025 update paper reports more than 1,000 data sources, 119 million compounds, 322 million substances, and 295 million bioactivities, along with literature and patent knowledge panels and PubChemRDF for semantic web access. The LINCS small molecule metadata standard makes the PubChem CID a required field and warns against confusing it with the substance id. Third-party machine learning studies on L1000 data also use PubChem ids to join L1000 signatures to outside drug annotations. The website, PUG REST programmatic interface, and downloads need no registration (on 2026-12-26 a PUG REST request answered without a key).",
       "is_open": true,
@@ -80286,7 +80307,8 @@
         "B2AI_TOPIC:64"
       ],
       "has_relevant_organization": [
-        "B2AI_ORG:359"
+        "B2AI_ORG:359",
+        "B2AI_ORG:142"
       ],
       "purpose_detail": "InChI, the IUPAC International Chemical Identifier, is an open, non-proprietary text identifier computed from a chemical structure. It is built from layers for atoms and bond connectivity, tautomers, isotopes, stereochemistry, and charge, and its 27-character hashed form, the InChIKey, serves for database lookup and web search. InChI is developed by IUPAC and the InChI Trust, a membership charity that coordinates the code with IUPAC-overseen working groups. The reference implementation is MIT-licensed on GitHub, where the latest stable release on 2026-12-26 was v1.07.5 (2026-02-17) and a beta for molecular inorganics (v2027.1-molecular_inorganics_beta1) was published 2026-12-03. The LINCS small molecule metadata standard records InChI and InChIKey for both the parent compound and the batch, alongside PubChem CID, ChEBI, and SMILES.",
       "is_open": true,
@@ -80446,6 +80468,283 @@
       "responsible_organization": [
         "B2AI_ORG:361",
         "B2AI_ORG:359"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1720",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "mwTab",
+      "description": "mwTab, the Metabolomics Workbench study and data file format",
+      "related_to": [
+        "B2AI_STANDARD:1189",
+        "B2AI_STANDARD:1190",
+        "B2AI_STANDARD:1721",
+        "B2AI_STANDARD:1722"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "collection": [
+        "fileformat"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:3",
+        "B2AI_TOPIC:17",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:55"
+      ],
+      "purpose_detail": "mwTab is the text file format in which the Metabolomics Workbench (the National Metabolomics Data Repository, NMDR) packages the metadata and processed data of each deposited analysis. The 2016 Workbench paper describes it as a format developed by the Workbench so that submissions can be processed programmatically. The specification is at version 1.7 (August 2023), written by Eoin Fahy at UC San Diego. A file is a set of tab-delimited key and value lines, with a three-line header naming the format version and creation date, and blocks for the project, study, subject and sample factors, subject, collection, treatment, sample preparation, chromatography, analysis, and either MS or NMR parameters, each with its own two-letter line prefix (PR, ST, SU, CO, TR, SP, CH, AN, MS, NM). Data blocks hold the metabolite measurements and a metabolites table whose extra columns, such as m/z, retention time, PubChem compound id, or InChIKey, are chosen by the submitter. Untargeted feature tables and, since version 1.7, NMR binned data go in separate results files referenced from the MS or NMR block. The specification marks required fields, including project and study titles, summaries, and contacts, subject type and species, and the MS instrument, MS type, and ion mode. The deposit page encourages RefMet metabolite names. Each analysis can be downloaded through the Workbench REST API as mwTab text or as an equivalent JSON form that the specification itself does not describe. Independent checks by the Moseley laboratory found the two forms often disagree. Of 3,623 analyses examined in 2023, 925 had consistent text and JSON files and 2,281 did not, and of 5,979 parsable analyses examined in October 2025, 3,077 were consistent and 2,902 were not.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.metabolomicsworkbench.org/data/mwTab_specification.pdf",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkv1042",
+        "ref_title": "Metabolomics Workbench: An international repository for metabolomics data and metadata, metabolite standards, protocols, tutorials and training, and analysis tools",
+        "ref_authors": [
+          "Sud M",
+          "Fahy E",
+          "Cotter D",
+          "Azam K",
+          "Vadivelu I",
+          "Burant C",
+          "Edison A",
+          "Fiehn O",
+          "Higashi R",
+          "Nair KS",
+          "Sumner S",
+          "Subramaniam S"
+        ],
+        "ref_publication_year": 2016,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:142"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1721",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "mwtab",
+      "description": "mwtab Python library for reading, writing, converting, and validating mwTab files",
+      "related_to": [
+        "B2AI_STANDARD:1189",
+        "B2AI_STANDARD:1720"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:17",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:60"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:142"
+      ],
+      "purpose_detail": "mwtab is a Python package from the Moseley laboratory at the University of Kentucky for reading and writing Metabolomics Workbench mwTab files. It works as a library for accessing the data in mwTab files and as a command-line tool for converting between the mwTab text form and its JSON form, and version 2 improved its validation of file content. It is released under the BSD-3-Clause-Clear license on GitHub and PyPI, with version 2.1.1 published on 2026-04-27. The Workbench first announced it in 2017 as a parser from the Resource Center for Stable Isotope-Resolved Metabolomics, one of its Regional Comprehensive Metabolomics Resource Cores, and lists it among external tools. The same group runs the Metabolomics Workbench File Status website, which re-validates the repository's files weekly. The 2026 paper on version 2.0.0 reports that its stricter checks found some validation issue in all but 16 of 6,117 mwTab files downloaded in October 2025, where the previous version had passed 5,497 of them, and that converting mwTab files to JSON with the package fixed the JSON parsing errors of every analysis whose mwTab file parsed. The package name is lower case, unlike the mwTab format it reads.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://moseleybioinformaticslab.github.io/mwtab/",
+      "publication": {
+        "ref_url": "https://doi.org/10.3390/metabo16010076",
+        "ref_title": "A Major Update and Improved Validation Functionality in the mwtab Python Library and the Metabolomics Workbench File Status Website",
+        "ref_authors": [
+          "Thompson PT",
+          "Moseley HNB"
+        ],
+        "ref_publication_year": 2026,
+        "ref_journal": "Metabolites"
+      },
+      "formal_specification": "https://github.com/MoseleyBioinformaticsLab/mwtab",
+      "responsible_organization": [
+        "B2AI_ORG:363"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1722",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "metabolomicsWorkbenchR",
+      "description": "metabolomicsWorkbenchR, a Bioconductor client for the Metabolomics Workbench REST API",
+      "related_to": [
+        "B2AI_STANDARD:705",
+        "B2AI_STANDARD:1189",
+        "B2AI_STANDARD:1720"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "collection": [
+        "toolkit"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:17",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:60"
+      ],
+      "purpose_detail": "metabolomicsWorkbenchR is an R package on Bioconductor that wraps the Metabolomics Workbench REST API, so that studies, compounds, proteins, and genes can be searched from R and study data returned as SummarizedExperiment or MultiAssayExperiment objects. Its authors, Gavin Rhys Lloyd and Ralf Johannes Maria Weber, are at the Phenome Centre Birmingham, University of Birmingham. On 2026-12-26 the release version was 1.24.0 in Bioconductor 3.24, under GPL-3, and it had been in Bioconductor since release 3.12. No paper describes it, and Bioconductor cites the package itself (DOI 10.18129/B9.bioc.metabolomicsWorkbenchR).",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://bioconductor.org/packages/metabolomicsWorkbenchR/",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/bioc/metabolomicsWorkbenchR",
+      "responsible_organization": [
+        "B2AI_ORG:364"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1723",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "MetGENE",
+      "description": "MetGENE gene-centric metabolomics information retrieval tool",
+      "related_to": [
+        "B2AI_STANDARD:1189",
+        "B2AI_STANDARD:1190",
+        "B2AI_STANDARD:1674",
+        "B2AI_STANDARD:1724"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:17",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:62"
+      ],
+      "purpose_detail": "MetGENE, from the National Metabolomics Data Repository at UC San Diego, takes one or more genes and gathers the pathways, reactions, and metabolites linked to the proteins they encode, together with the Metabolomics Workbench studies that measured those metabolites, on one dashboard. It draws on the KEGG REST API and the Workbench REST API (for RefMet names and study ids), is written in R and PHP, and was published in GigaScience in 2023. Its code is on GitHub under an MIT license with an added clause that some uses may need a KEGG license. It has a web interface and a REST API registered in SmartAPI, and the CFDE lists MetGENE gene pages, the MetGENE REST API, and MetGENE components for the CFDE Playbook Workflow Builder among the DCC's assets. On 2026-12-27 its web host failed certificate verification from two separate clients, so the url here points to the code repository.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/metabolomicsworkbench/MetGENE",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/gigascience/giad089",
+        "ref_title": "MetGENE: gene-centric metabolomics information retrieval tool",
+        "ref_authors": [
+          "Srinivasan S",
+          "Maurya MR",
+          "Ramachandran S",
+          "Fahy E",
+          "Subramaniam S"
+        ],
+        "ref_publication_year": 2023,
+        "ref_journal": "GigaScience"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:142"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1724",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "MetENP",
+      "description": "MetENP R package for metabolite enrichment and pathway analysis of Metabolomics Workbench data",
+      "related_to": [
+        "B2AI_STANDARD:1189",
+        "B2AI_STANDARD:1723"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:17",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:60",
+        "B2AI_TOPIC:74"
+      ],
+      "purpose_detail": "MetENP is an R package from the National Metabolomics Data Repository that finds significant metabolites in Metabolomics Workbench study data, scores enrichment of metabolite classes, maps metabolites to the pathways of a chosen species, scores pathway enrichment, plots pathways with the direction of change, and retrieves gene, reaction, and enzyme information. It builds on the Bioconductor packages KEGGREST, KEGGgraph, and pathview, and is MIT-licensed on GitHub, with changes as recent as April 2026. A 2020 bioRxiv preprint describes it with a web application, MetENPWeb, and no journal version was found. The CFDE Playbook Workflow Builder lists a MetENP component.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/metabolomicsworkbench/MetENP",
+      "publication": {
+        "ref_url": "https://doi.org/10.1101/2020.11.20.391912",
+        "ref_title": "MetENP/MetENPWeb: An R package and web application for metabolomics enrichment and pathway analysis in Metabolomics Workbench",
+        "ref_authors": [
+          "Choudhary KS",
+          "Fahy E",
+          "Coakley K",
+          "Sud M",
+          "Maurya MR",
+          "Subramaniam S"
+        ],
+        "ref_publication_year": 2020,
+        "ref_journal": "bioRxiv"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:142"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1725",
+      "category": "B2AI_STANDARD:BiomedicalStandard",
+      "name": "MSI Minimum Reporting Standards",
+      "description": "Metabolomics Standards Initiative (MSI) minimum reporting standards for metabolomics experiments",
+      "related_to": [
+        "B2AI_STANDARD:1189",
+        "B2AI_STANDARD:1720"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "collection": [
+        "minimuminformationschema"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:3",
+        "B2AI_TOPIC:17",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:142"
+      ],
+      "purpose_detail": "The Metabolomics Standards Initiative (MSI) minimum reporting standards are a set of proposals from MSI working groups published together in Metabolomics volume 3, issue 3 (2007). They cover the initiative itself, the reporting of biological sample context for mammalian or in vivo, microbial or in vitro, plant, and environmental studies, chemical analysis, NMR-based experiments, data analysis, and the work of the ontology working group. The chemical analysis paper, cited here, sets out what to report on sample preparation, experimental analysis, quality control, metabolite identification, and data pre-processing. The Metabolomics Workbench data sharing policy recommends these Metabolomics Society guidelines, lists the papers, and says its own requirements may go beyond them, by requiring a minimum metadata set plus protocols as Word or PDF files. Here MSI means the metabolomics initiative and is unrelated to the MIAPE mass spectrometry informatics module (MIAPE-MSI).",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://doi.org/10.1007/s11306-007-0070-6",
+      "publication": {
+        "ref_url": "https://doi.org/10.1007/s11306-007-0082-2",
+        "ref_title": "Proposed minimum reporting standards for chemical analysis",
+        "ref_authors": [
+          "Sumner LW",
+          "Amberg A",
+          "Barrett D",
+          "Beale MH",
+          "Beger R",
+          "Daykin CA",
+          "Fan TWM",
+          "Fiehn O",
+          "Goodacre R",
+          "Griffin JL",
+          "Hankemeier T",
+          "Hardy N",
+          "Harnly J",
+          "Higashi R",
+          "Kopka J",
+          "Lane AN",
+          "Lindon JC",
+          "Marriott P",
+          "Nicholls AW",
+          "Reily MD",
+          "Thaden JJ",
+          "Viant MR"
+        ],
+        "ref_publication_year": 2007,
+        "ref_journal": "Metabolomics"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:365"
       ]
     }
   ],

@@ -4684,6 +4684,7 @@ data_standardortools_collection:
   - B2AI_ORG:346
   - B2AI_ORG:357
   - B2AI_ORG:359
+  - B2AI_ORG:142
   name: CFDE C2M2
   purpose_detail: The Common Fund Data Ecosystem (CFDE) Crosscut Metadata Model (C2M2)
     is a flexible, extensible data model designed to harmonize metadata across NIH
@@ -15391,6 +15392,7 @@ data_standardortools_collection:
   has_relevant_organization:
   - B2AI_ORG:141
   - B2AI_ORG:346
+  - B2AI_ORG:142
   name: mzML
   publication:
     ref_url: https://doi.org/10.1007/978-1-60761-444-9_22
@@ -15455,6 +15457,8 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: mzXML format
   is_open: true
+  has_relevant_organization:
+  - B2AI_ORG:142
   name: mzXML
   publication:
     ref_url: https://doi.org/10.1038/nbt1031
@@ -20361,6 +20365,7 @@ data_standardortools_collection:
   has_relevant_organization:
   - B2AI_ORG:116
   - B2AI_ORG:359
+  - B2AI_ORG:142
   has_training_resource:
   - B2AI_STANDARD:1071
   is_open: true
@@ -21047,6 +21052,8 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Structure Data Format
   is_open: true
+  has_relevant_organization:
+  - B2AI_ORG:142
   name: SDF
   purpose_detail: SDF (Structure-Data File) is a widely adopted chemical file format
     developed by Molecular Design Limited (MDL, now part of BIOVIA/Dassault Systèmes)
@@ -24572,6 +24579,7 @@ data_standardortools_collection:
   formal_specification: https://www.astm.org/e1947-98r14.html
   has_relevant_organization:
   - B2AI_ORG:8
+  - B2AI_ORG:142
   is_open: true
   name: netCDF
   purpose_detail: Network Common Data Form (netCDF) is a self-describing, portable
@@ -25052,6 +25060,7 @@ data_standardortools_collection:
   is_open: true
   has_relevant_organization:
   - B2AI_ORG:346
+  - B2AI_ORG:142
   name: OpenAPI
   purpose_detail: The OpenAPI Specification is a machine-readable standard for formally
     describing RESTful application programming interfaces (APIs) in a language-agnostic,
@@ -29321,6 +29330,7 @@ data_standardortools_collection:
   - B2AI_ORG:29
   - B2AI_ORG:116
   - B2AI_ORG:359
+  - B2AI_ORG:142
   has_training_resource:
   - B2AI_STANDARD:1052
   is_open: true
@@ -39985,6 +39995,7 @@ data_standardortools_collection:
   is_open: true
   has_relevant_organization:
   - B2AI_ORG:141
+  - B2AI_ORG:142
   name: Bioconductor
   purpose_detail: Bioconductor is an open-source ecosystem providing software packages,
     workflows, and educational resources for analyzing genomic and biomedical data
@@ -64381,28 +64392,44 @@ data_standardortools_collection:
   contributor_name: Harry Caufield
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Metabolomics Workbench, the NIH Common Fund National Metabolomics Data Repository
-  formal_specification: https://github.com/MetabolomicsWorkbench
+  formal_specification: https://github.com/metabolomicsworkbench/OpenAPI
   has_relevant_organization:
   - B2AI_ORG:141
   is_open: true
   name: Metabolomics Workbench
   purpose_detail: The Metabolomics Workbench is the public portal of the NIH Common Fund
-    Metabolomics Program's National Metabolomics Data Repository (NMDR), housed at
-    the San Diego Supercomputer Center at UC San Diego. It archives mass spectrometry
-    and NMR metabolomics studies with their raw data, processed results, and study
-    and sample metadata, assigns each study a DOI, and offers browse, search, and
-    online analysis over the deposited studies. Alongside the repository it carries
-    the RefMet metabolite nomenclature, a metabolite structure database, a human
-    metabolome gene and protein database, protocols, and tutorials, and exposes a
-    REST service for programmatic access. Deposition requires an account and public
-    data are open. MoTrPAC deposits its untargeted and targeted metabolomics raw and
-    results files here under project PR001020, and the MoTrPAC BIC validates
-    metabolite names against RefMet through the Workbench API.
+    Metabolomics Program's National Metabolomics Data Repository (NMDR), housed at the
+    San Diego Supercomputer Center at UC San Diego. It archives mass spectrometry and
+    NMR metabolomics studies with their raw data, processed results, and study and
+    sample metadata, assigns DOIs, and offers browse, search, and online
+    analysis over the deposited studies. Alongside the repository it carries the RefMet
+    metabolite nomenclature, a metabolite structure database, a human metabolome gene
+    and protein database, protocols, and tutorials, and exposes a REST service for
+    programmatic access. Deposition requires an account and public data are open.
+    MoTrPAC deposits its untargeted and targeted metabolomics raw and results files here
+    under project PR001020, and the MoTrPAC BIC validates metabolite names against
+    RefMet through the Workbench API. Projects, studies, and analyses carry PR, ST, and
+    AN accessions, and DataCite DOIs under prefix 10.21228 are registered for projects
+    and studies (6,191 titled with a project id and 2,648 with a study id on
+    2026-12-26). On 2026-12-26 the home page counted 5,466 processed studies, 4,823 of
+    them public. Deposited analyses are served as mwTab files, and raw data are
+    requested in open formats (mzML, mzXML, or CDF) where possible. The REST API is at
+    version 1.2 (2025-07-22), with study, compound, RefMet, MetStat, gene, protein, and
+    m/z contexts, and accepts PubChem, InChIKey, LIPID MAPS, HMDB, KEGG, ChEBI, MetaCyc,
+    and UniProt identifiers among others. An OpenAPI 3.0.3 description of it was
+    published on GitHub in December 2026. The data sharing policy says public data are
+    in the public domain after embargo, while the REST study summaries checked
+    (ST000001, ST001000, ST002500, ST003800) report a CC BY-NC-ND license.
   related_to:
   - B2AI_STANDARD:221
   - B2AI_STANDARD:1184
   - B2AI_STANDARD:1188
   - B2AI_STANDARD:1190
+  - B2AI_STANDARD:1720
+  - B2AI_STANDARD:1722
+  - B2AI_STANDARD:1723
+  - B2AI_STANDARD:1724
+  - B2AI_STANDARD:1725
   requires_registration: true
   responsible_organization:
   - B2AI_ORG:142
@@ -87667,6 +87694,7 @@ data_standardortools_collection:
   - B2AI_ORG:310
   - B2AI_ORG:320
   - B2AI_ORG:359
+  - B2AI_ORG:142
   is_open: true
   name: UniProt
   purpose_detail: UniProt (Universal Protein Resource) is the central knowledge resource
@@ -93344,6 +93372,7 @@ data_standardortools_collection:
   has_relevant_organization:
   - B2AI_ORG:346
   - B2AI_ORG:70
+  - B2AI_ORG:142
   is_open: true
   name: SmartAPI
   purpose_detail: SmartAPI aims to make web APIs findable, accessible, interoperable,
@@ -96069,6 +96098,7 @@ data_standardortools_collection:
   description: PubChem public chemical database of the National Center for Biotechnology Information
   has_relevant_organization:
   - B2AI_ORG:359
+  - B2AI_ORG:142
   is_open: true
   name: PubChem
   purpose_detail: PubChem is the NCBI public database of chemical substances, the
@@ -96127,6 +96157,7 @@ data_standardortools_collection:
   formal_specification: https://github.com/IUPAC-InChI/InChI
   has_relevant_organization:
   - B2AI_ORG:359
+  - B2AI_ORG:142
   is_open: true
   name: InChI
   purpose_detail: InChI, the IUPAC International Chemical Identifier, is an open,
@@ -96301,3 +96332,311 @@ data_standardortools_collection:
   url: https://www.ilincs.org/help/tutorialVideos/workshops-and-seminars
   publication:
     ref_url: ''
+
+- id: B2AI_STANDARD:1720
+  category: B2AI_STANDARD:DataStandard
+  collection:
+  - fileformat
+  concerns_data_topic:
+  - B2AI_TOPIC:3
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:23
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:55
+  contribution_date: '2026-12-27'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: mwTab, the Metabolomics Workbench study and data file format
+  is_open: true
+  name: mwTab
+  purpose_detail: mwTab is the text file format in which the Metabolomics Workbench (the
+    National Metabolomics Data Repository, NMDR) packages the metadata and processed
+    data of each deposited analysis. The 2016 Workbench paper describes it as a format
+    developed by the Workbench so that submissions can be processed programmatically.
+    The specification is at version 1.7 (August 2023), written by Eoin Fahy at UC San
+    Diego. A file is a set of tab-delimited key and value lines, with a three-line
+    header naming the format version and creation date, and blocks for the project,
+    study, subject and sample factors, subject, collection, treatment, sample
+    preparation, chromatography, analysis, and either MS or NMR parameters, each with
+    its own two-letter line prefix (PR, ST, SU, CO, TR, SP, CH, AN, MS, NM). Data blocks
+    hold the metabolite measurements and a metabolites table whose extra columns, such
+    as m/z, retention time, PubChem compound id, or InChIKey, are chosen by the
+    submitter. Untargeted feature tables and, since version 1.7, NMR binned data go in
+    separate results files referenced from the MS or NMR block. The specification marks
+    required fields, including project and study titles, summaries, and contacts,
+    subject type and species, and the MS instrument, MS type, and ion mode. The deposit
+    page encourages RefMet metabolite names. Each analysis can be downloaded through the
+    Workbench REST API as mwTab text or as an equivalent JSON form that the
+    specification itself does not describe. Independent checks by the Moseley laboratory
+    found the two forms often disagree. Of 3,623 analyses examined in 2023, 925 had
+    consistent text and JSON files and 2,281 did not, and of 5,979 parsable analyses
+    examined in October 2025, 3,077 were consistent and 2,902 were not.
+  related_to:
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1190
+  - B2AI_STANDARD:1721
+  - B2AI_STANDARD:1722
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:142
+  url: https://www.metabolomicsworkbench.org/data/mwTab_specification.pdf
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gkv1042
+    ref_title: 'Metabolomics Workbench: An international repository for metabolomics data and metadata, metabolite standards, protocols, tutorials and training, and analysis tools'
+    ref_authors:
+    - Sud M
+    - Fahy E
+    - Cotter D
+    - Azam K
+    - Vadivelu I
+    - Burant C
+    - Edison A
+    - Fiehn O
+    - Higashi R
+    - Nair KS
+    - Sumner S
+    - Subramaniam S
+    ref_publication_year: 2016
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1721
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:23
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-27'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: mwtab Python library for reading, writing, converting, and validating mwTab files
+  formal_specification: https://github.com/MoseleyBioinformaticsLab/mwtab
+  has_relevant_organization:
+  - B2AI_ORG:142
+  is_open: true
+  name: mwtab
+  purpose_detail: mwtab is a Python package from the Moseley laboratory at the
+    University of Kentucky for reading and writing Metabolomics Workbench mwTab files.
+    It works as a library for accessing the data in mwTab files and as a command-line
+    tool for converting between the mwTab text form and its JSON form, and version 2
+    improved its validation of file content. It is released under the BSD-3-Clause-Clear
+    license on GitHub and PyPI, with version 2.1.1 published on 2026-04-27. The
+    Workbench first announced it in 2017 as a parser from the Resource Center for Stable
+    Isotope-Resolved Metabolomics, one of its Regional Comprehensive Metabolomics
+    Resource Cores, and lists it among external tools. The same group runs the
+    Metabolomics Workbench File Status website, which re-validates the repository's
+    files weekly. The 2026 paper on version 2.0.0 reports that its stricter checks found
+    some validation issue in all but 16 of 6,117 mwTab files downloaded in October 2025,
+    where the previous version had passed 5,497 of them, and that converting mwTab files
+    to JSON with the package fixed the JSON parsing errors of every analysis whose mwTab
+    file parsed. The package name is lower case, unlike the mwTab format it reads.
+  related_to:
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1720
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:363
+  url: https://moseleybioinformaticslab.github.io/mwtab/
+  publication:
+    ref_url: https://doi.org/10.3390/metabo16010076
+    ref_title: A Major Update and Improved Validation Functionality in the mwtab Python Library and the Metabolomics Workbench File Status Website
+    ref_authors:
+    - Thompson PT
+    - Moseley HNB
+    ref_publication_year: 2026
+    ref_journal: Metabolites
+
+- id: B2AI_STANDARD:1722
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  concerns_data_topic:
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:23
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-27'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: metabolomicsWorkbenchR, a Bioconductor client for the Metabolomics Workbench REST API
+  formal_specification: https://github.com/bioc/metabolomicsWorkbenchR
+  is_open: true
+  name: metabolomicsWorkbenchR
+  purpose_detail: metabolomicsWorkbenchR is an R package on Bioconductor that wraps the
+    Metabolomics Workbench REST API, so that studies, compounds, proteins, and genes can
+    be searched from R and study data returned as SummarizedExperiment or
+    MultiAssayExperiment objects. Its authors, Gavin Rhys Lloyd and Ralf Johannes Maria
+    Weber, are at the Phenome Centre Birmingham, University of Birmingham. On 2026-12-26
+    the release version was 1.24.0 in Bioconductor 3.24, under GPL-3, and it had been in
+    Bioconductor since release 3.12. No paper describes it, and Bioconductor cites the
+    package itself (DOI 10.18129/B9.bioc.metabolomicsWorkbenchR).
+  related_to:
+  - B2AI_STANDARD:705
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1720
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:364
+  url: https://bioconductor.org/packages/metabolomicsWorkbenchR/
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1723
+  category: B2AI_STANDARD:SoftwareOrTool
+  concerns_data_topic:
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:21
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-27'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: MetGENE gene-centric metabolomics information retrieval tool
+  is_open: true
+  name: MetGENE
+  purpose_detail: MetGENE, from the National Metabolomics Data Repository at UC San
+    Diego, takes one or more genes and gathers the pathways, reactions, and metabolites
+    linked to the proteins they encode, together with the Metabolomics Workbench studies
+    that measured those metabolites, on one dashboard. It draws on the KEGG REST API and
+    the Workbench REST API (for RefMet names and study ids), is written in R and PHP,
+    and was published in GigaScience in 2023. Its code is on GitHub under an MIT license
+    with an added clause that some uses may need a KEGG license. It has a web interface
+    and a REST API registered in SmartAPI, and the CFDE lists MetGENE gene pages, the
+    MetGENE REST API, and MetGENE components for the CFDE Playbook Workflow Builder
+    among the DCC's assets. On 2026-12-27 its web host failed certificate verification
+    from two separate clients, so the url here points to the code repository.
+  related_to:
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1190
+  - B2AI_STANDARD:1674
+  - B2AI_STANDARD:1724
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:142
+  url: https://github.com/metabolomicsworkbench/MetGENE
+  publication:
+    ref_url: https://doi.org/10.1093/gigascience/giad089
+    ref_title: 'MetGENE: gene-centric metabolomics information retrieval tool'
+    ref_authors:
+    - Srinivasan S
+    - Maurya MR
+    - Ramachandran S
+    - Fahy E
+    - Subramaniam S
+    ref_publication_year: 2023
+    ref_journal: GigaScience
+
+- id: B2AI_STANDARD:1724
+  category: B2AI_STANDARD:SoftwareOrTool
+  concerns_data_topic:
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:21
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:74
+  contribution_date: '2026-12-27'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: MetENP R package for metabolite enrichment and pathway analysis of Metabolomics Workbench data
+  is_open: true
+  name: MetENP
+  purpose_detail: MetENP is an R package from the National Metabolomics Data Repository
+    that finds significant metabolites in Metabolomics Workbench study data, scores
+    enrichment of metabolite classes, maps metabolites to the pathways of a chosen
+    species, scores pathway enrichment, plots pathways with the direction of change, and
+    retrieves gene, reaction, and enzyme information. It builds on the Bioconductor
+    packages KEGGREST, KEGGgraph, and pathview, and is MIT-licensed on GitHub, with
+    changes as recent as April 2026. A 2020 bioRxiv preprint describes it with a web
+    application, MetENPWeb, and no journal version was found. The CFDE Playbook Workflow
+    Builder lists a MetENP component.
+  related_to:
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1723
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:142
+  url: https://github.com/metabolomicsworkbench/MetENP
+  publication:
+    ref_url: https://doi.org/10.1101/2020.11.20.391912
+    ref_title: 'MetENP/MetENPWeb: An R package and web application for metabolomics enrichment and pathway analysis in Metabolomics Workbench'
+    ref_authors:
+    - Choudhary KS
+    - Fahy E
+    - Coakley K
+    - Sud M
+    - Maurya MR
+    - Subramaniam S
+    ref_publication_year: 2020
+    ref_journal: bioRxiv
+
+- id: B2AI_STANDARD:1725
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - minimuminformationschema
+  concerns_data_topic:
+  - B2AI_TOPIC:3
+  - B2AI_TOPIC:17
+  - B2AI_TOPIC:23
+  - B2AI_TOPIC:54
+  contribution_date: '2026-12-27'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Metabolomics Standards Initiative (MSI) minimum reporting standards for metabolomics experiments
+  has_relevant_organization:
+  - B2AI_ORG:142
+  is_open: true
+  name: MSI Minimum Reporting Standards
+  purpose_detail: The Metabolomics Standards Initiative (MSI) minimum reporting
+    standards are a set of proposals from MSI working groups published together in
+    Metabolomics volume 3, issue 3 (2007). They cover the initiative itself, the
+    reporting of biological sample context for mammalian or in vivo, microbial or in
+    vitro, plant, and environmental studies, chemical analysis, NMR-based experiments,
+    data analysis, and the work of the ontology working group. The chemical analysis
+    paper, cited here, sets out what to report on sample preparation, experimental
+    analysis, quality control, metabolite identification, and data pre-processing. The
+    Metabolomics Workbench data sharing policy recommends these Metabolomics Society
+    guidelines, lists the papers, and says its own requirements may go beyond them, by
+    requiring a minimum metadata set plus protocols as Word or PDF files. Here MSI means
+    the metabolomics initiative and is unrelated to the MIAPE mass spectrometry
+    informatics module (MIAPE-MSI).
+  related_to:
+  - B2AI_STANDARD:1189
+  - B2AI_STANDARD:1720
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:365
+  url: https://doi.org/10.1007/s11306-007-0070-6
+  publication:
+    ref_url: https://doi.org/10.1007/s11306-007-0082-2
+    ref_title: Proposed minimum reporting standards for chemical analysis
+    ref_authors:
+    - Sumner LW
+    - Amberg A
+    - Barrett D
+    - Beale MH
+    - Beger R
+    - Daykin CA
+    - Fan TWM
+    - Fiehn O
+    - Goodacre R
+    - Griffin JL
+    - Hankemeier T
+    - Hardy N
+    - Harnly J
+    - Higashi R
+    - Kopka J
+    - Lane AN
+    - Lindon JC
+    - Marriott P
+    - Nicholls AW
+    - Reily MD
+    - Thaden JJ
+    - Viant MR
+    ref_publication_year: 2007
+    ref_journal: Metabolomics
