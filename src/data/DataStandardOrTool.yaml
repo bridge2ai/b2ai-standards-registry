@@ -3959,6 +3959,8 @@ data_standardortools_collection:
   contributor_name: Harry Caufield
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Chain Format for pairwise alignment
+  has_relevant_organization:
+  - B2AI_ORG:372
   is_open: true
   name: chain
   purpose_detail: The Chain format is a compact file format developed by UCSC for
@@ -86990,6 +86992,7 @@ data_standardortools_collection:
   - B2AI_ORG:116
   - B2AI_ORG:124
   - B2AI_ORG:29
+  - B2AI_ORG:372
   is_open: true
   name: Ensembl
   purpose_detail: Ensembl is a genome database project that produces and distributes
@@ -98372,6 +98375,7 @@ data_standardortools_collection:
     Processing Pipelines from the same group follow the same CWL and MetaWorkflow
     pattern.
   related_to:
+  - B2AI_STANDARD:53
   - B2AI_STANDARD:320
   - B2AI_STANDARD:1178
   - B2AI_STANDARD:1179
@@ -98387,6 +98391,27 @@ data_standardortools_collection:
   - B2AI_STANDARD:1700
   - B2AI_STANDARD:1742
   - B2AI_STANDARD:1744
+  - B2AI_STANDARD:1747
+  - B2AI_STANDARD:1748
+  - B2AI_STANDARD:1749
+  - B2AI_STANDARD:1750
+  - B2AI_STANDARD:1751
+  - B2AI_STANDARD:1752
+  - B2AI_STANDARD:1753
+  - B2AI_STANDARD:1754
+  - B2AI_STANDARD:1755
+  - B2AI_STANDARD:1756
+  - B2AI_STANDARD:1757
+  - B2AI_STANDARD:1758
+  - B2AI_STANDARD:1759
+  - B2AI_STANDARD:1760
+  - B2AI_STANDARD:1761
+  - B2AI_STANDARD:1762
+  - B2AI_STANDARD:1763
+  - B2AI_STANDARD:1764
+  - B2AI_STANDARD:1765
+  - B2AI_STANDARD:1766
+  - B2AI_STANDARD:1767
   requires_registration: false
   responsible_organization:
   - B2AI_ORG:372
@@ -98442,5 +98467,1139 @@ data_standardortools_collection:
   responsible_organization:
   - B2AI_ORG:372
   url: https://submitr.readthedocs.io/
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1747
+  category: B2AI_STANDARD:DataStandard
+  collection:
+  - referencegenome
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:64
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: GRCh38, the Genome Reference Consortium human reference genome assembly, build 38
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: GRCh38
+  purpose_detail: GRCh38 is build 38 of the human reference genome assembly, maintained
+    by the Genome Reference Consortium (GRC), whose members listed on its site are the
+    Wellcome Sanger Institute, the McDonnell Genome Institute at Washington University,
+    EMBL-EBI, NCBI, the Zebrafish Model Organism Database, and the Rat Genome Database.
+    It is distributed by NCBI as GCA_000001405 (GenBank) and GCF_000001405 (RefSeq)
+    assemblies and by UCSC as hg38. The GRC releases patches that add fix and novel
+    patch scaffolds without changing the coordinates of the primary assembly; the NCBI
+    Datasets record for GCF_000001405.40 lists GRCh38.p14, released on 2022-02-03, with
+    about 3.10 gigabases of total sequence. Many pipelines align to an analysis set
+    instead of the full assembly. The SMaHT pipelines align to the GCA_000001405.15
+    no_alt analysis set, which keeps the primary assembly chromosomes, the mitochondrial
+    genome, unlocalized and unplaced scaffolds, and the Epstein-Barr virus sequence,
+    leaves out ALT contigs and the hs38d1 decoys, and hard-masks the chromosome Y PARs
+    and duplicate centromeric arrays, while the SMaHT nomenclature also has codes for
+    GRCh38 with ALT contigs, T2T CHM13, and donor-specific assemblies. The GRC site says
+    it will keep issuing patch releases but has indefinitely postponed the next
+    coordinate-changing update (GRCh39) while it evaluates pangenome models and new
+    sequence content. The 2017 Genome Research paper evaluates GRCh38 against de novo
+    haploid assemblies and concludes that the reference remains of high quality. GENCODE
+    and Ensembl annotations are built on it.
+  related_to:
+  - B2AI_STANDARD:110
+  - B2AI_STANDARD:1569
+  - B2AI_STANDARD:1700
+  - B2AI_STANDARD:1745
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:373
+  url: https://www.ncbi.nlm.nih.gov/grc/human
+  publication:
+    ref_url: https://doi.org/10.1101/gr.213611.116
+    ref_title: Evaluation of GRCh38 and de novo haploid genome assemblies demonstrates the enduring quality of the reference assembly
+    ref_authors:
+    - Schneider VA
+    - Graves-Lindsay T
+    - Howe K
+    - Bouk N
+    - Chen HC
+    - Kitts PA
+    - Murphy TD
+    - Pruitt KD
+    - Thibaud-Nissen F
+    - Albracht D
+    - Fulton RS
+    - Kremitzki M
+    - Magrini V
+    - Markovic C
+    - McGrath S
+    - Steinberg KM
+    - Auger K
+    - Chow W
+    - Collins J
+    - Harden G
+    - Hubbard T
+    - Pelan S
+    - Simpson JT
+    - Threadgold G
+    - Torrance J
+    - Wood JM
+    - Clarke L
+    - Koren S
+    - Boitano M
+    - Peluso P
+    - Li H
+    - Chin CS
+    - Phillippy AM
+    - Durbin R
+    - Wilson RK
+    - Flicek P
+    - Eichler EE
+    - Church DM
+    ref_publication_year: 2017
+    ref_journal: Genome Research
+
+- id: B2AI_STANDARD:1748
+  category: B2AI_STANDARD:Registry
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:64
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: dbSNP, the NCBI database of short genetic variation
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: dbSNP
+  purpose_detail: dbSNP is the NCBI database of short human genetic variation, covering
+    single nucleotide variants, short insertions and deletions, short tandem repeats,
+    and multinucleotide variants. Submitted variants are clustered into reference SNP
+    records with stable rs identifiers that other resources use to name variants. The
+    release notes for dbSNP build 157, the latest release on 2026-12-28, report
+    1,206,053,617 reference SNP records for Homo sapiens. Data are searchable at the
+    NCBI website and downloadable from the NCBI FTP site. The SMaHT reference files
+    include the dbSNP build 138 VCF from the GATK hg38 resource bundle, and the DNAscope
+    Hybrid germline pipeline takes a database of known variants such as dbSNP.
+  related_to:
+  - B2AI_STANDARD:299
+  - B2AI_STANDARD:1206
+  - B2AI_STANDARD:1745
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:120
+  url: https://www.ncbi.nlm.nih.gov/snp/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/29.1.308
+    ref_title: 'dbSNP: the NCBI database of genetic variation'
+    ref_authors:
+    - Sherry ST
+    - Ward MH
+    - Kholodov M
+    - Baker J
+    - Phan L
+    - Smigielski EM
+    - Sirotkin K
+    ref_publication_year: 2001
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1749
+  category: B2AI_STANDARD:Registry
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:62
+  - B2AI_TOPIC:68
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: gnomAD, the Genome Aggregation Database of population allele frequencies
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: gnomAD
+  purpose_detail: The Genome Aggregation Database (gnomAD) aggregates exome and genome
+    sequencing data from large studies, reprocesses them uniformly, and releases
+    population allele frequencies by genetic ancestry group, together with gene
+    constraint metrics and mitochondrial variation. It is developed at the Broad
+    Institute, and its browser and downloads are open. The 2020 Nature paper describes
+    version 2 (125,748 exomes and 15,708 genomes) and its loss-of-function constraint
+    metrics. The latest release named on the gnomAD news page on 2026-12-28 was version
+    4.1.1, released on 2026-03-30 with updated constraint metrics and flags. The SMaHT
+    pipelines use gnomAD twice. The af-only-gnomad hg38 file from the GATK somatic
+    resources serves the Mutect2 algorithm, which SMaHT runs as Sentieon TNhaplotyper2,
+    to estimate whether a candidate is a germline polymorphism, and the SmahtSNV 2.0.0
+    filter annotates variants with gnomAD v4.1 allele frequencies through Ensembl VEP
+    and excludes variants with a grpmax_joint_AF above 0.001.
+  related_to:
+  - B2AI_STANDARD:299
+  - B2AI_STANDARD:1211
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1750
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:147
+  url: https://gnomad.broadinstitute.org/
+  publication:
+    ref_url: https://doi.org/10.1038/s41586-020-2308-7
+    ref_title: The mutational constraint spectrum quantified from variation in 141,456 humans
+    ref_authors:
+    - Karczewski KJ
+    - Francioli LC
+    - Tiao G
+    - Cummings BB
+    - Alföldi J
+    - Wang Q
+    - Collins RL
+    - Laricchia KM
+    - Ganna A
+    - Birnbaum DP
+    - Gauthier LD
+    - Brand H
+    - Solomonson M
+    - Watts NA
+    - Rhodes D
+    - Singer-Berk M
+    - England EM
+    - Seaby EG
+    - Kosmicki JA
+    - Walters RK
+    - Tashman K
+    - Farjoun Y
+    - Banks E
+    - Poterba T
+    - Wang A
+    - Seed C
+    - Whiffin N
+    - Chong JX
+    - Samocha KE
+    - Pierce-Hoffman E
+    - Zappala Z
+    - O'Donnell-Luria AH
+    - Minikel EV
+    - Weisburd B
+    - Lek M
+    - Ware JS
+    - Vittal C
+    - Armean IM
+    - Bergelson L
+    - Cibulskis K
+    - Connolly KM
+    - Covarrubias M
+    - Donnelly S
+    - Ferriera S
+    - Gabriel S
+    - Gentry J
+    - Gupta N
+    - Jeandet T
+    - Kaplan D
+    - Llanwarne C
+    - Munshi R
+    - Novod S
+    - Petrillo N
+    - Roazen D
+    - Ruano-Rubio V
+    - Saltzman A
+    - Schleicher M
+    - Soto J
+    - Tibbetts K
+    - Tolonen C
+    - Wade G
+    - Talkowski ME
+    - Genome Aggregation Database Consortium
+    - Neale BM
+    - Daly MJ
+    - MacArthur DG
+    ref_publication_year: 2020
+    ref_journal: Nature
+
+- id: B2AI_STANDARD:1750
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:33
+  - B2AI_TOPIC:35
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Ensembl Variant Effect Predictor, the variant annotation tool
+  formal_specification: https://github.com/Ensembl/ensembl-vep
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: Ensembl VEP
+  purpose_detail: Ensembl VEP (Variant Effect Predictor) is the Ensembl tool that
+    predicts the functional consequences of genomic variants on genes, transcripts, and
+    regulatory features and can add population frequencies, pathogenicity scores, and
+    other annotations through cache files and plugins. The ensembl-vep repository
+    (Apache-2.0) also contains Haplosaurus and Variant Recoder; release 116.3 was the
+    latest on 2026-12-28. This entry is the software. The separate VEP entry covers its
+    output format. SMaHT pipeline release 0.3.1 pins VEP 114, and the portal registers
+    VEP cache and plugin archives; the SmahtSNV 2.0.0 filter uses VEP to add functional
+    consequences and gnomAD v4.1 allele frequencies.
+  related_to:
+  - B2AI_STANDARD:300
+  - B2AI_STANDARD:1569
+  - B2AI_STANDARD:1700
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1749
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:124
+  - B2AI_ORG:29
+  url: https://www.ensembl.org/vep
+  publication:
+    ref_url: https://doi.org/10.1186/s13059-016-0974-4
+    ref_title: The Ensembl Variant Effect Predictor
+    ref_authors:
+    - McLaren W
+    - Gil L
+    - Hunt SE
+    - Riat HS
+    - Ritchie GRS
+    - Thormann A
+    - Flicek P
+    - Cunningham F
+    ref_publication_year: 2016
+    ref_journal: Genome Biology
+
+- id: B2AI_STANDARD:1751
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:33
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: minimap2, a pairwise aligner for genomic and spliced nucleotide sequences
+  formal_specification: https://github.com/lh3/minimap2
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: minimap2
+  purpose_detail: minimap2 is a pairwise aligner for DNA and mRNA sequences against a
+    reference, written by Heng Li and widely used for PacBio and Oxford Nanopore long
+    reads, spliced long-read RNA alignment, assembly-to-reference alignment, and short
+    reads. It is released under the MIT license with copyright held by the Dana-Farber
+    Cancer Institute; v2.31 was the latest release on 2026-12-28. In the SMaHT pipelines
+    the PacBio HiFi genomic and Kinnex RNA-seq alignments use pbmm2 1.13.0, which wraps
+    minimap2 2.26, while the Oxford Nanopore alignment uses the Sentieon
+    reimplementation, which the documentation says corresponds to minimap2 2.26.
+  related_to:
+  - B2AI_STANDARD:1208
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1752
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:161
+  url: https://lh3.github.io/minimap2
+  publication:
+    ref_url: https://doi.org/10.1093/bioinformatics/bty191
+    ref_title: 'Minimap2: pairwise alignment for nucleotide sequences'
+    ref_authors:
+    - Li H
+    ref_publication_year: 2018
+    ref_journal: Bioinformatics
+
+- id: B2AI_STANDARD:1752
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:33
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: pbmm2, the PacBio wrapper of minimap2 for native PacBio BAM data
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: pbmm2
+  purpose_detail: pbmm2 is a PacBio wrapper around the minimap2 C API that reads and
+    writes native PacBio BAM, provides recommended parameter presets for HiFi, CCS,
+    subread, and Iso-Seq data, sorts output on the fly, and postprocesses alignments;
+    PacBio calls it the official replacement for BLASR. It is released under the
+    BSD-3-Clause-Clear license, and v26.2.0 was the latest release on 2026-12-28. The
+    SMaHT pipelines use pbmm2 1.13.0 to align and sort PacBio HiFi unaligned BAM files
+    against GRCh38, and the Kinnex long-read RNA-seq pipeline uses it with the ISOSEQ
+    preset to align full-length non-chimeric reads and clustered consensus transcripts.
+    No paper describes pbmm2.
+  related_to:
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1747
+  - B2AI_STANDARD:1751
+  - B2AI_STANDARD:1759
+  - B2AI_STANDARD:1768
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:374
+  url: https://github.com/PacificBiosciences/pbmm2
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1753
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Sniffles2, a structural variant caller for long reads
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: Sniffles2
+  purpose_detail: Sniffles2 is a structural variant caller for PacBio and Oxford
+    Nanopore long reads that calls germline, somatic, and population-level variants,
+    with a population mode for joint calling across trios and cohorts; the 2024 Nature
+    Biotechnology paper describes the detection of mosaic and population-level
+    structural variants. v2.8.1 was the latest release on 2026-12-28. SMaHT pipeline
+    release 0.3.1 pins Sniffles 2.7.2 in a MetaWorkflow that calls somatic structural
+    variants from PacBio HiFi or Nanopore CRAM files.
+  related_to:
+  - B2AI_STANDARD:1216
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1754
+  - B2AI_STANDARD:1755
+  - B2AI_STANDARD:1756
+  requires_registration: false
+  url: https://github.com/fritzsedlazeck/Sniffles
+  publication:
+    ref_url: https://doi.org/10.1038/s41587-023-02024-y
+    ref_title: Detection of mosaic and population-level structural variants with Sniffles2
+    ref_authors:
+    - Smolka M
+    - Paulin LF
+    - Grochowski CM
+    - Horner DW
+    - Mahmoud M
+    - Behera S
+    - Kalef-Ezra E
+    - Gandhi M
+    - Hong K
+    - Pehlivan D
+    - Scholz SW
+    - Carvalho CMB
+    - Proukakis C
+    - Sedlazeck FJ
+    ref_publication_year: 2024
+    ref_journal: Nature Biotechnology
+
+- id: B2AI_STANDARD:1754
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:81
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Severus, a somatic structural variant caller for long reads
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: Severus
+  purpose_detail: Severus is a structural variant caller for PacBio and Oxford Nanopore
+    long reads designed for matched tumor and normal analysis. It uses read phasing and
+    a breakpoint graph to model complex rearrangements and reports somatic and germline
+    calls. It is released under a BSD license with copyright held by the National
+    Institutes of Health, and 1.7 was the latest release on 2026-12-28. SMaHT pipeline
+    release 0.3.1 pins Severus 1.6 in a MetaWorkflow for germline and somatic variant
+    calling from PacBio or Nanopore CRAM files. The MetaWorkflow takes a single CRAM
+    input and has no matched-normal argument, unlike the tumor and normal design
+    described in the README.
+  related_to:
+  - B2AI_STANDARD:1216
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1753
+  - B2AI_STANDARD:1755
+  - B2AI_STANDARD:1756
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:67
+  url: https://github.com/KolmogorovLab/Severus
+  publication:
+    ref_url: https://doi.org/10.1038/s41587-025-02618-8
+    ref_title: Severus detects somatic structural variation and complex rearrangements in cancer genomes using long-read sequencing
+    ref_authors:
+    - Keskus AG
+    - Bryant A
+    - Ahmad T
+    - Yoo B
+    - Aganezov S
+    - Goretsky A
+    - Donmez A
+    - Lansdon LA
+    - Rodriguez I
+    - Park J
+    - Liu Y
+    - Cui X
+    - Gardner J
+    - McNulty B
+    - Sacco S
+    - Shetty J
+    - Zhao Y
+    - Tran B
+    - Narzisi G
+    - Helland A
+    - Cook DE
+    - Chang PC
+    - Kolesnikov A
+    - Carroll A
+    - Molloy EK
+    - Bi C
+    - Walter A
+    - Gibson M
+    - Pushel I
+    - Guest E
+    - Pastinen T
+    - Shafin K
+    - Miga KH
+    - Malikic S
+    - Day CP
+    - Robine N
+    - Sahinalp C
+    - Dean M
+    - Farooqi MS
+    - Paten B
+    - Kolmogorov M
+    ref_publication_year: 2025
+    ref_journal: Nature Biotechnology
+
+- id: B2AI_STANDARD:1755
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Delly, a structural variant and copy number variant caller
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: Delly
+  purpose_detail: Delly discovers, genotypes, and visualizes deletions, insertions,
+    tandem duplications, inversions, and translocations at single-nucleotide resolution,
+    and predicts copy number variants, from short-read and long-read whole genome
+    sequencing, using paired ends, split reads, and read depth. It is released under the
+    BSD-3-Clause license; v2.8.5 was the latest release on 2026-12-28. The 2012
+    Bioinformatics paper describes the original paired-end and split-read method. SMaHT
+    pipeline release 0.3.1 lists Delly 1.7.3 and includes two MetaWorkflows, one for
+    short-read and one for PacBio and Nanopore long-read structural variant calling.
+  related_to:
+  - B2AI_STANDARD:1216
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1753
+  - B2AI_STANDARD:1754
+  - B2AI_STANDARD:1756
+  requires_registration: false
+  url: https://github.com/dellytools/delly
+  publication:
+    ref_url: https://doi.org/10.1093/bioinformatics/bts378
+    ref_title: 'DELLY: structural variant discovery by integrated paired-end and split-read analysis'
+    ref_authors:
+    - Rausch T
+    - Zichner T
+    - Schlattl A
+    - Stütz AM
+    - Benes V
+    - Korbel JO
+    ref_publication_year: 2012
+    ref_journal: Bioinformatics
+
+- id: B2AI_STANDARD:1756
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: kanpig, a k-mer based structural variant genotyper for long reads
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: kanpig
+  purpose_detail: kanpig (Kmer Analysis of Pileups for Genotyping) genotypes structural
+    variants from long-read alignments by scoring k-mers from read pileups against paths
+    through a variant graph, and can build a compact pileup index from a BAM file. It is
+    released under the MIT license; v2.0.2 was the latest release on 2026-12-28. SMaHT
+    pipeline release 0.3.1 pins kanpig 1.1.0 in a MetaWorkflow that generates genomic
+    pileup files from PacBio or Nanopore CRAM files.
+  related_to:
+  - B2AI_STANDARD:1216
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1753
+  - B2AI_STANDARD:1754
+  - B2AI_STANDARD:1755
+  requires_registration: false
+  url: https://github.com/ACEnglish/kanpig
+  publication:
+    ref_url: https://doi.org/10.1038/s41467-025-58577-w
+    ref_title: K-mer analysis of long-read alignment pileups for structural variant genotyping
+    ref_authors:
+    - English AC
+    - Cunial F
+    - Metcalf GA
+    - Gibbs RA
+    - Sedlazeck FJ
+    ref_publication_year: 2025
+    ref_journal: Nature Communications
+
+- id: B2AI_STANDARD:1757
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: longcallD, a joint caller for small, structural, and mosaic variants from long reads
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: longcallD
+  purpose_detail: longcallD calls and phases small variants, structural variants, and
+    mosaic variants jointly from PacBio and Oxford Nanopore long reads. It is released
+    under the MIT license, its latest tag on 2026-12-28 was v0.0.12, and it is described
+    in a 2026 bioRxiv preprint. SMaHT pipeline release 0.3.1 pins longcallD 0.0.8. It is
+    the long-read caller in the SmahtSNV mosaic SNV pipeline, run on PacBio data only,
+    because the pipeline documentation reports higher false-positive rates for
+    Nanopore-based SNV calls.
+  related_to:
+  - B2AI_STANDARD:1210
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1758
+  requires_registration: false
+  url: https://github.com/yangao07/longcallD
+  publication:
+    ref_url: https://doi.org/10.64898/2026.03.20.713111
+    ref_title: 'LongcallD: joint calling and phasing of small, structural and mosaic variants from long reads'
+    ref_authors:
+    - Gao Y
+    - Liao WW
+    - Qin Q
+    - Hall IM
+    - Li H
+    ref_publication_year: 2026
+    ref_journal: bioRxiv
+
+- id: B2AI_STANDARD:1758
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: RUFUS, a k-mer based variant caller that compares subject and control samples
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: RUFUS
+  purpose_detail: RUFUS is a k-mer based variant caller from the Marth lab at the
+    University of Utah that detects variants from k-mers found in a subject sample but
+    not in control samples, with a reference genome used to place the calls. The GitHub
+    repository has no license file and no releases, and no paper describing RUFUS was
+    found. SMaHT pipeline release 0.3.1 lists RUFUS d1.1.7, and the SmahtSNV mosaic SNV
+    pipeline runs it in single-sample mode with a panel of normals approach as one of
+    its three short-read callers.
+  related_to:
+  - B2AI_STANDARD:1210
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1757
+  requires_registration: false
+  url: https://github.com/jandrewrfarrell/RUFUS
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1759
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:23
+  - B2AI_TOPIC:33
+  - B2AI_TOPIC:34
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: PacBio Iso-Seq tools for full-length transcript isoform analysis
+  formal_specification: https://github.com/PacificBiosciences/IsoSeq
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: Iso-Seq
+  purpose_detail: Iso-Seq is the PacBio software package for identifying full-length
+    transcript isoforms from PacBio long-read RNA sequencing, including Kinnex data. It
+    combines existing tools with new clustering methods. Version 3.4 added UMI and cell
+    barcode deduplication, and version 4.0 added the cluster2 tool for clustering
+    hundreds of millions of HiFi reads. The same tools power the Iso-Seq application in
+    SMRT Link. It is released under the BSD-3-Clause-Clear license, with v26.2.0 the
+    latest release on 2026-12-28 and documentation at isoseq.how. SMaHT pipeline release
+    0.3.1 pins IsoSeq 4.2.0 in the Kinnex long-read RNA-seq pipeline, which uses isoseq
+    cluster2 to cluster full-length non-chimeric reads into consensus transcripts. No
+    paper describes the package.
+  related_to:
+  - B2AI_STANDARD:1700
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1752
+  - B2AI_STANDARD:1760
+  - B2AI_STANDARD:1768
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:374
+  url: https://isoseq.how/
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1760
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:23
+  - B2AI_TOPIC:33
+  - B2AI_TOPIC:34
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Pigeon, the PacBio transcript classification and filtering toolkit
+  formal_specification: https://github.com/PacificBiosciences/pigeon
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: Pigeon
+  purpose_detail: Pigeon is the PacBio transcript toolkit that classifies collapsed
+    long-read isoforms against a reference annotation by their splice junctions and
+    structure, and filters likely artifacts. It is released under the BSD-3-Clause-Clear
+    license, with v26.2.0 the latest release on 2026-12-28 and documentation at
+    isoseq.how. SMaHT pipeline release 0.3.1 pins Pigeon 1.3.0 in the Kinnex long-read
+    RNA-seq pipeline, where it classifies collapsed isoforms against a reference GTF
+    annotation and filters potential artifacts, and the portal registers Pigeon index
+    formats for GTF, GFF, and BED files. No paper describes Pigeon.
+  related_to:
+  - B2AI_STANDARD:135
+  - B2AI_STANDARD:1700
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1759
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:374
+  url: https://isoseq.how/classification/pigeon.html
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1761
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: NanoPlot, plotting and summary statistics for long-read sequencing data
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: NanoPlot
+  purpose_detail: NanoPlot produces plots and a NanoStats summary and an HTML report for
+    long-read sequencing data, from compressed FASTQ, sorted BAM, or basecaller
+    sequencing summary files. It is released under the MIT license, with v1.48.0 the
+    latest release on 2026-12-28. It is part of the NanoPack suite, which the 2023
+    Bioinformatics paper on NanoPack2 describes. SMaHT pipeline release 0.3.1 pins
+    NanoPlot 1.44.1 in the long-read FASTQ quality control MetaWorkflow.
+  related_to:
+  - B2AI_STANDARD:1263
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1762
+  requires_registration: false
+  url: https://github.com/wdecoster/NanoPlot
+  publication:
+    ref_url: https://doi.org/10.1093/bioinformatics/btad311
+    ref_title: 'NanoPack2: population-scale evaluation of long-read sequencing data'
+    ref_authors:
+    - De Coster W
+    - Rademakers R
+    ref_publication_year: 2023
+    ref_journal: Bioinformatics
+
+- id: B2AI_STANDARD:1762
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: mosdepth, fast depth of coverage calculation for BAM and CRAM files
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: mosdepth
+  purpose_detail: mosdepth computes depth of sequencing coverage from BAM or CRAM files,
+    per base, as mean depth per window or per region of a BED file, and as cumulative
+    coverage distributions, for whole genome, exome, and targeted sequencing. It is
+    released under the MIT license, with v0.3.15 the latest release on 2026-12-28. SMaHT
+    pipeline release 0.3.1 pins mosdepth 0.3.9 in the short-read and long-read BAM
+    quality control MetaWorkflows.
+  related_to:
+  - B2AI_STANDARD:1255
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1764
+  requires_registration: false
+  url: https://github.com/brentp/mosdepth
+  publication:
+    ref_url: https://doi.org/10.1093/bioinformatics/btx699
+    ref_title: 'Mosdepth: quick coverage calculation for genomes and exomes'
+    ref_authors:
+    - Pedersen BS
+    - Quinlan AR
+    ref_publication_year: 2017
+    ref_journal: Bioinformatics
+
+- id: B2AI_STANDARD:1763
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:69
+  - B2AI_TOPIC:72
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Kraken 2, a k-mer based taxonomic sequence classifier
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: Kraken 2
+  purpose_detail: Kraken 2 assigns taxonomic labels to sequencing reads by matching
+    k-mer minimizers against a reference database. It is a rewrite of Kraken 1 and is
+    not backward compatible with it. It is released under the MIT license; the latest
+    release on 2026-12-28 was v2.18.0-RC2, a release candidate. SMaHT pipeline release
+    0.3.1 pins Kraken2 2.1.3 in the short-read, Illumina, and long-read FASTQ quality
+    control MetaWorkflows, where it classifies reads against a Kraken2 database as a
+    quality check.
+  related_to:
+  - B2AI_STANDARD:1263
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1761
+  requires_registration: false
+  url: https://github.com/DerrickWood/kraken2
+  publication:
+    ref_url: https://doi.org/10.1186/s13059-019-1891-0
+    ref_title: Improved metagenomic analysis with Kraken 2
+    ref_authors:
+    - Wood DE
+    - Lu J
+    - Langmead B
+    ref_publication_year: 2019
+    ref_journal: Genome Biology
+
+- id: B2AI_STANDARD:1764
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: VerifyBamID2, ancestry-agnostic estimation of DNA sample contamination
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: VerifyBamID2
+  purpose_detail: VerifyBamID2 estimates the level of DNA contamination between samples
+    from sequence reads, modeling genetic ancestry so that the estimate does not depend
+    on knowing the population allele frequencies of the sample. It is released under the
+    MIT license per its README, with v2.1.0 the latest release on 2026-12-28. SMaHT
+    pipeline release 0.3.1 pins VerifyBamID2 2.0.1 in the short-read and long-read BAM
+    quality control MetaWorkflows, and the portal registers its resource format.
+  related_to:
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1762
+  - B2AI_STANDARD:1765
+  requires_registration: false
+  url: https://github.com/Griffan/VerifyBamID
+  publication:
+    ref_url: https://doi.org/10.1101/gr.246934.118
+    ref_title: Ancestry-agnostic estimation of DNA sample contamination from sequence reads
+    ref_authors:
+    - Zhang F
+    - Flickinger M
+    - Taliun SAG
+    - InPSYght Psychiatric Genetics Consortium
+    - Abecasis GR
+    - Scott LJ
+    - McCaroll SA
+    - Pato CN
+    - Boehnke M
+    - Kang HM
+    ref_publication_year: 2020
+    ref_journal: Genome Research
+
+- id: B2AI_STANDARD:1765
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Somalier, sample identity and relatedness checks from sequencing data
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: Somalier
+  purpose_detail: Somalier extracts genotypes at informative polymorphic sites from BAM,
+    CRAM, VCF, or GVCF files into small sketches and compares them to evaluate
+    relatedness and sample identity, which catches mismatched samples and sample swaps.
+    It is released under the MIT license, with v0.3.7 the latest release on 2026-12-28.
+    SMaHT pipeline release 0.3.1 pins Somalier 0.2.19 in the sample identity check
+    MetaWorkflow, and the portal registers its sketch format.
+  related_to:
+  - B2AI_STANDARD:1745
+  - B2AI_STANDARD:1764
+  requires_registration: false
+  url: https://github.com/brentp/somalier
+  publication:
+    ref_url: https://doi.org/10.1186/s13073-020-00761-2
+    ref_title: 'Somalier: rapid relatedness estimation for cancer and germline studies using efficient genome sketches'
+    ref_authors:
+    - Pedersen BS
+    - Bhetariya PJ
+    - Brown J
+    - Kravitz SN
+    - Marth G
+    - Jensen RL
+    - Bronner MP
+    - Underhill HR
+    - Quinlan AR
+    ref_publication_year: 2020
+    ref_journal: Genome Medicine
+
+- id: B2AI_STANDARD:1766
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: fastp, an all-in-one FASTQ preprocessor and quality control tool
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: fastp
+  purpose_detail: fastp performs quality control and preprocessing of FASTQ data in one
+    pass, including adapter trimming, per-read quality cutting, low-complexity
+    filtering, polyG and polyX tail trimming, and UMI processing; its README says it is
+    designed for short reads. It is released under the MIT license, with v1.4.0 the
+    latest release on 2026-12-28. SMaHT pipeline release 0.3.1 pins fastp 0.23.2 to
+    remove read pairs containing polyG artifacts from Illumina reads during FASTQ
+    preprocessing.
+  related_to:
+  - B2AI_STANDARD:111
+  - B2AI_STANDARD:1263
+  - B2AI_STANDARD:1745
+  requires_registration: false
+  url: https://github.com/OpenGene/fastp
+  publication:
+    ref_url: https://doi.org/10.1093/bioinformatics/bty560
+    ref_title: 'fastp: an ultra-fast all-in-one FASTQ preprocessor'
+    ref_authors:
+    - Chen S
+    - Zhou Y
+    - Chen Y
+    - Gu J
+    ref_publication_year: 2018
+    ref_journal: Bioinformatics
+
+- id: B2AI_STANDARD:1767
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:35
+  - B2AI_TOPIC:60
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: BCFtools, utilities for variant calling and for manipulating VCF and BCF files
+  formal_specification: https://github.com/samtools/bcftools
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: BCFtools
+  purpose_detail: BCFtools is the samtools project toolkit for variant calling and for
+    viewing, filtering, normalizing, merging, annotating, and querying VCF and BCF
+    files. It is available under a choice of the MIT/Expat license or the GPL, with
+    release 1.25 the latest on 2026-12-28, and the 2021 GigaScience paper covers both
+    SAMtools and BCFtools. SMaHT pipeline release 0.3.1 pins Bcftools 1.23. The SmahtSNV
+    filter uses it to keep calls marked PASS and to left-align, split multiallelic
+    sites, and normalize variants, and other calling steps use it to concatenate and
+    subset VCFs.
+  related_to:
+  - B2AI_STANDARD:291
+  - B2AI_STANDARD:299
+  - B2AI_STANDARD:1255
+  - B2AI_STANDARD:1745
+  requires_registration: false
+  url: https://samtools.github.io/bcftools/
+  publication:
+    ref_url: https://doi.org/10.1093/gigascience/giab008
+    ref_title: Twelve years of SAMtools and BCFtools
+    ref_authors:
+    - Danecek P
+    - Bonfield JK
+    - Liddle J
+    - Marshall J
+    - Ohan V
+    - Pollard MO
+    - Whitwham A
+    - Keane T
+    - McCarthy SA
+    - Davies RM
+    - Li H
+    ref_publication_year: 2021
+    ref_journal: GigaScience
+
+- id: B2AI_STANDARD:1768
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - fileformat
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:54
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: PacBio BAM, the PacBio conventions for BAM files and the bam.pbi index
+  has_relevant_organization:
+  - B2AI_ORG:372
+  is_open: true
+  name: PacBio BAM
+  purpose_detail: PacBio BAM is the PacBio specification for storing raw and aligned
+    PacBio reads in BAM files. Files remain fully compatible with the SAM/BAM
+    specification, and the PacBio document defines how PacBio-specific information is
+    encoded through BAM extension mechanisms, such as read groups, read name
+    conventions, HiFi per-base kinetics tags, and base modification tags. Specification
+    version 5.0.0 is the one described in the PacBioFileFormats 13.1.0 documentation,
+    and conforming files carry pb:5.0.0 in the header. A companion bam.pbi index stores
+    per-read identifying information and summary statistics for fast lookup, replacing
+    the index table of the older cmp.h5 format. The pbbam C++ library that implemented
+    the format is archived on GitHub, last pushed in August 2023. The SMaHT portal
+    registers the bam.pbi index format, and the SMaHT PacBio HiFi and Kinnex pipelines
+    take unaligned PacBio BAM files as input and align them with pbmm2.
+  related_to:
+  - B2AI_STANDARD:22
+  - B2AI_STANDARD:273
+  - B2AI_STANDARD:1752
+  - B2AI_STANDARD:1759
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:374
+  url: https://pacbiofileformats.readthedocs.io/en/latest/BAM.html
   publication:
     ref_url: ''
