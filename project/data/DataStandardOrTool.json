@@ -666,7 +666,7 @@
         "B2AI_TOPIC:55"
       ],
       "has_training_resource": [
-        "B2AI_STANDARD:1047"
+        "B2AI_STANDARD:965"
       ],
       "purpose_detail": "The BAI (BAM Index) format is a specialized binary index file that enables rapid random access to sequence alignments stored in BAM (Binary Alignment Map) files without needing to scan through the entire file. BAI index files are generated from BAM files and store information about the physical locations of alignment records within the BAM file, enabling quick lookup and retrieval of alignments for specific genomic regions. The index structure divides the BAM file into fixed-size blocks and maintains coordinate mappings that allow bioinformatics software to jump directly to relevant alignments for a given chromosome and genomic position. BAI indexing is essential for processing large genomic datasets efficiently, as BAM files containing whole-genome sequencing data can exceed hundreds of gigabytes, making sequential scanning impractical for most analysis tasks. Standard bioinformatics tools including samtools, htslib, GATK, and genome browsers rely on BAI indices to enable interactive exploration and rapid analysis of large sequencing datasets. BAI index files follow the standardized format defined in the SAM/BAM specification maintained by the Sequence Alignment/Map (SAM) format specification group and GA4GH standards committees. The compact binary structure of BAI files minimizes disk space requirements while providing microsecond-level access times for genomic region queries. In biomedical data science and machine learning contexts, BAI indexing enables efficient data loading and preprocessing of genomic datasets for training machine learning models, developing variant discovery algorithms, and creating genomic analysis pipelines. The standardized indexing format enables seamless integration with diverse bioinformatics tools and enables parallel processing of large-scale genomic datasets by enabling multiple computational processes to simultaneously access different genomic regions. Real-world applications include clinical genomics laboratories that use BAI indices to rapidly retrieve and analyze alignments for specific genes associated with disease; research consortia conducting population-scale genomic studies that rely on BAI indexing to efficiently process exabytes of sequencing data; and genome browsers and visualization tools that use BAI indices to enable interactive exploration of genomic alignments. Integration with cloud storage systems and parallel computing frameworks enables BAI-indexed genomic data to be analyzed efficiently in distributed computing environments, supporting large-scale precision medicine and population genomics initiatives.",
       "is_open": true,
@@ -12833,7 +12833,6 @@
         "B2AI_STANDARD:844",
         "B2AI_STANDARD:937",
         "B2AI_STANDARD:1064",
-        "B2AI_STANDARD:1103",
         "B2AI_STANDARD:1114",
         "B2AI_STANDARD:1115"
       ],
@@ -29326,8 +29325,7 @@
         "B2AI_ORG:115"
       ],
       "has_training_resource": [
-        "B2AI_STANDARD:958",
-        "B2AI_STANDARD:1076"
+        "B2AI_STANDARD:958"
       ],
       "purpose_detail": "The UMLS Metathesaurus is a comprehensive, machine-readable database of biomedical terminology and semantic relationships integrating concepts from 200+ source vocabularies including SNOMED CT, ICD codes, MeSH, LOINC, RxNorm, and disease/drug databases. The Metathesaurus provides unified representation of biomedical concepts enabling standardized mapping between different nomenclatures used by healthcare systems, research databases, and clinical applications. Each concept includes multiple preferred and synonym terms, concept relationships (hierarchical, associative, semantic types), and cross-references to source vocabularies. Applications include clinical NLP where Metathesaurus enables normalization of biomedical entity mentions in clinical notes; automated phenotyping where standardized concept mapping identifies patient cohorts; knowledge graph construction integrating clinical data with biomedical knowledge; machine learning for clinical outcome prediction where standardized terminology improves model generalization; clinical decision support where UMLS concepts structure evidence integration; interoperability systems where UMLS mappings enable translation between healthcare systems using different coding schemes; and biomedical literature mining where standardized terminology guides information extraction. The National Library of Medicine maintains UMLS ensuring continuous incorporation of emerging medical terminology and validation through expert curation. UMLS adoption across major healthcare IT systems, research platforms, and NLP tools makes it the standard reference for biomedical concept normalization globally. Real-world applications span clinical practice, research, public health, and precision medicine leveraging UMLS semantic normalization for improved data quality and analytical accuracy.",
       "is_open": true,
@@ -30837,8 +30835,7 @@
         "B2AI_ORG:138"
       ],
       "has_training_resource": [
-        "B2AI_STANDARD:959",
-        "B2AI_STANDARD:1101"
+        "B2AI_STANDARD:959"
       ],
       "purpose_detail": "Amazon Web Services (AWS) is the world's most comprehensive and broadly adopted cloud computing platform, providing 200+ fully managed services spanning compute (EC2, Lambda serverless), storage (S3 object storage, EBS block storage, EFS file systems), databases (RDS, DynamoDB, Redshift), networking (VPC, CloudFront CDN), machine learning (SageMaker, Bedrock, Rekognition), analytics (EMR, Athena, Kinesis), security (IAM, KMS, CloudHSM), and application integration (SQS, SNS, EventBridge) across 38 geographic regions with 120 availability zones globally. Launched in 2006, AWS pioneered the Infrastructure-as-a-Service (IaaS) model, transforming IT economics by offering pay-as-you-go pricing, elastic scalability, and eliminating upfront capital expenditures for hardware, enabling organizations from startups to enterprises to access enterprise-grade infrastructure previously available only to large corporations. AWS's compute offerings range from general-purpose EC2 instances for traditional workloads to specialized instance types optimized for memory-intensive applications (R-series), compute-intensive HPC (C-series, Hpc7a), GPU-accelerated deep learning (P5, G5, Trn1 with AWS Trainium/Inferentia chips), and serverless Lambda functions billed per millisecond execution time. The platform's storage hierarchy includes S3 for durable object storage with 99.999999999% durability, S3 Glacier for archival with retrieval SLAs from minutes to hours, EBS for low-latency block storage attached to EC2 instances, and EFS for scalable shared file systems supporting concurrent access across thousands of compute nodes. AWS's managed database services eliminate operational overhead of patching, backups, and replication, offering relational databases (Amazon RDS for MySQL, PostgreSQL, Oracle, SQL Server; Amazon Aurora with MySQL/PostgreSQL compatibility), NoSQL databases (DynamoDB for key-value, DocumentDB for MongoDB workloads), graph databases (Neptune), time-series databases (Timestream), and data warehouses (Redshift) with columnar storage for OLAP queries on petabyte-scale datasets. For AI/ML workloads, AWS SageMaker provides end-to-end ML lifecycle management with built-in algorithms, Jupyter notebooks, distributed training across GPU clusters, hyperparameter tuning, model deployment to real-time/batch inference endpoints, and MLOps capabilities (model registry, monitoring, CI/CD pipelines). AWS Bedrock offers access to foundation models from AI21 Labs, Anthropic, Cohere, Meta, Stability AI, and Amazon Titan via unified API with retrieval-augmented generation (RAG) capabilities connecting models to enterprise data in S3 or knowledge bases. The platform's security model includes IAM for fine-grained access control with role-based policies, KMS for encryption key management, CloudHSM for FIPS 140-2 Level 3 hardware security modules, AWS Shield for DDoS protection, GuardDuty for threat detection, and comprehensive compliance certifications (SOC 1/2/3, PCI-DSS, HIPAA, FedRAMP, ISO 27001) enabling deployment of regulated workloads. AWS supports hybrid cloud architectures through AWS Outposts (on-premises hardware running AWS services), AWS Direct Connect (dedicated network connections bypassing public internet), and Storage Gateway (seamless cloud-extension of on-premises storage), enabling gradual cloud migrations and latency-sensitive edge computing scenarios. For AI/ML infrastructure in Bridge2AI and biomedical research, AWS provides scalable compute for genome sequencing analysis (AWS Batch, EC2 Spot instances), secure storage for HIPAA-compliant patient data (S3 with server-side encryption, VPC endpoints preventing internet exposure), managed databases for clinical trial data (RDS with automated backups, multi-AZ high availability), federated learning frameworks (AWS HealthLake for FHIR-based interoperability), and specialized AI services for medical imaging analysis (AWS HealthImaging, Amazon Rekognition Custom Labels), accelerating research workflows while maintaining data privacy, auditability, and compliance with healthcare regulations.",
       "is_open": false,
@@ -43122,7 +43119,7 @@
       "id": "B2AI_STANDARD:959",
       "category": "B2AI_STANDARD:TrainingProgram",
       "name": "AWS Digital Training",
-      "description": "AWS Digital Training",
+      "description": "AWS digital training catalog for cloud services and infrastructure",
       "contributor_name": "Harry Caufield",
       "contributor_github_name": "caufieldjh",
       "contributor_orcid": "ORCID:0000-0001-5705-7831",
@@ -45341,26 +45338,6 @@
       }
     },
     {
-      "id": "B2AI_STANDARD:1047",
-      "category": "B2AI_STANDARD:TrainingProgram",
-      "name": "Hands-on: Mapping",
-      "description": "Galaxy hands-on tutorial covering mapping workflows that generate and use BAI indexes",
-      "contributor_name": "Harry Caufield",
-      "contributor_github_name": "caufieldjh",
-      "contributor_orcid": "ORCID:0000-0001-5705-7831",
-      "concerns_data_topic": [
-        "B2AI_TOPIC:12",
-        "B2AI_TOPIC:52"
-      ],
-      "purpose_detail": "This Galaxy training tutorial walks through short-read alignment, BAM generation, and downstream visualization steps that rely on the associated BAI index files for efficient access.",
-      "is_open": true,
-      "requires_registration": false,
-      "url": "https://training.galaxyproject.org/training-material/topics/sequence-analysis/tutorials/mapping/tutorial.html",
-      "publication": {
-        "ref_url": ""
-      }
-    },
-    {
       "id": "B2AI_STANDARD:1048",
       "category": "B2AI_STANDARD:TrainingProgram",
       "name": "BEL tutorials",
@@ -45955,27 +45932,6 @@
       }
     },
     {
-      "id": "B2AI_STANDARD:1076",
-      "category": "B2AI_STANDARD:TrainingProgram",
-      "name": "Unified Medical Language System (UMLS) Basics",
-      "description": "NLM online learning course introducing the UMLS Metathesaurus and related resources",
-      "contributor_name": "Harry Caufield",
-      "contributor_github_name": "caufieldjh",
-      "contributor_orcid": "ORCID:0000-0001-5705-7831",
-      "concerns_data_topic": [
-        "B2AI_TOPIC:53",
-        "B2AI_TOPIC:4",
-        "B2AI_TOPIC:52"
-      ],
-      "purpose_detail": "This NLM online learning course introduces the UMLS Metathesaurus, Semantic Network, and associated terminology services for biomedical concept mapping.",
-      "is_open": true,
-      "requires_registration": false,
-      "url": "https://www.nlm.nih.gov/research/umls/new_users/online_learning/index.html",
-      "publication": {
-        "ref_url": ""
-      }
-    },
-    {
       "id": "B2AI_STANDARD:1077",
       "category": "B2AI_STANDARD:TrainingProgram",
       "name": "BioPortal Tutorial Slides",
@@ -46483,26 +46439,6 @@
       }
     },
     {
-      "id": "B2AI_STANDARD:1101",
-      "category": "B2AI_STANDARD:TrainingProgram",
-      "name": "Learn AWS online with AWS Skill Builder - Digital Training",
-      "description": "AWS digital training catalog for cloud services and infrastructure",
-      "contributor_name": "Harry Caufield",
-      "contributor_github_name": "caufieldjh",
-      "contributor_orcid": "ORCID:0000-0001-5705-7831",
-      "concerns_data_topic": [
-        "B2AI_TOPIC:52",
-        "B2AI_TOPIC:61"
-      ],
-      "purpose_detail": "This AWS training catalog provides self-paced courses for core cloud services, architecture, security, analytics, and platform administration.",
-      "is_open": true,
-      "requires_registration": true,
-      "url": "https://aws.amazon.com/training/digital/",
-      "publication": {
-        "ref_url": ""
-      }
-    },
-    {
       "id": "B2AI_STANDARD:1102",
       "category": "B2AI_STANDARD:TrainingProgram",
       "name": "Google Cloud Training Resources",
@@ -46518,27 +46454,6 @@
       "is_open": true,
       "requires_registration": true,
       "url": "https://cloud.google.com/learn/training",
-      "publication": {
-        "ref_url": ""
-      }
-    },
-    {
-      "id": "B2AI_STANDARD:1103",
-      "category": "B2AI_STANDARD:TrainingProgram",
-      "name": "2019 Tutorials - OMOP Common Data Model and Standardized Vocabularies",
-      "description": "OHDSI tutorial on OMOP CDM and standardized vocabularies",
-      "contributor_name": "Harry Caufield",
-      "contributor_github_name": "caufieldjh",
-      "contributor_orcid": "ORCID:0000-0001-5705-7831",
-      "concerns_data_topic": [
-        "B2AI_TOPIC:4",
-        "B2AI_TOPIC:9",
-        "B2AI_TOPIC:52"
-      ],
-      "purpose_detail": "This OHDSI tutorial resource covers the OMOP Common Data Model and standardized vocabulary concepts used in observational health data harmonization.",
-      "is_open": true,
-      "requires_registration": false,
-      "url": "https://www.ohdsi.org/2019-tutorials-omop-common-data-model-and-standardized-vocabularies/",
       "publication": {
         "ref_url": ""
       }
