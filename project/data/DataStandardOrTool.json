@@ -81371,7 +81371,7 @@
       "has_relevant_organization": [
         "B2AI_ORG:197"
       ],
-      "purpose_detail": "The SenNet Data Sharing Portal is the public repository and analysis platform of the Cellular Senescence Network, an NIH Common Fund program that maps senescent cells across human and mouse tissues and across the lifespan. Unlike most CFDE atlas programs it holds both human and mouse data. A query of the SenNet Search API without logging in, on 2026-12-27, returned 5,524 published primary datasets (3,151 from human and 2,373 from mouse sources) of 22 dataset types, from samples annotated with 20 UBERON organ codes, and 1,261 registered sources (621 human, 640 mouse). Of those primary datasets 4,836 were public and 688, which contain human genetic sequence, were protected. Dataset types include histology, RNA-seq, ATAC-seq, 10x Multiome, LC-MS, PhenoCycler, CyTOF, and spatial transcriptomics such as Visium, Xenium, GeoMx, and CosMx. The portal is built and run by the Consortium Organization and Data Coordination Center (CODCC) on the software stack shared with HuBMAP. Its RESTful Entity, Ingest, Search, UUID, and Ontology APIs sit behind the portal, the Entity, Ingest, Search, and Ontology APIs are registered with SmartAPI, and the Ontology API serves the HuBMAP/SenNet instance of UBKG, which includes a SenNet application ontology. Every entity has a human-readable SenNet ID of the form SNT123.ABCD.456 and a 32-digit hexadecimal UUID, and published datasets and collections get a DOI built from the SenNet ID. Entities form a provenance graph of Sources (human or mouse), Samples (organ, block, section, suspension), and Datasets (primary, centrally processed, multi-assay components, and lab processed). Most assay metadata and directory specifications are the HuBMAP ones, checked with the CEDAR Metadata Spreadsheet Validator, but SenNet publishes its own Source, murine Source (version 2), and sample block, section, and suspension templates, and human clinical metadata go through a secure Globus endpoint and the University of Pittsburgh Honest Broker workflow. Data providers publish case selection, sample preparation, and assay protocols in the SenNet Method Development Community on protocols.io and cite their DOIs in metadata. Human tissue blocks must be registered in 3D with the Human Reference Atlas RUI, and a SenNet instance of the EUI shows them in the reference body. The SenNet Portal preprint (posted 2026-02-10) says data are stored and processed on premises at the University of Pittsburgh and in AWS, that Globus Auth controls access to non-public APIs and data, that all data download through Globus, and that uniform pipelines, one per assay type, use Salmon and Scanpy for sc/snRNA-seq, ArchR for scATAC-seq, and SPRM after image segmentation, with Vitessce views and Azimuth among the cell type annotation tools. The external data use policy says open data will be released under a permissive license such as CC BY 4.0 and that controlled access applies only to raw DNA and RNA sequencing data, granted by an NIH Data Access Committee. Protected data reach consortium members through Globus, and the portal code (portal-ui, checked 2026-12-27) tells non-members that these data are not yet available through dbGaP but will be soon. SenNet has submitted C2M2 packages to the CFDE about once a quarter since December 2024, most recently on 2026-12-08. On 2026-12-27 the portal carried a banner saying the repository was under review for potential modification in compliance with Administration directives.",
+      "purpose_detail": "The SenNet Data Sharing Portal is the public repository and analysis platform of the Cellular Senescence Network, an NIH Common Fund program that maps senescent cells across human and mouse tissues and across the lifespan. Unlike most CFDE atlas programs it holds both human and mouse data. A query of the SenNet Search API without logging in, on 2026-12-27, returned 5,524 published primary datasets (3,151 from human and 2,373 from mouse sources) of 22 dataset types, from samples annotated with 20 UBERON organ codes, and 1,261 registered sources (621 human, 640 mouse). Of those primary datasets 4,836 were public and 688, which contain human genetic sequence, were protected. Dataset types include histology, RNA-seq, ATAC-seq, 10x Multiome, LC-MS, PhenoCycler, CyTOF, and spatial transcriptomics such as Visium, Xenium, GeoMx, and CosMx. The portal is built and run by the Consortium Organization and Data Coordination Center (CODCC) on the software stack shared with HuBMAP. Its RESTful Entity, Ingest, Search, UUID, and Ontology APIs sit behind the portal, the Entity, Ingest, Search, and Ontology APIs are registered with SmartAPI, and the Ontology API serves the HuBMAP/SenNet instance of UBKG, which includes a SenNet application ontology. The SenNet documentation also describes the Command-Line Transfer tool (sennet-clt, installed from the atlas-consortia-clt package of the X Atlas Consortia clt repository), which downloads files and directories listed in a manifest of SenNet IDs and paths through Globus Connect Personal and requires a SenNet account. Every entity has a human-readable SenNet ID of the form SNT123.ABCD.456 and a 32-digit hexadecimal UUID, and published datasets and collections get a DOI built from the SenNet ID. Entities form a provenance graph of Sources (human or mouse), Samples (organ, block, section, suspension), and Datasets (primary, centrally processed, multi-assay components, and lab processed). Most assay metadata and directory specifications are the HuBMAP ones, checked with the CEDAR Metadata Spreadsheet Validator, but SenNet publishes its own Source, murine Source (version 2), and sample block, section, and suspension templates, and human clinical metadata go through a secure Globus endpoint and the University of Pittsburgh Honest Broker workflow. Data providers publish case selection, sample preparation, and assay protocols in the SenNet Method Development Community on protocols.io and cite their DOIs in metadata. Human tissue blocks must be registered in 3D with the Human Reference Atlas RUI, and a SenNet instance of the EUI shows them in the reference body. The SenNet Portal preprint (posted 2026-02-10) says data are stored and processed on premises at the University of Pittsburgh and in AWS, that Globus Auth controls access to non-public APIs and data, that all data download through Globus, and that uniform pipelines, one per assay type, use Salmon and Scanpy for sc/snRNA-seq, ArchR for scATAC-seq, and SPRM after image segmentation, with Vitessce views and Azimuth among the cell type annotation tools. The external data use policy says open data will be released under a permissive license such as CC BY 4.0 and that controlled access applies only to raw DNA and RNA sequencing data, granted by an NIH Data Access Committee. Protected data reach consortium members through Globus, and the portal code (portal-ui, checked 2026-12-27) tells non-members that these data are not yet available through dbGaP but will be soon. SenNet has submitted C2M2 packages to the CFDE about once a quarter since December 2024, most recently on 2026-12-08. On 2026-12-27 the portal carried a banner saying the repository was under review for potential modification in compliance with Administration directives.",
       "is_open": true,
       "requires_registration": false,
       "url": "https://data.sennetconsortium.org/",
@@ -81489,7 +81489,8 @@
       "description": "SenNet recommendations for detecting senescent cells in different tissues",
       "related_to": [
         "B2AI_STANDARD:1734",
-        "B2AI_STANDARD:1735"
+        "B2AI_STANDARD:1735",
+        "B2AI_STANDARD:1738"
       ],
       "contributor_name": "Harry Caufield",
       "contributor_github_name": "caufieldjh",
@@ -81650,6 +81651,311 @@
       "responsible_organization": [
         "B2AI_ORG:197",
         "B2AI_ORG:370"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1738",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "BiomarkerKB",
+      "description": "BiomarkerKB, a CFDE knowledgebase of harmonized biomarker and condition associations",
+      "related_to": [
+        "B2AI_STANDARD:25",
+        "B2AI_STANDARD:26",
+        "B2AI_STANDARD:187",
+        "B2AI_STANDARD:467",
+        "B2AI_STANDARD:563",
+        "B2AI_STANDARD:1190",
+        "B2AI_STANDARD:1655",
+        "B2AI_STANDARD:1736",
+        "B2AI_STANDARD:1739",
+        "B2AI_STANDARD:1740",
+        "B2AI_STANDARD:1741"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "has_application": [
+        {
+          "id": "B2AI_APP:674",
+          "category": "B2AI:Application",
+          "name": "LLM translation of natural language questions into BiomarkerKB structured searches",
+          "description": "BiomarkerKB offers an AI-assisted query in which a large language model, OpenAI gpt-4o-mini, reads a plain-language question such as a request for protein biomarkers related to prostate cancer and turns it into a JSON payload that conforms to the internal schema of the BiomarkerKB advanced search, covering entities, conditions, biomarker types, and other attributes. A system prompt kept in the biomarker-backend-api repository guides the mapping. The payload goes to the same search endpoint the portal uses, so results come from the indexed records and not from text generated by the model, and users can open the converted parameters through Modify Search and edit them. The REST API exposes the feature as /biomarker/ai_search. The paper says the OpenAI account is configured so that queries are not used for training and are not stored beyond transient processing.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1016/j.patter.2026.101636",
+              "ref_title": "BiomarkerKB: An integrated knowledgebase supporting biomarker-centric exploration of biomedical data",
+              "ref_authors": [
+                "Masood D",
+                "Kim M",
+                "Vora J",
+                "Kahsay R",
+                "McNeely P",
+                "Kim S",
+                "Au Yeung CCH",
+                "Kulkarni S",
+                "Natale DA",
+                "Ramachandran S",
+                "Gupta S",
+                "Maurya M",
+                "Bologa CG",
+                "DeNapoli TS",
+                "Metzger VT",
+                "Kumar P",
+                "Ahmed N",
+                "Evangelista JE",
+                "Lingam N",
+                "Kelly SC",
+                "Sepulveda JL",
+                "Ma'ayan A",
+                "Silverstein J",
+                "Taylor DM",
+                "Crichton DJ",
+                "Mahabal A",
+                "Yang JJ",
+                "Lambert CG",
+                "Subramaniam S",
+                "Tiemeyer M",
+                "Ranzinger R",
+                "Mazumder R"
+              ],
+              "ref_publication_year": 2026,
+              "ref_journal": "Patterns"
+            }
+          ]
+        }
+      ],
+      "collection": [
+        "dataregistry",
+        "graphdataplatform",
+        "datavisualization",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:7",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:16",
+        "B2AI_TOPIC:17",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:35",
+        "B2AI_TOPIC:62",
+        "B2AI_TOPIC:63",
+        "B2AI_TOPIC:64",
+        "B2AI_TOPIC:75",
+        "B2AI_TOPIC:81"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:68",
+        "B2AI_ORG:369"
+      ],
+      "purpose_detail": "BiomarkerKB is a Common Fund Data Ecosystem (CFDE) knowledgebase, led from the George Washington University, that collects biomarker data from public resources and CFDE Data Coordinating Centers and harmonizes them under a single biomarker data model based on the FDA-NIH BEST definition of a biomarker. Each record joins an assessed entity (such as a gene, protein, metabolite, glycan, or chemical element) and a condition or exposure agent through a controlled phrase describing the measured change, such as increased IL6 level, and adds biomarker roles, specimens with UBERON and LOINC codes, evidence such as PubMed citations, and cross-references. Identifiers are mapped to the Disease Ontology, UBERON, UniProtKB, NCBI Gene, HGNC, LOINC, RefMet, and other resources. Sources described in the 2026 Patterns paper include ClinVar, the GWAS Catalog, CIViC, Open Targets, OncoMX, UniProtKB, EDRN, LINCS, the Metabolomics Workbench, GlyGen, and SenNet, and only resources with permissive licenses such as CC0 or CC BY 4.0 are fully integrated; more restrictive resources such as COSMIC, OncoKB, and MarkerDB are not fully integrated but are cross-referenced where possible. The paper describes data version 2.3.1 (January 24, 2026), with 205,171 unique biomarkers, 207,314 biomarker-disease associations, 118 multi-component biomarkers, and 1,166 conditions, 704 of the associations coming from SenNet senescence biomarkers, which lack a stated change and are ranked lower. The portal statistics for data version 4.3.1 (December 16, 2026, read on 2026-12-27) list 185,311 unique biomarkers, 539 multi-component biomarkers, 1,268 conditions, and 53 exposure agents; release 4.1.1 retired about 24,000 biomarkers by collapsing parent and child Disease Ontology terms. The data are licensed CC BY 4.0 and are downloadable as TSV and JSON from data.biomarkerkb.org, where every dataset has a stable identifier and a BioCompute Object documenting its processing; a Figshare snapshot holds data version 3.2.2 (June 22, 2026). A REST API needs no authentication for public queries, and a read-only Model Context Protocol server at mcp.biomarkerkb.org lets AI assistants search records and retrieve evidence. The data also form the BiomarkerKB Knowledge Graph, built in Neo4j in the CFDE Data Distillery format and integrated with the Data Distillery Knowledge Graph (more than 300,000 nodes and 1.2 million edges in the paper), with a web browser for the biomarker-only graph at biomarker-kg.maayanlab.cloud. LLM-based extraction is used with curators in the loop for a small, separately labeled share of records, including 1,788 LOINC and 567 glycan biomarkers. Software licenses differ by repository in the clinical-biomarkers GitHub organization.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://biomarkerkb.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.patter.2026.101636",
+        "ref_title": "BiomarkerKB: An integrated knowledgebase supporting biomarker-centric exploration of biomedical data",
+        "ref_authors": [
+          "Masood D",
+          "Kim M",
+          "Vora J",
+          "Kahsay R",
+          "McNeely P",
+          "Kim S",
+          "Au Yeung CCH",
+          "Kulkarni S",
+          "Natale DA",
+          "Ramachandran S",
+          "Gupta S",
+          "Maurya M",
+          "Bologa CG",
+          "DeNapoli TS",
+          "Metzger VT",
+          "Kumar P",
+          "Ahmed N",
+          "Evangelista JE",
+          "Lingam N",
+          "Kelly SC",
+          "Sepulveda JL",
+          "Ma'ayan A",
+          "Silverstein J",
+          "Taylor DM",
+          "Crichton DJ",
+          "Mahabal A",
+          "Yang JJ",
+          "Lambert CG",
+          "Subramaniam S",
+          "Tiemeyer M",
+          "Ranzinger R",
+          "Mazumder R"
+        ],
+        "ref_publication_year": 2026,
+        "ref_journal": "Patterns"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:371"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1739",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "BiomarkerKB Data Model",
+      "description": "BiomarkerKB biomarker data model, submission template, and controlled vocabularies",
+      "related_to": [
+        "B2AI_STANDARD:25",
+        "B2AI_STANDARD:187",
+        "B2AI_STANDARD:467",
+        "B2AI_STANDARD:563",
+        "B2AI_STANDARD:1738",
+        "B2AI_STANDARD:1740",
+        "B2AI_STANDARD:1741"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "collection": [
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:5",
+        "B2AI_TOPIC:7",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:17",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:54",
+        "B2AI_TOPIC:64",
+        "B2AI_TOPIC:67"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:68"
+      ],
+      "purpose_detail": "The BiomarkerKB data model, developed by the CFDE Biomarker Partnership and first applied to cancer and COVID-19 biomarkers, follows the FDA-NIH BEST definition of a biomarker and requires a change in a measurable entity linked to a condition or an exposure. Its core fields are biomarker, assessed_biomarker_entity and its identifier, condition and condition_id, and exposure_agent and exposure_agent_id. Contextual fields add specimen and specimen_id (UBERON), LOINC code, best_biomarker_role (risk, diagnostic, prognostic, monitoring, predictive, response, or safety), evidence, and evidence source. Multi-component biomarkers share one canonical identifier, and condition-specific records get second-level identifiers such as AN6278-1. The biomarker field is built from the BiomarkerKB controlled vocabularies, kept in the biomarker-controlled-vocabulary repository as flat files with line codes for identifiers, definitions, synonyms, examples, and mappings to external ontologies. They cover entity types (protein, gene, glycan, metabolite, and others, release 2026_12_01), change types (such as increased, decreased, presence of, and differential), and aspect types (such as level, expression, and modification). Submitters send a TSV following the disease or exposure-agent template on the BiomarkerKB wiki, which names the preferred identifier source for each entity type, together with a description of collection methods for a BioCompute Object. The JSON schema cited in the Patterns paper was committed in April 2026 and has no exposure_agent fields, which the current submission template includes. Earlier versioned schemas, up to v0.3.4 (April 2024), are in the biomarker-partnership repository under the MIT license.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://wiki.biomarkerkb.org/Data_Submission/Data_Upload",
+      "publication": {
+        "ref_url": "https://doi.org/10.1016/j.patter.2026.101636",
+        "ref_title": "BiomarkerKB: An integrated knowledgebase supporting biomarker-centric exploration of biomedical data",
+        "ref_authors": [
+          "Masood D",
+          "Kim M",
+          "Vora J",
+          "Kahsay R",
+          "McNeely P",
+          "Kim S",
+          "Au Yeung CCH",
+          "Kulkarni S",
+          "Natale DA",
+          "Ramachandran S",
+          "Gupta S",
+          "Maurya M",
+          "Bologa CG",
+          "DeNapoli TS",
+          "Metzger VT",
+          "Kumar P",
+          "Ahmed N",
+          "Evangelista JE",
+          "Lingam N",
+          "Kelly SC",
+          "Sepulveda JL",
+          "Ma'ayan A",
+          "Silverstein J",
+          "Taylor DM",
+          "Crichton DJ",
+          "Mahabal A",
+          "Yang JJ",
+          "Lambert CG",
+          "Subramaniam S",
+          "Tiemeyer M",
+          "Ranzinger R",
+          "Mazumder R"
+        ],
+        "ref_publication_year": 2026,
+        "ref_journal": "Patterns"
+      },
+      "formal_specification": "https://github.com/clinical-biomarkers/backend-pipeline/blob/main/data_model.schema.json",
+      "responsible_organization": [
+        "B2AI_ORG:371"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1740",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "OBCI",
+      "description": "Ontology for Biomarkers of Clinical Interest",
+      "related_to": [
+        "B2AI_STANDARD:467",
+        "B2AI_STANDARD:543",
+        "B2AI_STANDARD:563",
+        "B2AI_STANDARD:1738",
+        "B2AI_STANDARD:1739",
+        "B2AI_STANDARD:1741"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "collection": [
+        "standards_process_maturity_development"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:7",
+        "B2AI_TOPIC:25",
+        "B2AI_TOPIC:53",
+        "B2AI_TOPIC:75"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:68"
+      ],
+      "purpose_detail": "The Ontology for Biomarkers of Clinical Interest (OBCI) is an OWL ontology from the Biomarker Ontology Working Group of the BiomarkerKB project that formally defines biomarkers for diseases, phenotypes, and effects. Its biomarker class uses the FDA-NIH BEST definition, and its relations distinguish biomarker roles such as indicating risk of developing a condition, being prognostic for an outcome, and predicting the effect of an intervention, drawing on Relation Ontology terms such as indicates risk of developing (RO:0020333). The repository README, read on 2026-12-27, says the available file is a core version with the upper-level OBCI terms and all imported terms, and that a complete version is in progress. That core file declares 61 classes, 14 relations, and 11 individuals in the OBCI namespace, with IRIs served by the Protein Information Resource, and imports terms from DOID, RO, UBERON, NCIT, IAO, and other OBO ontologies. A pre-reasoned build drives the ontology hierarchy viewer on the BiomarkerKB portal, and BiomarkerKB knowledge graph edges use OBCI relation identifiers. OBCI is licensed CC BY 4.0. On 2026-12-27 it was not listed in the OBO Foundry or the EBI Ontology Lookup Service.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://github.com/clinical-biomarkers/OBCI",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/clinical-biomarkers/OBCI",
+      "responsible_organization": [
+        "B2AI_ORG:371",
+        "B2AI_ORG:320"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1741",
+      "category": "B2AI_STANDARD:OntologyOrVocabulary",
+      "name": "BEST Resource",
+      "description": "FDA-NIH glossary of terms for biomarkers, endpoints, and other tools used in medical product development",
+      "related_to": [
+        "B2AI_STANDARD:1738",
+        "B2AI_STANDARD:1739",
+        "B2AI_STANDARD:1740"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-27",
+      "collection": [
+        "guidelines"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:7",
+        "B2AI_TOPIC:8",
+        "B2AI_TOPIC:66",
+        "B2AI_TOPIC:73"
+      ],
+      "purpose_detail": "The BEST (Biomarkers, EndpointS, and other Tools) Resource is a glossary developed by the FDA-NIH Biomarker Working Group and first published in 2016 on the NCBI Bookshelf, after the FDA-NIH Joint Leadership Council named the harmonization of terms for study endpoints and biomarkers a priority in 2015. It defines a biomarker as a defined characteristic measured as an indicator of normal biological processes, pathogenic processes, or responses to an exposure or intervention, including therapeutic interventions, and separates biomarkers from clinical outcome assessments of how an individual feels, functions, or survives. It defines seven biomarker categories (susceptibility/risk, diagnostic, monitoring, prognostic, predictive, pharmacodynamic/response, and safety), and the FDA uses it in its Biomarker Qualification Program. NIH and FDA intend it as a living resource that is updated with new terms. The BiomarkerKB data model, its biomarker roles, and the OBCI ontology are built on these definitions.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK326791/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:31",
+        "B2AI_ORG:67"
       ]
     }
   ],
