@@ -5316,6 +5316,9 @@
       "publication": {
         "ref_url": "https://doi.org/10.1126/science.150.3697.719",
         "ref_title": "Enzyme Nomenclature",
+        "ref_authors": [
+          "Commission of Editors of Biochemical Journals"
+        ],
         "ref_publication_year": 1965,
         "ref_journal": "Science"
       },
@@ -9209,7 +9212,7 @@
       "purpose_detail": "LOINC (Logical Observation Identifier Names and Codes) is a comprehensive, machine-readable standardized vocabulary for identifying laboratory and clinical observations, measurements, tests, and procedures, enabling semantic interoperability of clinical and laboratory data across healthcare systems and research networks worldwide. LOINC provides unique, non-ambiguous identifiers and human-readable names for test and observation codes enabling consistent representation of clinical data including laboratory tests (chemistry, hematology, microbiology, immunology), vital signs (temperature, blood pressure, respiratory rate, oxygen saturation), physical examinations, functional assessments, imaging procedures, and survey questions. Each LOINC code includes a unique six-digit numeric identifier, standardized long and short names, component (analyte measured), property measured (mass concentration, number, catalytic activity), time aspect (point in time, 24-hour), specimen/system (blood, urine, CSF), scale (quantitative, ordinal, narrative), and method of measurement. LOINC enables seamless data exchange between laboratory information systems, electronic health records, clinical research platforms, and public health surveillance systems by providing a common vocabulary independent of how individual organizations internally code their tests. Applications in biomedical data science and AI/ML include clinical decision support where LOINC-coded laboratory values trigger evidence-based alerts and therapeutic recommendations; machine learning models for disease prediction where LOINC-standardized lab values improve model accuracy across diverse EHR systems; automated phenotyping where LOINC codes define disease-specific patient cohorts for research; epidemiological surveillance where LOINC standardization enables tracking of test results (e.g., COVID-19 PCR tests) across public health jurisdictions; clinical trial matching where LOINC-coded inclusion/exclusion criteria enable automated patient screening; data harmonization in multi-site research where LOINC ensures lab value consistency across institutions using different LIS systems; natural language processing on clinical notes where LOINC vocabulary guides extraction of test results and measurements; and knowledge graphs integrating clinical tests, results, and disease associations where LOINC provides standardized test representation. LOINC integrates with other healthcare standards including SNOMED CT (clinical terminology), ICD codes (diagnoses), and RxNorm (medications) enabling comprehensive clinical data semantics. The Regenstrief Institute maintains LOINC through community input from clinical laboratories, healthcare IT vendors, public health agencies, and research organizations ensuring the vocabulary reflects current clinical practice and emerging laboratory tests. LOINC adoption in major healthcare systems, EHR vendors, and public health agencies has made it a standard for laboratory data exchange. Real-world deployment across thousands of healthcare organizations demonstrates LOINC's critical role in enabling data sharing and clinical decision support.",
       "is_open": true,
       "requires_registration": true,
-      "url": "loinc.org",
+      "url": "https://loinc.org/",
       "publication": {
         "ref_url": ""
       },
@@ -9268,6 +9271,30 @@
       "publication": {
         "ref_url": "https://doi.org/10.1016/j.jmb.2022.167599",
         "ref_title": "PDBx/mmCIF Ecosystem",
+        "ref_authors": [
+          "Westbrook JD",
+          "Young JY",
+          "Shao C",
+          "Feng Z",
+          "Guranovic V",
+          "Lawson CL",
+          "Vallat B",
+          "Adams PD",
+          "Berrisford JM",
+          "Bricogne G",
+          "Diederichs K",
+          "Joosten RP",
+          "Keller P",
+          "Moriarty NW",
+          "Sobolev OV",
+          "Velankar S",
+          "Vonrhein C",
+          "Waterman DG",
+          "Kurisu G",
+          "Berman HM",
+          "Burley SK",
+          "Peisach E"
+        ],
         "ref_publication_year": 2022,
         "ref_journal": "Journal of Molecular Biology"
       },
@@ -9367,6 +9394,12 @@
       "publication": {
         "ref_url": "https://doi.org/10.17226/26424",
         "ref_title": "Measuring Sex, Gender Identity, and Sexual Orientation",
+        "ref_authors": [
+          "Committee on Measuring Sex, Gender Identity, and Sexual Orientation",
+          "Committee on National Statistics",
+          "Division of Behavioral and Social Sciences and Education",
+          "National Academies of Sciences, Engineering, and Medicine"
+        ],
         "ref_publication_year": 2022
       },
       "responsible_organization": [
@@ -16555,6 +16588,7 @@
       ],
       "purpose_detail": "LSM (Laser Scanning Microscopy) is a proprietary image file format developed by Carl Zeiss for storing high-dimensional imaging data from confocal and multiphoton laser scanning microscopy systems. The format is based on TIFF (Tagged Image File Format) with proprietary extensions storing microscopy-specific metadata and multi-dimensional image arrays. LSM files contain optical sections (z-slices) acquired at different focal planes through specimens, enabling 3D reconstruction of cellular and tissue structures at sub-micrometer resolution. The format stores multiple channels (wavelengths) captured simultaneously enabling multi-color imaging of different fluorescent markers, time-lapse image sequences tracking dynamic cellular processes, and associated metadata including microscope settings (laser power, pinhole size, detector gain), sample staining information, acquisition parameters (pixel dwell time, frame averaging), and spatial calibration (voxel size in x, y, z dimensions). LSM files typically include intensity image data, metadata in XML format, and regions of interest (ROIs) and annotations. The proprietary nature of LSM limits direct accessibility without Zeiss software or specialized converters. Applications in biomedical data science and AI/ML include 3D image segmentation where deep learning models identify cellular structures and organelles from 3D confocal image stacks; 3D reconstruction and visualization enabling quantitative morphology analysis; image registration aligning z-stacks and multiple channels; deconvolution restoring blurred images; machine learning-based image enhancement improving signal-to-noise ratio; cellular phenotyping where morphological measurements derived from confocal images support classification into cell types or states; high-content screening where automated image analysis of thousands of fields measures drug effects on cellular phenotypes; and temporal dynamics analysis where time-lapse imaging reveals cellular processes (mitosis, migration, apoptosis) enabling quantitative cell biology research. Integration with image analysis platforms including Fiji/ImageJ (with LSM reader plugin), Python libraries (python-bioformats, aicsimageio), and specialized microscopy software enables LSM data access and processing. Format conversion tools export LSM to standard formats (OME-TIFF, HDF5) facilitating interoperability. LSM data enables research on cell biology, developmental biology, neuroscience, and cancer biology. Real-world applications include drug screening, genetic studies, and tissue engineering research leveraging high-resolution 3D imaging. The format's proprietary nature motivates community adoption of open standards like OME-TIFF for long-term data preservation and accessibility. Challenges include file size (multi-gigabyte datasets), computational requirements for 3D image analysis, and vendor dependency limiting reproducible analysis and data sharing. LSM represents important biomedical imaging data from cutting-edge microscopy systems supporting hypothesis-driven research and translational studies.",
       "is_open": false,
+      "requires_registration": false,
       "url": "https://openwetware.org/wiki/Dissecting_LSM_files",
       "publication": {
         "ref_url": ""
@@ -19436,7 +19470,7 @@
       "purpose_detail": "Resource Description Framework (RDF) is a W3C standard framework for representing information about resources on the Web using subject-predicate-object triples. RDF provides a graph-based data model where resources are identified by IRIs (Internationalized Resource Identifiers) and relationships form a directed, labeled graph. The framework enables decentralized knowledge representation, allowing anyone to make statements about any resource and merge distributed data seamlessly. RDF Schema (RDFS) extends RDF with vocabulary for describing classes, properties, domain, range, and hierarchical relationships, enabling semantic reasoning and inference. RDF supports multiple serialization formats including Turtle (human-readable), RDF/XML (verbose XML), JSON-LD (JSON-based), and N-Triples (line-oriented). The semantic web stack builds upon RDF: OWL for rich ontologies, SPARQL for querying RDF graphs, SHACL for shape validation. RDF powers linked open data initiatives (DBpedia, Wikidata), biomedical ontologies (OBO Foundry, Bio2RDF), knowledge graphs (Google Knowledge Graph principles), and enterprise knowledge management. The framework enables data integration across heterogeneous sources by providing common vocabularies (Dublin Core, FOAF, Schema.org) and federated querying. In AI/ML contexts, RDF graphs serve as structured knowledge bases for knowledge graph embeddings (TransE, DistMult, ComplEx), semantic reasoning for inference rules, ontology-guided feature engineering, and multi-relational learning where symbolic knowledge augments statistical learning, enabling explainable AI and knowledge-driven machine learning systems.",
       "is_open": true,
       "requires_registration": false,
-      "url": "https://www.w3.org/TR/rdf-schema/",
+      "url": "https://www.w3.org/RDF/",
       "publication": {
         "ref_url": ""
       }
@@ -20184,7 +20218,7 @@
       "id": "B2AI_STANDARD:390",
       "category": "B2AI_STANDARD:DataStandard",
       "name": "XBM",
-      "description": "X PixMap bitmap image format",
+      "description": "X BitMap image format",
       "contributor_name": "Harry Caufield",
       "contributor_github_name": "caufieldjh",
       "contributor_orcid": "ORCID:0000-0001-5705-7831",
@@ -20199,10 +20233,10 @@
       "has_training_resource": [
         "B2AI_STANDARD:1002"
       ],
-      "purpose_detail": "X PixMap (XBM) is an image file format used by the X Window System. Replaced by XPM.",
+      "purpose_detail": "X BitMap (XBM) is an image file format used by the X Window System. Replaced by XPM.",
       "is_open": true,
       "requires_registration": false,
-      "url": "https://en.wikipedia.org/wiki/X_PixMap",
+      "url": "https://en.wikipedia.org/wiki/X_BitMap",
       "publication": {
         "ref_url": ""
       },
@@ -22193,6 +22227,23 @@
       "publication": {
         "ref_url": "https://doi.org/10.1093/nar/gkab1063",
         "ref_title": "The Human Disease Ontology 2022 update",
+        "ref_authors": [
+          "Schriml LM",
+          "Munro JB",
+          "Schor M",
+          "Olley D",
+          "McCracken C",
+          "Felix V",
+          "Baron JA",
+          "Jackson R",
+          "Bello SM",
+          "Bearer C",
+          "Lichenstein R",
+          "Bisordi K",
+          "Dialo NC",
+          "Giglio M",
+          "Greene C"
+        ],
         "ref_publication_year": 2022,
         "ref_journal": "Nucleic Acids Research"
       },
@@ -22438,6 +22489,12 @@
       "publication": {
         "ref_url": "https://doi.org/10.1007/978-3-642-24279-3_14",
         "ref_title": "The Emotion Ontology, enabling interdisciplinary research in the affective sciences",
+        "ref_authors": [
+          "Hastings J",
+          "Ceusters W",
+          "Smith B",
+          "Mulligan K"
+        ],
         "ref_publication_year": 2011,
         "ref_journal": "Modeling and Using Context"
       },
@@ -23690,6 +23747,7 @@
       ],
       "purpose_detail": "HL7 Vocabulary is a comprehensive index and registry of standardized code systems and value sets used within HL7 (Health Level 7) messaging standards, clinical document standards (CDA), and FHIR (Fast Healthcare Interoperability Resources) for healthcare data exchange. The HL7 Vocabulary provides curated, harmonized references to code systems from international standards bodies and widely-adopted healthcare coding systems enabling consistent representation of clinical and administrative data across healthcare systems. HL7 Vocabulary consolidates mappings and alignments between related code systems (ICD-10-CM, SNOMED CT, LOINC, RxNorm, CPT, NDC, HL7 internal code tables) enabling semantic interoperability across systems using different coding schemes. The vocabulary includes HL7-specific code tables defining values for data elements (administrative gender, marital status, vital status, visit types) and mappings enabling translation between HL7 code tables and standardized code systems. Each HL7 Vocabulary entry includes the code system name, OID (Object Identifier) for machine-readable reference, version information, governing body, maintenance status, and relationships to other code systems. Applications in biomedical data science and AI/ML include healthcare data integration where HL7 Vocabulary enables mapping of clinical data from diverse EHR systems using different internal coding schemes to standard terminology enabling federated analysis; clinical data warehouses where HL7 Vocabulary supports translation of data from multiple source systems into unified data models; natural language processing on clinical documents where HL7 Vocabulary enables post-processing validation and normalization of extracted codes; knowledge graphs integrating healthcare data where standardized terminology from HL7 Vocabulary enables semantic traversal; machine learning model development where consistent terminology improves model generalization across patient populations and healthcare systems; clinical decision support where HL7 Vocabulary enables precise specification of clinical decision logic and evidence; and semantic interoperability testing where HL7 Vocabulary supports validation of code mappings. HL7 Vocabulary supports all HL7 versions including v2.x (traditional messaging), v3 (XML-based), and FHIR (RESTful API). Integration with standards development tools enables automated validation of terminology usage. HL7 Vocabulary maintenance involves collaboration with code system owners ensuring accuracy and currency. Regular updates incorporate new codes as healthcare practices and clinical knowledge evolve. The vocabulary actively supports emerging healthcare needs including novel therapies, genomic testing, and digital health technologies. Web-based tools and APIs enable programmatic access to HL7 Vocabulary enabling automated terminology validation and mapping. The vocabulary facilitates international healthcare standards adoption enabling countries to adopt HL7 standards while respecting local coding system requirements. Real-world deployment of HL7-standardized systems demonstrates improved interoperability, reduced implementation complexity, and enhanced data quality compared to custom mappings.",
       "is_open": true,
+      "requires_registration": false,
       "url": "https://www.hl7.org/documentcenter/public/standards/vocabulary/vocabulary_tables/infrastructure/vocabulary/vocabulary.html#voc-systems",
       "publication": {
         "ref_url": ""
@@ -24159,6 +24217,7 @@
       ],
       "purpose_detail": "The Informed Consent Ontology (ICO) is a formal ontology for representing and standardizing information content in clinical research informed consent documents and processes, enabling machine-readable documentation of consent elements, study information disclosures, and participant understanding. ICO provides structured representation of informed consent components including study title and identifier, research purpose and objectives, participant population and selection criteria, study procedures and visit schedules, risks and benefits assessments, confidentiality and data privacy provisions, compensation and injury compensation clauses, contact information for study investigators and safety monitoring, participant rights and withdrawal information, and recruitment and voluntary participation statements. The ontology defines relationships between consent elements, their logical dependencies, and dependencies on study characteristics enabling automated validation of consent completeness and consistency. ICO enables standardized consent template development where common elements are consistently represented across consent documents. Each ICO concept includes formal definition, requirements for consent documentation, and evidence from regulatory guidance (FDA, ICH, institutional requirements). Applications in biomedical data science and AI/ML include automated consent analysis where natural language processing extracts ICO-structured elements from unstructured consent documents; consent quality assessment where missing or inadequately described ICO elements are identified; research data governance where ICO-represented consent scope guides permissible data uses and secondary research; participant cohort identification where ICO elements defining eligible populations support recruitment; regulatory compliance assessment where ICO enables verification that consents meet regulatory requirements; knowledge graphs representing study designs and consent scope where ICO provides formal consent semantics; machine learning for consent template generation suggesting appropriate elements for studies; and multicenter research harmonization where ICO enables alignment of consent documents across institutions. Integration with electronic consent systems enables dynamic, interactive consent interfaces where participants review ICO-structured information at appropriate cognitive level. ICO supports assessment of participant understanding where comprehension questions aligned with ICO consent elements verify understanding. The ontology facilitates research data sharing governance where ICO-documented consent scope enables automated determination of permissible secondary uses. ICO addresses emerging challenges including digital health data collection, genetic testing, and international research where different regulatory requirements govern consent. Development involved collaboration with research ethics, regulatory science, informatics, and clinical research experts. Real-world deployment in clinical research networks improves consent quality and participant understanding. Integration with IRB systems and clinical research software enables ICO-based consent documentation and compliance tracking.",
       "is_open": true,
+      "requires_registration": false,
       "url": "https://github.com/ICO-ontology/ICO",
       "publication": {
         "ref_url": ""
@@ -25193,6 +25252,47 @@
       "publication": {
         "ref_url": "https://doi.org/10.1038/nbt926",
         "ref_title": "The HUPO PSI's Molecular Interaction format, a community standard for the representation of protein interaction data",
+        "ref_authors": [
+          "Hermjakob H",
+          "Montecchi-Palazzi L",
+          "Bader G",
+          "Wojcik J",
+          "Salwinski L",
+          "Ceol A",
+          "Moore S",
+          "Orchard S",
+          "Sarkans U",
+          "von Mering C",
+          "Roechert B",
+          "Poux S",
+          "Jung E",
+          "Mersch H",
+          "Kersey P",
+          "Lappe M",
+          "Li Y",
+          "Zeng R",
+          "Rana D",
+          "Nikolski M",
+          "Husi H",
+          "Brun C",
+          "Shanker K",
+          "Grant SGN",
+          "Sander C",
+          "Bork P",
+          "Zhu W",
+          "Pandey A",
+          "Brazma A",
+          "Jacq B",
+          "Vidal M",
+          "Sherman D",
+          "Legrain P",
+          "Cesareni G",
+          "Xenarios I",
+          "Eisenberg D",
+          "Steipe B",
+          "Hogue C",
+          "Apweiler R"
+        ],
         "ref_publication_year": 2004,
         "ref_journal": "Nature Biotechnology"
       },
@@ -26626,6 +26726,19 @@
       "publication": {
         "ref_url": "https://doi.org/10.1371/journal.pone.0100855",
         "ref_title": "OMIT, dynamic semi-automated ontology development for the microRNA domain",
+        "ref_authors": [
+          "Huang J",
+          "Dang J",
+          "Borchert GM",
+          "Eilbeck K",
+          "Zhang H",
+          "Xiong M",
+          "Jiang W",
+          "Wu H",
+          "Blake JA",
+          "Natale DA",
+          "Tan M"
+        ],
         "ref_publication_year": 2014,
         "ref_journal": "PLoS ONE"
       },
@@ -27213,6 +27326,7 @@
       ],
       "purpose_detail": "The Oral Health and Disease Ontology (OHD) is a comprehensive, formal ontology for standardizing and representing information from dental and oral health records, enabling semantic interoperability and structured data sharing in dentistry and oral health research. OHD provides standardized vocabulary for describing dental procedures, oral diseases, dental findings, patient demographics, and clinical outcomes extracted from electronic dental records, supporting integration of dental data with broader clinical information. The ontology includes hierarchical classifications of oral diseases (caries, periodontitis, oral cancer, temporomandibular disorders), dental procedures (restorations, extractions, periodontal treatments, implant placement), dental anatomical features (tooth numbering systems, tooth surfaces, periodontal attachment), clinical examination findings (plaque, calculus, bleeding, pocket depths, mobility), treatment materials (amalgam, composite, metals, bone grafts), and patient outcomes (tooth survival, implant success, patient satisfaction). OHD integrates with established ontologies including SNOMED CT for clinical findings, Foundational Model of Anatomy (FMA) for dental anatomy, and Disease Ontology for disease classification. Applications in biomedical data science and AI/ML include clinical decision support where OHD enables representation of treatment recommendations based on dental diagnoses; predictive modeling of treatment outcomes where standardized OHD-annotated treatment and outcome data enable machine learning models predicting success rates; epidemiology of oral disease where standardized OHD disease definitions enable population-level surveillance and risk factor analysis; dental research data integration where multi-site dental studies use OHD for harmonized data sharing; natural language processing on dental records where OHD guides extraction of clinical information from unstructured narrative; knowledge graphs integrating dental findings, treatments, and outcomes with patient characteristics; dental quality improvement where standardized OHD metrics enable comparison of treatment quality across practices; and dental education where OHD provides standardized terminology for teaching dental concepts. Integration with electronic dental record systems enables OHD-based data capture and clinical decision support. OHD enables dental practice interoperability where practices using different EHR systems can exchange standardized patient records. The ontology facilitates dental research enabling meta-analyses across studies using standardized OHD outcome definitions. OHD actively incorporates emerging oral health topics including implant dentistry, sleep apnea associations, and oral cancer screening. Development involved collaboration with dental professionals, dentistry researchers, and informatics experts ensuring clinical relevance. Real-world deployment in dental research networks improves data quality and research efficiency. OHD positions dentistry as part of integrated healthcare enabling connection of oral health with systemic health outcomes.",
       "is_open": true,
+      "requires_registration": false,
       "url": "https://github.com/oral-health-and-disease-ontologies/ohd-ontology",
       "publication": {
         "ref_url": "https://doi.org/10.1186/s13326-020-00222-0",
@@ -28716,7 +28830,7 @@
           "used_in_bridge2ai": false,
           "references": [
             {
-              "ref_url": "https://doi.org/10.1002/msb.201177",
+              "ref_url": "https://doi.org/10.1038/msb.2011.77",
               "ref_title": "Controlled vocabularies and semantics in systems biology",
               "ref_publication_year": 2011,
               "ref_journal": "Molecular Systems Biology"
@@ -28752,8 +28866,37 @@
       "requires_registration": false,
       "url": "https://github.com/EBI-BioModels/SBO",
       "publication": {
-        "ref_url": "https://doi.org/10.1002/msb.201177",
+        "ref_url": "https://doi.org/10.1038/msb.2011.77",
         "ref_title": "Controlled vocabularies and semantics in systems biology",
+        "ref_authors": [
+          "Courtot M",
+          "Juty N",
+          "Knüpfer C",
+          "Waltemath D",
+          "Zhukova A",
+          "Dräger A",
+          "Dumontier M",
+          "Finney A",
+          "Golebiewski M",
+          "Hastings J",
+          "Hoops S",
+          "Keating S",
+          "Kell DB",
+          "Kerrien S",
+          "Lawson J",
+          "Lister A",
+          "Lu J",
+          "Machne R",
+          "Mendes P",
+          "Pocock M",
+          "Rodriguez N",
+          "Villeger A",
+          "Wilkinson DJ",
+          "Wimalaratne S",
+          "Laibe C",
+          "Hucka M",
+          "Le Novère N"
+        ],
         "ref_publication_year": 2011,
         "ref_journal": "Molecular Systems Biology"
       },
@@ -30266,6 +30409,7 @@
       ],
       "purpose_detail": "The LinkML Registry is a curated, discoverable repository of LinkML schemas and machine-actionable biomedical data standards that enables semantic interoperability and standardization across diverse biomedical research domains. LinkML (Linked Data Modeling Language) is a flexible framework for defining data models using YAML syntax that can be compiled to multiple serialization formats (JSON-LD, RDF, JSON Schema, Python dataclasses, SQL, and more), making it ideal for representing complex biomedical concepts in ways that are both human-readable and machine-processable. The registry serves as a centralized hub where researchers, data managers, and software developers can discover, reuse, and contribute standardized schemas for common biomedical data entities including patient phenotypes, clinical observations, molecular biology experiments, bioimaging metadata, genomic variants, electronic health records, and biobank specimens. Each registered schema includes formal class definitions, property declarations with type constraints, enum value sets for controlled terminology, range restrictions for valid values, cardinality specifications, and relationship mappings to existing biomedical ontologies (OBO, SNOMED CT, LOINC). The registry enables semantic linking between schemas through slot inheritance, class composition, and cross-schema references, allowing complex biomedical information models to be built from reusable, standardized components. Applications in biomedical data science and AI/ML include automatic generation of data validation pipelines where LinkML schemas define structural requirements and value constraints applied to incoming data; semantic data integration where schemas from multiple biobanks and research repositories are aligned and harmonized using LinkML's mapping and transformation capabilities; knowledge graph construction where LinkML schemas structure RDF triples representing relationships between biomedical entities such as diseases, drugs, genes, and proteins; machine learning feature engineering where LinkML schema documentation and type information enable automated feature extraction and encoding selection; electronic health record standardization where schemas define standard structures for clinical notes, lab results, medication lists, and vital signs improving interoperability between healthcare systems; FAIR data principles implementation where LinkML schemas promote Findability through registry discovery, Accessibility through standard formats, Interoperability through ontology alignment, and Reusability through explicit semantics and machine-actionable specifications; API documentation generation where LinkML schemas automatically produce OpenAPI/Swagger specifications for RESTful services exposing standardized data; and natural language processing on biomedical literature and clinical documents where schema-based entity recognition and relationship extraction are guided by formal semantic definitions. The registry supports collaborative schema development through version control, community review processes, and governance workflows ensuring quality and adoption of registered schemas. Integration with containerized environments and cloud platforms enables deployment of standardized data pipelines where LinkML schemas define expected input/output structures for Docker containers and serverless functions processing biomedical data. The registry actively incorporates schemas from major biomedical initiatives including GA4GH standards, FHIR profiles, CDISC standards, and disease-specific data models, creating an increasingly comprehensive ecosystem of reusable, interoperable schemas that accelerate standardization efforts in biomedical research and precision medicine applications.",
       "is_open": true,
+      "requires_registration": false,
       "url": "https://linkml.io/linkml-registry/registry/",
       "publication": {
         "ref_url": ""
@@ -35886,6 +36030,9 @@
       "publication": {
         "ref_url": "https://doi.org/10.25080/Majora-92bf1922-00a",
         "ref_title": "Data structures for statistical computing in Python",
+        "ref_authors": [
+          "McKinney W"
+        ],
         "ref_publication_year": 2010,
         "ref_journal": "Proceedings of the Python in Science Conference"
       },
@@ -35981,6 +36128,7 @@
       ],
       "purpose_detail": "PyTorch is an open-source machine learning and deep learning framework built on Python providing dynamic computational graphs, automatic differentiation, and GPU acceleration enabling efficient development and deployment of neural networks and machine learning models. PyTorch provides intuitive APIs allowing researchers and practitioners to define complex neural network architectures using imperative programming style where code executes immediately, contrasting with static graph frameworks enabling rapid prototyping and debugging. The framework includes extensive libraries for computer vision (torchvision), natural language processing (torchtext), audio processing (torchaudio), and reinforcement learning (torchRL) supporting diverse machine learning applications. PyTorch enables automatic differentiation computing gradients for backpropagation through arbitrary computation graphs, supporting flexible model architectures not possible with static graph systems. GPU acceleration via CUDA and AMD ROCm enables training large models on high-performance hardware. PyTorch includes optimization algorithms (SGD, Adam, RMSprop), loss functions, and regularization techniques for model training. Applications in biomedical data science and AI/ML include medical image analysis where PyTorch powers convolutional neural networks for imaging tasks (segmentation, classification, registration); natural language processing on biomedical literature and clinical notes where transformers trained in PyTorch enable information extraction and named entity recognition; genomics where PyTorch enables deep learning on genomic sequences and structures; drug discovery where neural networks trained in PyTorch predict molecular properties and candidate compounds; medical time series analysis where recurrent neural networks process physiological signals enabling patient monitoring; and fairness and explainability research where PyTorch facilitates investigation of machine learning model biases. Integration with Jupyter notebooks enables interactive exploration and visualization. PyTorch supports distributed training across multiple GPUs and machines enabling efficient training of large models. Model deployment is supported through TorchScript enabling model serialization and deployment in production systems. PyTorch research applications span all areas of machine learning with particular strength in computer vision and NLP. The open-source community contributes pre-trained models, utility libraries, and domain-specific tools accelerating research and development. PyTorch dominance in academic machine learning research ensures alignment between published algorithms and production-ready implementations. Integration with cloud platforms enables scalable training and inference. Real-world biomedical applications deploying PyTorch models demonstrate clinical utility improving diagnostic accuracy and patient outcomes. PyTorch continues evolving incorporating emerging research including federated learning, privacy-preserving machine learning, and neural architecture search. Active development ensures compatibility with latest hardware and software dependencies. PyTorch community support through documentation, tutorials, and forums facilitates adoption in research and clinical applications.",
       "is_open": true,
+      "requires_registration": false,
       "url": "https://pytorch.org/",
       "publication": {
         "ref_url": ""
@@ -39001,6 +39149,12 @@
       "publication": {
         "ref_url": "https://doi.org/10.3233/SW-160213",
         "ref_title": "Linked Open Vocabularies, a gateway to reusable semantic vocabularies on the Web",
+        "ref_authors": [
+          "Vandenbussche PY",
+          "Atemezing GA",
+          "Poveda-Villalón M",
+          "Vatant B"
+        ],
         "ref_publication_year": 2016,
         "ref_journal": "Semantic Web"
       },
@@ -41136,7 +41290,7 @@
           "description": "Large-scale harmonized clinical continuous EEG resource for machine learning-based prognostication in comatose post-cardiac arrest patients, with original EEG explicitly converted to de-identified EDF+ files supporting annotations, events, and interrupted recordings. The I-CARE (International Cardiac Arrest Research) consortium dataset comprises 56,676 hours of continuous EEG from 1,020 patients across multiple centers, standardized to EDF+ format to enable interoperable ML analytics pipelines. EDF+ capabilities for storing annotations alongside signal data facilitate labeling of seizures, burst suppression, periodic discharges, and outcome markers; interrupted recording support accommodates clinical gaps in monitoring without file fragmentation; and event annotations document stimuli, medication administration, and clinical interventions. This EDF+-based resource enables training and validation of deep learning models (CNNs on raw EEG spectrograms, LSTMs on time-series features, transformers on multi-channel sequences) for automated outcome prediction, seizure detection, and quantitative EEG biomarker extraction in critically ill patients, supporting development of clinical decision support systems for neurological prognostication after cardiac arrest where timely, accurate predictions can guide withdrawal of life-sustaining therapy decisions.",
           "references": [
             {
-              "ref_url": "https://doi.org/10.1038/s41597-023-02810-8"
+              "ref_url": "https://doi.org/10.1097/ccm.0000000000006074"
             }
           ]
         }
@@ -42636,6 +42790,7 @@
       "id": "B2AI_STANDARD:945",
       "category": "B2AI_STANDARD:TrainingProgram",
       "name": "AtriumDB Quick Start",
+      "description": "AtriumDB Python package quick start",
       "contributor_name": "Harry Caufield",
       "contributor_github_name": "caufieldjh",
       "contributor_orcid": "ORCID:0000-0001-5705-7831",
@@ -47344,7 +47499,7 @@
       "requires_registration": false,
       "url": "https://github.com/OHNLP/MedTime",
       "publication": {
-        "ref_url": "https://doi.org/10.1136/amiajnl-2013-001912",
+        "ref_url": "https://doi.org/10.1136/amiajnl-2013-001622",
         "ref_title": "Comprehensive temporal information detection from clinical text medical events, time, and TLINK identification",
         "ref_authors": [
           "Sohn S",
