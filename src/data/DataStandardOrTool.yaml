@@ -293,6 +293,9 @@ data_standardortools_collection:
   contributor_name: Harry Caufield
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Animal Research Reporting In Vivo Experiments
+  has_relevant_organization:
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   has_training_resource:
   - B2AI_STANDARD:1099
   is_open: true
@@ -32829,6 +32832,8 @@ data_standardortools_collection:
   is_open: true
   has_relevant_organization:
   - B2AI_ORG:128
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   name: HPO
   purpose_detail: The Human Phenotype Ontology (HPO) provides standardized vocabulary
     for phenotypic abnormalities encountered in human disease, containing over 18,000
@@ -33494,6 +33499,9 @@ data_standardortools_collection:
       - Hoehndorf R
       ref_publication_year: 2022
       ref_journal: Disease Models &amp; Mechanisms
+  has_relevant_organization:
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   is_open: true
   name: MP
   publication:
@@ -34598,6 +34606,8 @@ data_standardortools_collection:
       ref_journal: Lecture Notes in Computer Science (Advanced Data Mining and Applications)
   has_relevant_organization:
   - B2AI_ORG:199
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   is_open: true
   name: EMAPA
   purpose_detail: EMAPA is the Mouse Developmental Anatomy Ontology, the abstract
@@ -34681,6 +34691,8 @@ data_standardortools_collection:
       ref_journal: PLOS Computational Biology
   has_relevant_organization:
   - B2AI_ORG:181
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   is_open: true
   name: MPATH
   purpose_detail: MPATH, the Mouse Pathology Ontology, is a structured controlled
@@ -37046,6 +37058,8 @@ data_standardortools_collection:
   formal_specification: https://github.com/pato-ontology/pato
   has_relevant_organization:
   - B2AI_ORG:75
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   is_open: true
   name: PATO
   purpose_detail: PATO (Phenotype And Trait Ontology) is an OBO ontology of phenotypic
@@ -40148,6 +40162,8 @@ data_standardortools_collection:
   has_relevant_organization:
   - B2AI_ORG:141
   - B2AI_ORG:142
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   name: Bioconductor
   purpose_detail: Bioconductor is an open-source ecosystem providing software packages,
     workflows, and educational resources for analyzing genomic and biomedical data
@@ -61528,6 +61544,9 @@ data_standardortools_collection:
   contributor_orcid: ORCID:0000-0001-5705-7831
   description: Model Context Protocol
   formal_specification: https://modelcontextprotocol.io/specification/2025-11-25
+  has_relevant_organization:
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   is_open: true
   name: MCP
   purpose_detail: The Model Context Protocol (MCP) is an open protocol for connecting
@@ -85751,6 +85770,8 @@ data_standardortools_collection:
   has_relevant_organization:
   - B2AI_ORG:115
   - B2AI_ORG:5
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   is_open: true
   name: Apache Solr
   purpose_detail: Apache Solr is an open source search platform built on the Apache
@@ -96423,6 +96444,8 @@ data_standardortools_collection:
   formal_specification: https://github.com/ome/openmicroscopy
   has_relevant_organization:
   - B2AI_ORG:359
+  - B2AI_ORG:375
+  - B2AI_ORG:376
   has_training_resource:
   - B2AI_STANDARD:1088
   is_open: true
@@ -99682,3 +99705,420 @@ data_standardortools_collection:
   url: https://pacbiofileformats.readthedocs.io/en/latest/BAM.html
   publication:
     ref_url: ''
+
+- id: B2AI_STANDARD:1769
+  category: B2AI_STANDARD:BiomedicalStandard
+  collection:
+  - guidelines
+  - standards_process_maturity_final
+  concerns_data_topic:
+  - B2AI_TOPIC:1
+  - B2AI_TOPIC:25
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:54
+  - B2AI_TOPIC:73
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: International Mouse Phenotyping Resource of Standardised Screens
+  formal_specification: https://www.mousephenotype.org/impress/xsd
+  has_relevant_organization:
+  - B2AI_ORG:375
+  is_open: true
+  name: IMPReSS
+  purpose_detail: IMPReSS (International Mouse Phenotyping Resource of Standardised
+    Screens) is the catalog of standardized phenotyping protocols used by the
+    International Mouse Phenotyping Consortium (IMPC), and the successor of EMPReSS. It
+    defines phenotyping pipelines, the mandatory and optional procedures within them,
+    and the parameters each procedure collects, so that knockout mice phenotyped at
+    different mouse clinics produce comparable data. Beside the core IMPC Pipeline it
+    holds centre-specific pipelines (Harwell, TCP, ICS, JAX, UC Davis, the German Mouse
+    Clinic, MGP Select, BCM, CCP), late adult and challenge pipelines, and legacy
+    EUMODIC pipelines. Each parameter carries the ontology terms that a significant
+    result may be annotated with. The term list served by the IMPReSS API on 2026-12-28
+    held 5,498 distinct terms, of which 2,055 were Mammalian Phenotype (MP), 1,954 Adult
+    Mouse Anatomy (MA), 735 MPATH, 304 EMAPA, 234 with the prefix MWT, 123 PATO, and 93
+    older EMAP terms. Procedures also set minimum specimen numbers and mark the metadata
+    parameters that are required for data analysis, which the IMPC statistical pipeline
+    uses to group comparable data. IMPReSS publishes XML schemas for procedure,
+    specimen, and common data, a public REST API with 28 endpoints, and an ontology
+    search, and its content is licensed CC BY 4.0. The landing page still shows the
+    header "Data as of 10th September 2020", while the API and the procedure pages are
+    live and the site says protocols are under continuous review. IMPReSS is a working
+    example of protocol-level standardization across many data-generating sites, with
+    machine-readable procedures, parameters, units, and ontology bindings, which is the
+    kind of specification multi-site data generation projects need for AI-ready data.
+  related_to:
+  - B2AI_STANDARD:6
+  - B2AI_STANDARD:479
+  - B2AI_STANDARD:496
+  - B2AI_STANDARD:497
+  - B2AI_STANDARD:534
+  - B2AI_STANDARD:1770
+  - B2AI_STANDARD:1771
+  - B2AI_STANDARD:1773
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:376
+  url: https://www.mousephenotype.org/impress/index
+  publication:
+    ref_url: ''
+
+- id: B2AI_STANDARD:1770
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:1
+  - B2AI_TOPIC:7
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:15
+  - B2AI_TOPIC:25
+  - B2AI_TOPIC:62
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: International Mouse Phenotyping Consortium data portal, FTP releases, and Solr API
+  formal_specification: https://www.ebi.ac.uk/mi/impc/solrdoc/
+  has_relevant_organization:
+  - B2AI_ORG:375
+  is_open: true
+  name: IMPC Data Portal
+  purpose_detail: The IMPC Data Portal is the public access point for data from the
+    International Mouse Phenotyping Consortium, an effort by 21 research institutions to
+    knock out and phenotype every protein-coding gene in the mouse, to which the NIH
+    Common Fund Knockout Mouse Phenotyping Program (KOMP2) contributed. Phenotyping
+    centres send data to the IMPC Data Coordination Center at MRC Harwell for
+    aggregation and quality control, and the quality-controlled data go to the IMPC
+    Central Data Archive, which runs the statistical analysis, maintains the portal and
+    APIs, and archives each data release on the EMBL-EBI FTP server. Data Release 25.0
+    (16 November 2026) covers 9,802 phenotyped genes, 10,556 mutant lines, and 125,897
+    phenotype calls on the GRCm39 assembly, analysed with OpenStats 1.24.0, and the
+    consortium aims for two releases a year. The portal offers gene, phenotype, allele,
+    and chart pages, disease associations from PhenoDigm, and an embryo viewer.
+    Programmatic access is through nine Apache Solr cores (experiment,
+    genotype-phenotype, impc_images, phenodigm, gene, mp, pipeline, product, and
+    statistical-result) documented field by field, with the impc_api Python client
+    (2.1.1, December 2026, Apache-2.0) as a helper. Image files sit behind the Solr
+    images core in an OMERO server. Each FTP release adds genotype-phenotype CSV files,
+    reports, full Solr cores, a Docker container of the portal, JSON files for the IMPC
+    Knowledge Graph, and genome browser tracks. The IMPC also hosts four Model Context
+    Protocol (MCP) servers so that AI assistants can query its Solr data, alleles and
+    products, orthology, and publications. All data are free under CC BY 4.0 with no
+    controlled-access tier.
+  related_to:
+  - B2AI_STANDARD:479
+  - B2AI_STANDARD:1146
+  - B2AI_STANDARD:1541
+  - B2AI_STANDARD:1717
+  - B2AI_STANDARD:1769
+  - B2AI_STANDARD:1771
+  - B2AI_STANDARD:1772
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:376
+  url: https://www.mousephenotype.org/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gkaf1148
+    ref_title: 'International Mouse Phenotyping Consortium Portal: facilitating investigation of gene function and providing insights into human disease'
+    ref_authors:
+    - Wilson R
+    - Bülbül Ataç T
+    - Cheng TK
+    - Frost A
+    - Güneş O
+    - Kan M
+    - Keskivali-Bond P
+    - López Gómez F
+    - McLaughlin J
+    - Mucha J
+    - Munava T
+    - Oliveira C
+    - Pava D
+    - Peña Estrada JF
+    - Selkirk E
+    - Vardal B
+    - Wells S
+    - Cacheiro P
+    - Smedley D
+    - Parkinson H
+    ref_publication_year: 2026
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1771
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:25
+  - B2AI_TOPIC:60
+  - B2AI_TOPIC:74
+  - B2AI_TOPIC:78
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: OpenStats R package for statistical analysis of high-throughput phenotypic data
+  formal_specification: https://github.com/mpi2/OpenStats
+  has_relevant_organization:
+  - B2AI_ORG:375
+  is_open: true
+  name: OpenStats
+  purpose_detail: OpenStats is a Bioconductor package that implements the statistical
+    analysis behind IMPC phenotype calls, used since IMPC data release 12. Version
+    1.26.0 is in Bioconductor 3.24 under GPL (>= 2), and Data Release 25.0 used 1.24.0.
+    It applies Fisher's exact test to categorical data, a linear mixed model to
+    continuous data, with genotype, sex, and optionally body weight as fixed effects and
+    measurement batch as a random effect, and a reference range plus method for low-N
+    continuous data such as Auditory Brain Stem Response, which is run only when more
+    than 60 control animals are available per sex. Model selection uses the corrected
+    Akaike information criterion. The IMPC prioritises controls measured close in time
+    to the mutants by soft windowing, groups data by strain, allele, zygosity, pipeline,
+    procedure, parameter, and the metadata that IMPReSS marks as required for analysis,
+    and targets seven female and seven male knockouts per line. The IMPC significance
+    threshold is P < 0.0001, or P < 0.001 for pain sensitivity data, and significant
+    results are mapped to Mammalian Phenotype terms through the bindings in IMPReSS,
+    with the sign of the model estimate giving the direction. OpenStats replaced
+    PhenStat (Kurbatova et al. 2015, PLOS ONE, doi 10.1371/journal.pone.0131274), which
+    Bioconductor deprecated in release 3.22 at version 2.46.0 and removed in release
+    3.23.
+  related_to:
+  - B2AI_STANDARD:705
+  - B2AI_STANDARD:1769
+  - B2AI_STANDARD:1770
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:376
+  url: https://bioconductor.org/packages/OpenStats/
+  publication:
+    ref_url: https://doi.org/10.1371/journal.pone.0242933
+    ref_title: 'OpenStats: A robust and scalable software package for reproducible analysis of high-throughput phenotypic data'
+    ref_authors:
+    - Haselimashhadi H
+    - Mason JC
+    - Mallon AM
+    - Smedley D
+    - Meehan TF
+    - Parkinson H
+    ref_publication_year: 2020
+    ref_journal: PLOS ONE
+
+- id: B2AI_STANDARD:1772
+  category: B2AI_STANDARD:SoftwareOrTool
+  collection:
+  - toolkit
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:7
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:25
+  - B2AI_TOPIC:53
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: PhenoDigm phenotype similarity algorithm linking animal models to human diseases
+  has_relevant_organization:
+  - B2AI_ORG:375
+  - B2AI_ORG:376
+  is_open: true
+  name: PhenoDigm
+  purpose_detail: PhenoDigm is the phenotype similarity algorithm the IMPC uses to link
+    mouse models to human diseases. Mouse models are described with Mammalian Phenotype
+    terms and diseases from OMIM, Orphanet, and DECIPHER with Human Phenotype Ontology
+    terms. The first stage scores each pair of a disease phenotype and a mouse phenotype
+    by semantic similarity weighted by how rare the terms are, so specific matches score
+    high and vague ones low, with typical values from 0 to 6. The second stage
+    aggregates the pairwise scores into a PhenoDigm score from 0 to 100 for each disease
+    and model, where a model is a combination of strain, allele type, zygosity, and for
+    IMPC models life stage. Scores appear on IMPC gene pages and in the phenodigm Solr
+    core, whose full disease-model table is about 1 GB. The mpi2/PhenoDigm2 repository
+    on GitHub has had no pushes since 2013.
+  related_to:
+  - B2AI_STANDARD:468
+  - B2AI_STANDARD:479
+  - B2AI_STANDARD:1770
+  - B2AI_STANDARD:1774
+  - B2AI_STANDARD:1775
+  requires_registration: false
+  url: https://www.mousephenotype.org/help/data-analysis/disease-associations/
+  publication:
+    ref_url: https://doi.org/10.1093/database/bat025
+    ref_title: 'PhenoDigm: analyzing curated annotations to associate animal models with human diseases'
+    ref_authors:
+    - Smedley D
+    - Oellrich A
+    - Kohler S
+    - Ruef B
+    - Sanger Mouse Genetics Project
+    - Westerfield M
+    - Robinson P
+    - Lewis S
+    - Mungall C
+    ref_publication_year: 2013
+    ref_journal: Database
+
+- id: B2AI_STANDARD:1773
+  category: B2AI_STANDARD:OntologyOrVocabulary
+  collection:
+  - obofoundry
+  concerns_data_topic:
+  - B2AI_TOPIC:1
+  - B2AI_TOPIC:53
+  - B2AI_TOPIC:71
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Adult Mouse Anatomy ontology
+  formal_specification: https://github.com/obophenotype/adult-mouse-anatomy-ontology
+  has_relevant_organization:
+  - B2AI_ORG:375
+  - B2AI_ORG:376
+  is_open: true
+  name: MA
+  purpose_detail: MA, the Adult Mouse Anatomy ontology, is a structured controlled
+    vocabulary of the gross anatomy of the adult mouse, maintained at The Jackson
+    Laboratory and listed as active in the OBO Foundry under CC BY 4.0. It is released
+    as OWL and OBO files from the obophenotype adult-mouse-anatomy-ontology repository,
+    where the latest tagged release is v2026-01-09 and 130 terms were added in February
+    2026. The Gene Expression Database (GXD) at MGI uses it, and EMAPA covers the
+    developing mouse. In IMPReSS, MA is the second most referenced vocabulary after MP,
+    with 1,954 distinct terms in the API term list on 2026-12-28, used to name the
+    anatomical structure that a phenotyping parameter observes.
+  related_to:
+  - B2AI_STANDARD:479
+  - B2AI_STANDARD:496
+  - B2AI_STANDARD:1769
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:181
+  url: https://www.informatics.jax.org/vocab/gxd/ma_ontology
+  publication:
+    ref_url: https://doi.org/10.1186/gb-2005-6-3-r29
+    ref_title: 'The Adult Mouse Anatomical Dictionary: a tool for annotating and integrating data'
+    ref_authors:
+    - Hayamizu TF
+    - Mangan M
+    - Corradi JP
+    - Kadin JA
+    - Ringwald M
+    ref_publication_year: 2005
+    ref_journal: Genome Biology
+
+- id: B2AI_STANDARD:1774
+  category: B2AI_STANDARD:Registry
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:7
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:25
+  - B2AI_TOPIC:35
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: Online Mendelian Inheritance in Man
+  has_relevant_organization:
+  - B2AI_ORG:375
+  - B2AI_ORG:376
+  is_open: false
+  name: OMIM
+  purpose_detail: OMIM (Online Mendelian Inheritance in Man) is the curated knowledge
+    base of human genes, genetic phenotypes, and the relationships between them, which
+    grew out of Mendelian Inheritance in Man and is edited at the McKusick-Nathans
+    Institute of Genetic Medicine, Johns Hopkins University School of Medicine. Each
+    gene and phenotype has a stable unique identifier and an entry with structured
+    summaries based on expert review of the literature. OMIM.org offers gene map
+    searches by genomic coordinate, Phenotypic Series that group genetically
+    heterogeneous phenotypes, clinical synopses, and an API for computational queries.
+    The website has been free to use since 1987. The 2019 paper describes the data
+    terms. The mim2gene.txt table linking OMIM genes to NCBI and Ensembl identifiers
+    downloads without registration, the gene map and entry title files need registration
+    with an institutional email address for single-user academic, non-profit, and
+    government use, and for-profit companies or anyone redisplaying OMIM data or
+    building it into software must obtain a license. The paper reports over 24,600
+    entries as of September 2018. The IMPC disease associations compare mouse phenotypes
+    with Human Phenotype Ontology annotations of OMIM diseases through PhenoDigm, and
+    OMIM identifiers serve as disease keys in the phenodigm Solr core.
+  related_to:
+  - B2AI_STANDARD:468
+  - B2AI_STANDARD:1772
+  - B2AI_STANDARD:1775
+  requires_registration: true
+  responsible_organization:
+  - B2AI_ORG:187
+  url: https://www.omim.org/
+  publication:
+    ref_url: https://doi.org/10.1093/nar/gky1151
+    ref_title: 'OMIM.org: leveraging knowledge across phenotype-gene relationships'
+    ref_authors:
+    - Amberger JS
+    - Bocchini CA
+    - Scott AF
+    - Hamosh A
+    ref_publication_year: 2019
+    ref_journal: Nucleic Acids Research
+
+- id: B2AI_STANDARD:1775
+  category: B2AI_STANDARD:Registry
+  collection:
+  - dataregistry
+  - implementation_maturity_production
+  concerns_data_topic:
+  - B2AI_TOPIC:7
+  - B2AI_TOPIC:12
+  - B2AI_TOPIC:13
+  - B2AI_TOPIC:25
+  - B2AI_TOPIC:35
+  contribution_date: '2026-12-28'
+  contributor_github_name: caufieldjh
+  contributor_name: Harry Caufield
+  contributor_orcid: ORCID:0000-0001-5705-7831
+  description: DECIPHER platform for sharing phenotype-linked variant data from rare disease patients
+  has_relevant_organization:
+  - B2AI_ORG:375
+  - B2AI_ORG:376
+  is_open: true
+  name: DECIPHER
+  purpose_detail: DECIPHER (originally the Database of Chromosomal Imbalance and
+    Phenotype in Humans Using Ensembl Resources) is a free web platform for sharing
+    anonymized, phenotype-linked variant data from rare disease patients and for
+    interpreting those variants. It supports germline and mosaic sequence variants,
+    short tandem repeats, copy-number variants, and structural variants, with patient
+    phenotypes recorded as Human Phenotype Ontology terms and aggregated into gene-level
+    phenotype summaries. The 2022 paper reports data from more than 250 projects in
+    about 40 countries and more than 40,000 openly shared patient records. The site, at
+    version 11.43 on 2026-12-28, searches by HPO identifier, GRCh38 or GRCh37 position,
+    band, consequence, and patient id, and gives an EMBL-EBI contact address on the
+    Wellcome Genome Campus. The IMPC uses DECIPHER disease phenotypes, with OMIM and
+    Orphanet, as the human side of its PhenoDigm mouse model to disease associations.
+  related_to:
+  - B2AI_STANDARD:468
+  - B2AI_STANDARD:1772
+  - B2AI_STANDARD:1774
+  requires_registration: false
+  responsible_organization:
+  - B2AI_ORG:29
+  url: https://www.deciphergenomics.org/
+  publication:
+    ref_url: https://doi.org/10.1002/humu.24340
+    ref_title: 'DECIPHER: Supporting the interpretation and sharing of rare disease phenotype‐linked variant data to advance diagnosis and research'
+    ref_authors:
+    - Foreman J
+    - Brent S
+    - Perrett D
+    - Bevan AP
+    - Hunt SE
+    - Cunningham F
+    - Hurles ME
+    - Firth HV
+    ref_publication_year: 2022
+    ref_journal: Human Mutation
