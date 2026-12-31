@@ -31119,6 +31119,9 @@
         "B2AI_TOPIC:54",
         "B2AI_TOPIC:60"
       ],
+      "has_relevant_organization": [
+        "B2AI_ORG:379"
+      ],
       "has_training_resource": [
         "B2AI_STANDARD:1136"
       ],
@@ -50611,7 +50614,8 @@
       ],
       "has_relevant_organization": [
         "B2AI_ORG:138",
-        "B2AI_ORG:116"
+        "B2AI_ORG:116",
+        "B2AI_ORG:379"
       ],
       "purpose_detail": "The Experimental Factor Ontology (EFO) is an application ontology from the EMBL-EBI Samples, Phenotypes and Ontologies team that gives a systematic description of the experimental variables found in EBI databases, such as assays, cell types and cell lines, anatomy, diseases, chemical compounds, and other sample attributes. It combines parts of several domain ontologies, including UBERON, ChEBI, the Cell Ontology, and, since EFO 3, the Mondo Disease Ontology, whose disease terms EFO imports and cross references. EFO is the core ontology of the NHGRI-EBI GWAS Catalog and Open Targets and is used across EBI resources, and terms are added on request from external users. The 4DN Data Portal maps its experiment types to EFO. The ontology is browsed in the EMBL-EBI Ontology Lookup Service and released from the EBISPOT GitHub repository, which carries no license file.",
       "is_open": true,
@@ -84352,6 +84356,32 @@
       "contributor_github_name": "caufieldjh",
       "contributor_orcid": "ORCID:0000-0001-5705-7831",
       "contribution_date": "2026-12-29",
+      "has_application": [
+        {
+          "id": "B2AI_APP:680",
+          "category": "B2AI:Application",
+          "name": "Temporally validated Tclin-likeness models",
+          "description": "Quazi and colleagues trained disease-agnostic knowledge-graph machine learning models (single-class support vector machines and XGBoost) on Pharos data current as of December 2017 to estimate Tclin-likeness, how closely a non-Tclin protein resembles established mode-of-action drug targets. Features came from Gene Ontology, Reactome, KEGG, STRING, HPA, GTEx, LINCS, DISEASES, and the Cancer Cell Line Encyclopedia. The 115 proteins that became Tclin after January 2018 were withheld for temporal validation, with sensitivity of 88 to 95 percent across individual models. The eight-model consensus flags 5,019 non-Tclin proteins, and the Tclin-like consensus recovered 23 of 28 proteins that reached Tclin status in 2023 to 2025. The authors state that Tclin-likeness is a prior, not a proof of tractability.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1021/acs.jcim.6c03088",
+              "ref_title": "Temporally Validated Models for Target \"Tclin-likeness\"",
+              "ref_authors": [
+                "Quazi M",
+                "Sirimulla S",
+                "Bologa CG",
+                "Pushechnikov A",
+                "Farley B",
+                "Savchuk N",
+                "Oprea TI"
+              ],
+              "ref_publication_year": 2026,
+              "ref_journal": "Journal of Chemical Information and Modeling"
+            }
+          ]
+        }
+      ],
       "collection": [
         "dataregistry",
         "datavisualization",
@@ -84422,6 +84452,38 @@
       "contributor_github_name": "caufieldjh",
       "contributor_orcid": "ORCID:0000-0001-5705-7831",
       "contribution_date": "2026-12-29",
+      "has_application": [
+        {
+          "id": "B2AI_APP:679",
+          "category": "B2AI:Application",
+          "name": "MPxgb(AD) Alzheimer's disease gene prediction from the TCRD knowledge graph",
+          "description": "Binder and colleagues built a protein knowledge graph from 13 data sets collated from TCRD version 6, turned gene-to-disease evidence paths into feature vectors by metapath matching (the ProteinGraphML approach), and trained and optimized an XGBoost model, MPxgb(AD), to predict genes associated with Alzheimer's disease. The top twenty predicted genes went through an experimental tau-based screening pipeline, which pointed to FRRS1, CRTAM (spelled CTRAM in the abstract), SCGB3A1, FAM92B/CIBAR2, and TMEFF2 as potential risk genes; the paper calls FRRS1 and FAM92B dark genes and classes FRRS1 as Tdark. The work was primarily funded by an AD and ADRD supplement to the UNM IDG Knowledge Management Center grant, and the code is in the unmtransinfo/ProteinGraphML repository.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/s42003-022-03068-7",
+              "ref_title": "Machine learning prediction and tau-based screening identifies potential Alzheimer's disease genes relevant to immunity",
+              "ref_authors": [
+                "Binder J",
+                "Ursu O",
+                "Bologa C",
+                "Jiang S",
+                "Maphis N",
+                "Dadras S",
+                "Chisholm D",
+                "Weick J",
+                "Myers O",
+                "Kumar P",
+                "Yang JJ",
+                "Bhaskar K",
+                "Oprea TI"
+              ],
+              "ref_publication_year": 2022,
+              "ref_journal": "Communications Biology"
+            }
+          ]
+        }
+      ],
       "collection": [
         "dataregistry",
         "drugdata",
@@ -84774,6 +84836,834 @@
       },
       "responsible_organization": [
         "B2AI_ORG:120"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1789",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Dark Kinase Knowledgebase",
+      "description": "Dark Kinase Knowledgebase, a compendium of knowledge and experimental results for understudied kinases",
+      "related_to": [
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1793",
+        "B2AI_STANDARD:1786"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "dataregistry",
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:3",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:249"
+      ],
+      "purpose_detail": "The Dark Kinase Knowledgebase (DKK) is the web resource of the IDG Kinase Data and Resource Generating Center, based at the University of North Carolina at Chapel Hill with Washington University in St. Louis and Harvard. The 2021 paper describes it as focused on data and knowledge generation for 162 poorly studied or dark kinases. It has a page per kinase and offers four CSV downloads (kinase-specific compounds, NanoBRET reagents, parallel reaction monitoring peptides for quantitative proteomics, and protein interaction and proximity data), plus links to related tools such as the Dark Kinase Expression Data Browser and the Reactome IDG portal. Pharos lists it as a data source covering 161 targets. Access needs no registration, and there is no API. Neither the site nor the code repository states a license. The site names IDG grant U24DK116204, which NIH RePORTER shows running to 2024-12-31, and the last code commit is dated 2024-06-27.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://darkkinome.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkaa853",
+        "ref_title": "The Dark Kinase Knowledgebase: an online compendium of knowledge and experimental results of understudied kinases",
+        "ref_authors": [
+          "Berginski ME",
+          "Moret N",
+          "Liu C",
+          "Goldfarb D",
+          "Sorger PK",
+          "Gomez SM"
+        ],
+        "ref_publication_year": 2021,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "formal_specification": "https://github.com/IDG-Kinase/darkkinasekb",
+      "responsible_organization": [
+        "B2AI_ORG:379",
+        "B2AI_ORG:381"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1790",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "TIN-X",
+      "description": "Target Importance and Novelty Explorer, a visualization of disease and protein target associations mined from the literature",
+      "related_to": [
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1784",
+        "B2AI_STANDARD:438",
+        "B2AI_STANDARD:1785"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "datavisualization",
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:7",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:16",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:32"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:315"
+      ],
+      "purpose_detail": "TIN-X (Target Importance and Novelty Explorer) is an interactive visualization tool for finding associations between diseases and potential drug targets. It uses text mining of PubMed (the JensenLab DISEASES resource) to identify disease and protein mentions and derives two metrics, novelty of a target and its importance to a disease, which it plots so that understudied but relevant targets stand out. The site credits the Translational Informatics Division of the University of New Mexico, with collaborators at the University of Copenhagen and the University of Miami, and says TIN-X was funded by the IDG project. Version 3.0 (April 2023) indexes full-text articles where available, giving about nine times more associations; the site says it was last updated 2023-03-28, using TCRD 6.12.4 (released 2021-10-21) and DISEASES 2.0 (downloaded 2021-10-21). A REST API at api.newdrugtargets.org reported 8,960 diseases and 20,412 targets on 2026-12-30 and includes Drug Target Ontology routes. Pharos imports TIN-X data for 18,982 targets. The code (tinx-ui, tinx-api, tinx-db) is BSD-2-Clause and was updated in 2026; no data license is stated. No registration is needed.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.newdrugtargets.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.7717/peerj.17470",
+        "ref_title": "TIN-X version 3: update with expanded dataset and modernized architecture for enhanced illumination of understudied targets",
+        "ref_authors": [
+          "Metzger VT",
+          "Cannon DC",
+          "Yang JJ",
+          "Mathias SL",
+          "Bologa CG",
+          "Waller A",
+          "Schürer SC",
+          "Vidović D",
+          "Kelleher KJ",
+          "Sheils TK",
+          "Jensen LJ",
+          "Lambert CG",
+          "Oprea TI",
+          "Edwards JS"
+        ],
+        "ref_publication_year": 2024,
+        "ref_journal": "PeerJ"
+      },
+      "formal_specification": "https://github.com/unmtransinfo/tinx-api",
+      "responsible_organization": [
+        "B2AI_ORG:379",
+        "B2AI_ORG:380"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1791",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "TIGA",
+      "description": "Target Illumination GWAS Analytics, gene-trait associations ranked from the GWAS Catalog for drug target illumination",
+      "related_to": [
+        "B2AI_STANDARD:1148",
+        "B2AI_STANDARD:1183",
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1784"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "datavisualization",
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:7",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:25",
+        "B2AI_TOPIC:35"
+      ],
+      "purpose_detail": "TIGA (Target Illumination GWAS Analytics) builds on the NHGRI-EBI GWAS Catalog to score and rank associations between protein-coding genes and well defined traits mapped to the Experimental Factor Ontology, to help judge the evidence for a gene as a drug target. It is an analytical pipeline with public result files and an R Shiny web app from the University of New Mexico and IDG. The deployed release on 2026-12-30 was built from the GWAS Catalog release of 2026-07-20 and EFO 3.92.0 and covers 40,362 studies, 12,017 traits, and 18,416 genes; the downloadable gene-trait statistics file for that release has 660,918 rows. Releases are roughly semi-annual and dated by GWAS Catalog release, with archives back to 2021-02-12, and since the 2025-09-16 release TIGA excludes pre-published studies. Downloads are TSV files with no registration. Pharos imports TIGA data for 18,005 targets. The code is BSD-2-Clause; no data license is stated. The paper acknowledges the IDG Knowledge Management Center grant.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://unmtid-shinyapps.net/tiga/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/bioinformatics/btab427",
+        "ref_title": "TIGA: target illumination GWAS analytics",
+        "ref_authors": [
+          "Yang JJ",
+          "Grissa D",
+          "Lambert CG",
+          "Bologa CG",
+          "Mathias SL",
+          "Waller A",
+          "Wild DJ",
+          "Jensen LJ",
+          "Oprea TI"
+        ],
+        "ref_publication_year": 2021,
+        "ref_journal": "Bioinformatics"
+      },
+      "formal_specification": "https://github.com/unmtransinfo/TIGA",
+      "responsible_organization": [
+        "B2AI_ORG:379",
+        "B2AI_ORG:380"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1792",
+      "category": "B2AI_STANDARD:DataStandardOrTool",
+      "name": "Reactome",
+      "description": "Reactome, an open, manually curated knowledgebase of biological pathways and reactions",
+      "related_to": [
+        "B2AI_STANDARD:1793",
+        "B2AI_STANDARD:454",
+        "B2AI_STANDARD:1783"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "dataregistry",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:20",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:379"
+      ],
+      "purpose_detail": "Reactome is an open, expert-curated knowledgebase of molecular pathways and reactions in human biology, developed by the Ontario Institute for Cancer Research, EMBL-EBI, NYU Grossman School of Medicine, and Oregon Health & Science University. The 2026 paper reports that version 94 (September 2025) had entries for 11,630 human gene products in 16,002 reactions grouped into 2,825 pathways and drawn from 41,373 literature references; the Content Service reported database version 99 on 2026-12-30. The structured metadata on the home page declares a CC0 license. No registration is needed. Pharos imports Reactome pathways (10,781 targets) and protein-protein interactions, and the IDG-funded Reactome IDG portal (see that entry) extends Reactome to understudied proteins.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://reactome.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkaf1223",
+        "ref_title": "The Reactome Knowledgebase 2026",
+        "ref_authors": [
+          "Ragueneau E",
+          "Gong C",
+          "Sinquin P",
+          "Sevilla C",
+          "Beavers D",
+          "Grentner A",
+          "Griss J",
+          "Hogue GFJ",
+          "Li NT",
+          "Matthews L",
+          "May B",
+          "Milacic M",
+          "Mohammadi H",
+          "Petryszak R",
+          "Rothfels K",
+          "Shamovsky V",
+          "Stephan R",
+          "Tiwari K",
+          "Weiser J",
+          "Wright A",
+          "Gillespie M",
+          "Wu G",
+          "Stein L",
+          "Hermjakob H",
+          "D'Eustachio P"
+        ],
+        "ref_publication_year": 2026,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:383",
+        "B2AI_ORG:382",
+        "B2AI_ORG:29",
+        "B2AI_ORG:341"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1793",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "Reactome IDG Portal",
+      "description": "Reactome IDG portal, a web portal that places understudied proteins in the context of Reactome pathways",
+      "related_to": [
+        "B2AI_STANDARD:1792",
+        "B2AI_STANDARD:1784",
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1785",
+        "B2AI_STANDARD:1712",
+        "B2AI_STANDARD:1594"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "datavisualization",
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:21",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:58",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:383",
+        "B2AI_ORG:29",
+        "B2AI_ORG:341"
+      ],
+      "purpose_detail": "The Reactome IDG portal places understudied (dark) proteins in the context of manually curated Reactome pathways. For a protein without Reactome annotation it predicts functional interactions with annotated proteins using a random-forest functional interaction score trained on 106 pairwise features from sources such as GTEx, TCGA, Harmonizome, STRING, and BioGRID, then lists and draws the pathways the interacting proteins fall in, with Target Development Levels from TCRD and Pharos shown alongside. A pairwise-relationship web service answers anonymous queries, and the download page offers a MongoDB dump and a pairwise feature archive, both dated 2023-07-11. The portal was built at Oregon Health & Science University with the Reactome partners under IDG grant U01CA239069, which NIH RePORTER lists as ending 2023-03-31; the front-end repository was last updated 2023-07-25, while two backend repositories were updated in 2025 and 2026. No license is stated for the portal or its repositories. No registration is needed. A bioRxiv preprint (10.1101/2023.06.05.543335) describes the method.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://idg.reactome.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1002/cpz1.845",
+        "ref_title": "Illuminate the Functions of Dark Proteins Using the Reactome-IDG Web Portal",
+        "ref_authors": [
+          "Beavers D",
+          "Brunson T",
+          "Sanati N",
+          "Matthews L",
+          "Haw R",
+          "Shorser S",
+          "Sevilla C",
+          "Viteri G",
+          "Conley P",
+          "Rothfels K",
+          "Hermjakob H",
+          "Stein L",
+          "D'Eustachio P",
+          "Wu G"
+        ],
+        "ref_publication_year": 2023,
+        "ref_journal": "Current Protocols"
+      },
+      "formal_specification": "https://github.com/reactome-idg",
+      "responsible_organization": [
+        "B2AI_ORG:379",
+        "B2AI_ORG:382"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1794",
+      "category": "B2AI_STANDARD:SoftwareOrTool",
+      "name": "ARCHS4",
+      "description": "ARCHS4, uniformly processed gene and transcript counts from public human and mouse RNA-seq data",
+      "related_to": [
+        "B2AI_STANDARD:1788",
+        "B2AI_STANDARD:1191",
+        "B2AI_STANDARD:339",
+        "B2AI_STANDARD:1712",
+        "B2AI_STANDARD:1783"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "dataregistry",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:23",
+        "B2AI_TOPIC:33",
+        "B2AI_TOPIC:34",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:379",
+        "B2AI_ORG:359"
+      ],
+      "purpose_detail": "ARCHS4 (All RNA-seq and ChIP-seq Sample and Signature Search) provides gene and transcript counts uniformly processed from all human and mouse RNA-seq experiments in the Gene Expression Omnibus and the Sequence Read Archive, with gene correlation, signature search, and per-gene expression views. It is run by the Ma'ayan Lab at the Icahn School of Medicine at Mount Sinai, and the 2018 paper lists the lab's IDG Knowledge Management Center affiliation and IDG grants. The canonical site moved to archs4.org in December 2024; the older maayanlab.cloud/archs4 site carries a notice that ARCHS4 has moved. The download index on 2026-12-30 listed gene-level builds dated 2026-11-06 covering 1,133,451 human and 1,241,716 mouse samples. Data come as HDF5 files, with archs4py and archs4r client packages under Apache 2.0, and downloads need no registration. The data license text is inconsistent, since the site text says CC BY 4.0 and free for non-commercial use while its license link points to CC BY-NC-SA 4.0. Pharos lists ARCHS4 expression for 20,238 targets.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://archs4.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1038/s41467-018-03751-6",
+        "ref_title": "Massive mining of publicly available RNA-seq data from human and mouse",
+        "ref_authors": [
+          "Lachmann A",
+          "Torre D",
+          "Keenan AB",
+          "Jagodnik KM",
+          "Lee HJ",
+          "Wang L",
+          "Silverstein MC",
+          "Ma'ayan A"
+        ],
+        "ref_publication_year": 2018,
+        "ref_journal": "Nature Communications"
+      },
+      "formal_specification": "https://github.com/MaayanLab/archs4py",
+      "responsible_organization": [
+        "B2AI_ORG:360"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1795",
+      "category": "B2AI_STANDARD:DataStandardOrTool",
+      "name": "ChEMBL",
+      "description": "ChEMBL, a manually curated database of bioactive molecules with drug-like properties",
+      "related_to": [
+        "B2AI_STANDARD:1785",
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1784",
+        "B2AI_STANDARD:1786",
+        "B2AI_STANDARD:1715",
+        "B2AI_STANDARD:285",
+        "B2AI_STANDARD:110",
+        "B2AI_STANDARD:373"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "has_application": [
+        {
+          "id": "B2AI_APP:681",
+          "category": "B2AI:Application",
+          "name": "IDG-DREAM Drug-Kinase Binding Prediction Challenge",
+          "description": "The IDG-DREAM Challenge crowdsourced benchmarking of machine learning models that predict kinase inhibitor potencies (pKd). Participants trained on public bioactivity data from open databases such as ChEMBL, BindingDB, and IDG Pharos, harmonized through the DrugTargetCommons platform, and several participating teams list ChEMBL among their training sources. Predictions were scored on two unpublished, blinded test sets profiled by the IDG consortium. Top models used kernel learning, gradient boosting, and deep learning, and their ensemble exceeded the accuracy of single-dose kinase assays. The challenge ran on Synapse, and the bioactivities between 95 compounds and 295 kinases remain a benchmarking resource.",
+          "used_in_bridge2ai": false,
+          "references": [
+            {
+              "ref_url": "https://doi.org/10.1038/s41467-021-23165-1",
+              "ref_title": "Crowdsourced mapping of unexplored target space of kinase inhibitors",
+              "ref_authors": [
+                "Cichońska A",
+                "Ravikumar B",
+                "Allaway RJ",
+                "Wan F",
+                "Park S",
+                "Isayev O",
+                "Li S",
+                "Mason M",
+                "Lamb A",
+                "Tanoli Z",
+                "Jeon M",
+                "Kim S",
+                "Popova M",
+                "Capuzzi S",
+                "Zeng J",
+                "Dang K",
+                "Koytiger G",
+                "Kang J",
+                "Wells CI",
+                "Willson TM",
+                "The IDG-DREAM Drug-Kinase Binding Prediction Challenge Consortium",
+                "Oprea TI",
+                "Schlessinger A",
+                "Drewry DH",
+                "Stolovitzky G",
+                "Wennerberg K",
+                "Guinney J",
+                "Aittokallio T"
+              ],
+              "ref_publication_year": 2021,
+              "ref_journal": "Nature Communications"
+            }
+          ]
+        }
+      ],
+      "collection": [
+        "dataregistry",
+        "drugdata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:3",
+        "B2AI_TOPIC:8",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:379"
+      ],
+      "purpose_detail": "ChEMBL is EMBL-EBI's manually curated database of bioactive molecules with drug-like properties, holding compound structures, bioactivity measurements, targets, and drug data curated largely from the medicinal chemistry literature. The status API reported release ChEMBL_37 of 2026-05-01 with 2,921,148 distinct compounds, 24,527,044 activities, and 18,552 targets, and the ChEMBL blog says ChEMBL 38 is due in January 2027. The documentation states the data are under CC BY-SA 3.0 and the web interface under EBI terms of use. Downloads include SQLite, MySQL, and PostgreSQL databases, SDF and FASTA files, and RDF, and there is a REST API. In IDG, ChEMBL activities define the Tchem Target Development Level, Pharos imports ChEMBL data for 2,288 targets, and the 2023 ChEMBL paper reports patent bioactivity curation for understudied targets in collaboration with IDG, funded in part by IDG Knowledge Management Center grants. The IDG small molecule metadata specification asks for a ChEMBL identifier if available.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.ebi.ac.uk/chembl/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkad1004",
+        "ref_title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+        "ref_authors": [
+          "Zdrazil B",
+          "Felix E",
+          "Hunter F",
+          "Manners EJ",
+          "Blackshaw J",
+          "Corbett S",
+          "de Veij M",
+          "Ioannidis H",
+          "Lopez DM",
+          "Mosquera JF",
+          "Magarinos MP",
+          "Bosc N",
+          "Arcila R",
+          "Kizilören T",
+          "Gaulton A",
+          "Bento AP",
+          "Adasme MF",
+          "Monecke P",
+          "Landrum GA",
+          "Leach AR"
+        ],
+        "ref_publication_year": 2024,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:29"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1796",
+      "category": "B2AI_STANDARD:DataStandardOrTool",
+      "name": "IUPHAR/BPS Guide to PHARMACOLOGY",
+      "description": "IUPHAR/BPS Guide to PHARMACOLOGY, an expert-curated database of drug targets and their ligands",
+      "related_to": [
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1784",
+        "B2AI_STANDARD:1795",
+        "B2AI_STANDARD:1787"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "dataregistry",
+        "drugdata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:3",
+        "B2AI_TOPIC:8",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:379"
+      ],
+      "purpose_detail": "The IUPHAR/BPS Guide to PHARMACOLOGY (GtoPdb) is an expert-curated database of drug targets and the ligands that act on them, with quantitative interaction data and nomenclature from NC-IUPHAR subcommittees. It is developed in the Centre for Discovery Brain Sciences at the University of Edinburgh as a partnership of IUPHAR and the British Pharmacological Society. Release 2026.4 (2 December 2026) lists 3,148 human targets, 14,072 ligands, and 25,044 curated interactions. Since August 2026 all users must register, academic use is free, and commercial organizations pay an access fee, and the web services need an API key; the landing page itself still opened without login on 2026-12-30. The license statements differ, since the about page gives the Open Database License for the database and CC BY-SA 4.0 for its contents, while the access policy says all data are CC BY-SA 4.0. Pharos imports GtoPdb ligand and target data (1,321 targets), and GtoPdb target pages link back to Pharos.",
+      "is_open": true,
+      "requires_registration": true,
+      "url": "https://www.guidetopharmacology.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkaf1067",
+        "ref_title": "The IUPHAR/BPS Guide to PHARMACOLOGY in 2026",
+        "ref_authors": [
+          "Harding SD",
+          "Armstrong JF",
+          "Faccenda E",
+          "Southan C",
+          "Alexander SPH",
+          "Davenport AP",
+          "Spedding M",
+          "Davies JA"
+        ],
+        "ref_publication_year": 2026,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:384",
+        "B2AI_ORG:385",
+        "B2AI_ORG:386"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1797",
+      "category": "B2AI_STANDARD:DataStandardOrTool",
+      "name": "ZINC",
+      "description": "ZINC, a free database of commercially available and make-on-demand compounds for ligand discovery and virtual screening",
+      "related_to": [
+        "B2AI_STANDARD:1786",
+        "B2AI_STANDARD:285",
+        "B2AI_STANDARD:276",
+        "B2AI_STANDARD:1715"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "dataregistry",
+        "drugdata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:3",
+        "B2AI_TOPIC:8",
+        "B2AI_TOPIC:62"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:379"
+      ],
+      "purpose_detail": "ZINC is a free database of commercially available and tangible (make-on-demand) compounds for ligand discovery and virtual screening, run by the Irwin and Shoichet labs in the UCSF Department of Pharmaceutical Chemistry. The ZINC-22 paper (2023) describes over 37 billion enumerated, searchable compounds in 2D, over 4.5 billion of them built in ready-to-dock 3D formats (mol2, SDF, PDBQT, and DOCK db2), drawn from Enamine, WuXi, Mcule, and ZINC20 in-stock catalogs; ZINC20 continues to hold in-stock compounds and annotated molecules. ZINC-22 is searched through CartBlanche22 and downloaded over HTTP, rsync, Globus, and the AWS and Oracle clouds, and some subsets require a login. The terms of use (March 2025) let users share search results but bar redistribution of major portions of ZINC without written permission, so there is no open data license. In IDG, the small molecule metadata specification makes a ZINC identifier a required field and the probe and chemical tool specifications accept ZINC as an external identifier. Pharos does not list ZINC among its data sources.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://cartblanche22.docking.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1021/acs.jcim.2c01253",
+        "ref_title": "ZINC-22--A Free Multi-Billion-Scale Database of Tangible Compounds for Ligand Discovery",
+        "ref_authors": [
+          "Tingle BI",
+          "Tang KG",
+          "Castanon M",
+          "Gutierrez JJ",
+          "Khurelbaatar M",
+          "Dandarchuluun C",
+          "Moroz YS",
+          "Irwin JJ"
+        ],
+        "ref_publication_year": 2023,
+        "ref_journal": "Journal of Chemical Information and Modeling"
+      },
+      "formal_specification": "https://github.com/docking-org/cartblanche22",
+      "responsible_organization": [
+        "B2AI_ORG:153"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1798",
+      "category": "B2AI_STANDARD:DataStandardOrTool",
+      "name": "PANTHER",
+      "description": "PANTHER, the protein family, phylogenetic tree, and function classification resource",
+      "related_to": [
+        "B2AI_STANDARD:454",
+        "B2AI_STANDARD:438",
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:29",
+        "B2AI_STANDARD:358"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "dataregistry",
+        "proteindata",
+        "implementation_maturity_production"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:13",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:53",
+        "B2AI_TOPIC:72"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:379"
+      ],
+      "purpose_detail": "PANTHER (Protein ANalysis THrough Evolutionary Relationships) classifies protein-coding genes into families and subfamilies built from phylogenetic trees, with Gene Ontology annotations propagated across trees, PANTHER GO-slim and protein class ontologies, pathways, and tools for gene list overrepresentation and enrichment analysis. It is maintained by the Thomas lab at the University of Southern California. On 2026-12-30 the API reported PANTHER version 20 with 15,790 families across 131 genomes, and the version 20.0 files on the data server are dated 2026-09-24, with library and annotation files refreshed 2026-12-15. A REST API described in OpenAPI and file downloads (HMM library, classifications, orthologs, and BioPAX pathways) need no registration. In IDG, Pharos classifies and filters targets by PANTHER protein class alongside the Drug Target Ontology, and lists PANTHER protein classes for 8,070 targets.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://pantherdb.org/",
+      "publication": {
+        "ref_url": "https://doi.org/10.1093/nar/gkag1150",
+        "ref_title": "PANTHER: the protein tree and function resource in 2027",
+        "ref_authors": [
+          "Mi H",
+          "Ebert D",
+          "Muruganujan A",
+          "Thomas PD"
+        ],
+        "ref_publication_year": 2026,
+        "ref_journal": "Nucleic Acids Research"
+      },
+      "formal_specification": "https://pantherdb.org/services/api/panther",
+      "responsible_organization": [
+        "B2AI_ORG:238"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1799",
+      "category": "B2AI_STANDARD:DataStandard",
+      "name": "IDG Understudied Protein List",
+      "description": "IDG list of understudied GPCRs, ion channels, and kinases eligible for IDG illumination",
+      "related_to": [
+        "B2AI_STANDARD:1570",
+        "B2AI_STANDARD:1785",
+        "B2AI_STANDARD:1789"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "proteindata"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:28"
+      ],
+      "purpose_detail": "The IDG Understudied Protein List names the understudied G protein-coupled receptors, ion channels, and protein kinases that are eligible for illumination by the IDG consortium. The druggablegenome.net page shows the January 2021 list and points to the IDGTargets GitHub repository, which holds dated versions in CSV, JSON, and Excel; gene symbols follow HGNC, and the README says the list of eligible targets changes annually. The current-version JSON file in that repository, last updated 2022-03-28 with the year 5 list, has 313 genes (134 kinases, 116 GPCRs, and 63 ion channels).",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://druggablegenome.net/IDGProteinList",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/druggablegenome/IDGTargets",
+      "responsible_organization": [
+        "B2AI_ORG:379"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1800",
+      "category": "B2AI_STANDARD:Registry",
+      "name": "IDG Resource Catalogs",
+      "description": "IDG resource catalogs, metadata tables for reagents and data produced by IDG centers",
+      "related_to": [
+        "B2AI_STANDARD:1786",
+        "B2AI_STANDARD:1783"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "collection": [
+        "dataregistry"
+      ],
+      "concerns_data_topic": [
+        "B2AI_TOPIC:2",
+        "B2AI_TOPIC:3",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:54"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:315"
+      ],
+      "purpose_detail": "The IDG resource catalogs list completed, sufficiently described (Pharos-ready) resources generated by IDG centers, as CSV and JSON files in the IDGresources GitHub repository and as searchable tables with JSON downloads on the IDG Resource Tables page of druggablegenome.net. The repository, last updated 2025-01-29, has eight catalogs whose record counts are cells 58, chemical tools 36, expression 7, genetic constructs 2,320, mouse image-based expression 114, mouse phenotype 46, mice 3, and NanoBRET 96. The fields follow the IDG metadata specifications (see that entry), and records point to the repositories that hold the reagents and data. The IDG Resource Dissemination and Outreach Center at the University of Miami supports sharing of these resources.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://druggablegenome.net/IDGResourceTables",
+      "publication": {
+        "ref_url": ""
+      },
+      "formal_specification": "https://github.com/druggablegenome/IDGresources",
+      "responsible_organization": [
+        "B2AI_ORG:379"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1801",
+      "category": "B2AI_STANDARD:TrainingProgram",
+      "name": "Getting Started with the IDG KMC Datasets and Tools",
+      "description": "Current Protocols article with 14 protocols for the IDG Knowledge Management Center datasets and tools",
+      "related_to": [
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1712",
+        "B2AI_STANDARD:1794",
+        "B2AI_STANDARD:1790",
+        "B2AI_STANDARD:1787",
+        "B2AI_STANDARD:1791",
+        "B2AI_STANDARD:729"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:8",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:52",
+        "B2AI_TOPIC:58"
+      ],
+      "has_relevant_organization": [
+        "B2AI_ORG:380",
+        "B2AI_ORG:360",
+        "B2AI_ORG:69"
+      ],
+      "purpose_detail": "This Current Protocols article (2022) by IDG Knowledge Management Center authors at the University of New Mexico, the Icahn School of Medicine at Mount Sinai, and NCATS gives 14 step-by-step protocols for web-based IDG tools. They cover the Pharos user interface, Harmonizome, ARCHS4, PrismExp, Geneshot, TIN-X, the DrugCentral interface, DrugCentral REDIAL-2020 for anti-SARS-CoV-2 activity estimates, Drugmonizome drug set enrichment, the Drugmonizome-ML and Harmonizome-ML Appyters, TIGA, KEA3, and the DrugShot Appyter. The article is under CC BY-NC.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://doi.org/10.1002/cpz1.355",
+      "publication": {
+        "ref_url": "https://doi.org/10.1002/cpz1.355",
+        "ref_title": "Getting Started with the IDG KMC Datasets and Tools",
+        "ref_authors": [
+          "Kropiwnicki E",
+          "Binder JL",
+          "Yang JJ",
+          "Holmes J",
+          "Lachmann A",
+          "Clarke DJB",
+          "Sheils T",
+          "Kelleher KJ",
+          "Metzger VT",
+          "Bologa CG",
+          "Oprea TI",
+          "Ma'ayan A"
+        ],
+        "ref_publication_year": 2022,
+        "ref_journal": "Current Protocols"
+      },
+      "responsible_organization": [
+        "B2AI_ORG:379"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1802",
+      "category": "B2AI_STANDARD:TrainingProgram",
+      "name": "Pharos Interactive Tutorials",
+      "description": "Interactive tutorials built into the Pharos web interface",
+      "related_to": [
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1790"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:52",
+        "B2AI_TOPIC:62"
+      ],
+      "purpose_detail": "Pharos has guided tutorials built into its web interface and opened from its tutorial menu. The front-end source (ncats/pharos_frontend) lists eight menu tutorials, namely what is new in version 3.19, using the list pages, using the UpSet chart, filter value enrichment, creating a heatmap, uploading a custom list, searching by chemical structure, and viewing target expression data, plus page-specific tours such as the TIN-X plots. No registration is needed.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://pharos.nih.gov/",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:379",
+        "B2AI_ORG:69"
+      ]
+    },
+    {
+      "id": "B2AI_STANDARD:1803",
+      "category": "B2AI_STANDARD:TrainingProgram",
+      "name": "IDG YouTube Channel",
+      "description": "IDG consortium YouTube channel with seminar talks and tool demonstrations",
+      "related_to": [
+        "B2AI_STANDARD:1783",
+        "B2AI_STANDARD:1794",
+        "B2AI_STANDARD:1787",
+        "B2AI_STANDARD:1790",
+        "B2AI_STANDARD:1793",
+        "B2AI_STANDARD:729"
+      ],
+      "contributor_name": "Harry Caufield",
+      "contributor_github_name": "caufieldjh",
+      "contributor_orcid": "ORCID:0000-0001-5705-7831",
+      "contribution_date": "2026-12-30",
+      "concerns_data_topic": [
+        "B2AI_TOPIC:8",
+        "B2AI_TOPIC:12",
+        "B2AI_TOPIC:26",
+        "B2AI_TOPIC:52"
+      ],
+      "purpose_detail": "The DruggableGenomeIDG YouTube channel is associated with the IDG consortium. On 2026-12-30 it showed 67 videos, including recordings from the e-IDG Symposium series (2021 to May 2023, talks on kinases, GPCRs, ion channels, informatics, and rare disease) and short demonstrations from the IDG Digital Tool Fest 2021 of Pharos's GraphQL API, ARCHS4, DrugCentral, TIN-X, the Reactome IDG portal, Appyters, Geneshot, DrugShot, ProKinO, and the Clinical Kinase Index. The druggablegenome.net pages link to it.",
+      "is_open": true,
+      "requires_registration": false,
+      "url": "https://www.youtube.com/c/DruggableGenomeIDG",
+      "publication": {
+        "ref_url": ""
+      },
+      "responsible_organization": [
+        "B2AI_ORG:379"
       ]
     }
   ],
